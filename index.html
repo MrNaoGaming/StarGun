@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Star Gun VN — v3.2 (19 Logo Rank Thật • PvP • Skin Súng)</title>
+  <title>Star Gun — v3.2 (19 Logo Rank Thật • PvP • Skin Súng)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -179,15 +179,15 @@
   <section id="homeScreen" class="screen active justify-between items-center pt-20 pb-5 px-4">
     <div class="w-full max-w-md flex flex-col items-center text-center my-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-extrabold tracking-widest uppercase ui-surface mb-2" style="color: var(--accent);">
-        <span>⚡ Star Gun VN</span>
+        <span>⚡ STAR GUN</span>
         <span class="px-1.5 py-0.5 rounded bg-white/15 text-white">v3.2</span>
       </div>
 
       <h1 class="font-display font-bold text-5xl sm:text-6xl tracking-wider text-white drop-shadow-[0_6px_24px_rgba(0,0,0,0.85)] leading-none">
-        Star Gun VN
+        STAR GUN
       </h1>
       <p class="text-xs sm:text-sm font-semibold text-slate-200 mt-1.5 drop-shadow">
-        Nạp Đạn • Bắn • Khiên — Arena
+        Nạp Đạn • Bắn • Khiên — HD-2D Arena
       </p>
 
       <!-- Huy hiệu Rank hiện tại nhỏ gọn trên Home -->
@@ -284,7 +284,7 @@
           <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
             <li><b>Nút Rank riêng & 5 Bậc Rank:</b> Tách <b>Play</b> (chỉ đấu Bot AI) và <b>Rank</b> (hiển thị đầy đủ 5 bậc <b>Dirt • Silver • Iron • Gold • Diamond</b> với hình Rank và số điểm cần lên hạng tiếp theo).</li>
             <li><b>Ghép trận PvP người chơi thật:</b> Đấu Rank ghép ngẫu nhiên trực tiếp với người chơi online qua Cloud Firestore thay vì bot.</li>
-            <!--<li><b>7 Skin Súng mới:</b> Bổ sung danh mục <b>Súng</b> trong Shop và Kho đồ với kiểu dáng nòng, tia lửa và màu đạn riêng biệt.</li-->
+            <li><b>7 Skin Súng mới:</b> Bổ sung danh mục <b>Súng</b> trong Shop và Kho đồ với kiểu dáng nòng, tia lửa và màu đạn riêng biệt.</li>
             <li><b>Lưu thông tin đăng nhập:</b> Thêm tùy chọn ghi nhớ email và duy trì phiên đăng nhập trên trình duyệt.</li>
           </ul>
         </div>
@@ -293,7 +293,7 @@
             <h3 class="font-display text-lg font-bold text-sky-300">Phiên bản v3.0 — Cloud & Kho Đồ</h3>
           </div>
           <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
-            <li><b>Đồ họa HD-2D:<!--</b> Nâng cấp nhân vật cel-shaded mượt mà, 5 Background, 5 Sàn đấu, 7 Skin nhân vật và 5 Giao diện UI.</li>-->
+            <li><b>Đồ họa HD-2D:</b> Nâng cấp nhân vật cel-shaded mượt mà, 5 Background, 5 Sàn đấu, 7 Skin nhân vật và 5 Giao diện UI.</li>
             <li><b>Kinh tế kép (sad & Xu):</b> Mỗi trận thưởng <b>+25 sad</b>; <b>Xu</b> chỉ nhận qua nạp mô phỏng (VietQR / MoMo / Thẻ cào).</li>
             <li><b>Tài khoản & UID 8 số:</b> Đăng nhập/đăng ký đồng bộ Cloud Firebase, cấp UID tăng dần từ <b>00000001</b> → ∞, Profile trưng bày trực tiếp.</li>
             <li><b>Kho đồ (Inventory) & Shop mới:</b> Trang bị vật phẩm đã sở hữu trong Kho đồ; đồ mua rồi tự ẩn khỏi Shop, <b>Thẻ Đổi Tên</b> mua được nhiều lần.</li>
@@ -409,7 +409,7 @@
   <section id="profileScreen" class="screen pt-20 pb-5 px-3 sm:px-5 items-center">
     <div class="w-full max-w-5xl ui-surface rounded-3xl flex flex-col max-h-full overflow-hidden pop-in">
       <div class="px-4 py-3 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
-        <div class="font-display text-xl sm:text-2xl font-bold" style="color: var(--accent);">🪪 HỒ SƠ PLAYER</div>
+        <div class="font-display text-xl sm:text-2xl font-bold" style="color: var(--accent);">🪪 HỒ SƠ ĐẤU SĨ</div>
         <div class="flex items-center gap-2">
           <button id="profileInventoryBtn" class="ui-card rounded-lg px-3 py-1.5 text-xs font-bold hover:brightness-110">🎒 Kho đồ</button>
           <button id="profileLogoutBtn" class="bg-rose-500/20 border border-rose-400/50 text-rose-300 hover:bg-rose-500/30 rounded-lg px-3 py-1.5 text-xs font-bold">Đăng xuất</button>
@@ -438,9 +438,9 @@
           </div>
 
           <div class="ui-card rounded-2xl p-3.5 text-xs flex justify-between font-bold">
-            <span class="text-emerald-300">WIN: <b id="profWins">0</b></span>
-            <span class="text-amber-300">DRAW: <b id="profDraws">0</b></span>
-            <span class="text-rose-300">LOSE: <b id="profLosses">0</b></span>
+            <span class="text-emerald-300">Thắng: <b id="profWins">0</b></span>
+            <span class="text-amber-300">Hòa: <b id="profDraws">0</b></span>
+            <span class="text-rose-300">Thua: <b id="profLosses">0</b></span>
           </div>
 
           <div class="ui-card rounded-2xl p-3.5 space-y-2">
@@ -577,49 +577,102 @@
           </div>
         </div>
       </div>
-
-      <div id="roundBanner" class="text-center text-xs sm:text-sm font-extrabold py-1 px-4 rounded-full ui-surface mx-auto max-w-[92vw] truncate">
-        Chọn hành động của bạn (Phím 1 • 2 • 3)
-      </div>
-      <div id="pvpTurnBadge" class="hidden mx-auto text-[11px] font-black px-3 py-0.5 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-200">
-        ⏱️ Còn 20s chọn chiêu
+      <div class="flex items-center justify-center gap-2 flex-wrap">
+        <div id="roundBanner" class="ui-surface rounded-full px-4 py-1.5 text-xs sm:text-sm font-extrabold text-center" style="color: var(--accent);">
+          Chọn hành động của bạn (Phím 1 • 2 • 3)
+        </div>
+        <div id="pvpTurnBadge" class="hidden ui-surface rounded-full px-3 py-1.5 text-xs font-mono font-bold text-amber-300">
+          ⏱️ Còn 20s chọn chiêu
+        </div>
       </div>
     </div>
 
-    <div class="w-full max-w-2xl mx-auto pointer-events-auto pb-1">
-      <div class="grid grid-cols-3 gap-2 sm:gap-3">
-        <button id="btnReload" class="ui-surface rounded-2xl p-3 sm:p-4 flex flex-col items-center gap-1 border-emerald-400/50 hover:bg-emerald-500/20 active:scale-95 transition disabled:opacity-45 disabled:cursor-not-allowed">
-          <span class="text-2xl sm:text-3xl leading-none">🔋</span>
-          <span class="font-display font-bold text-sm sm:text-base text-emerald-300">Nạp đạn <span class="hidden sm:inline text-[11px] opacity-75">[1]</span></span>
-          <span id="subReload" class="text-[10px] sm:text-[11px] font-bold text-slate-300">+1 viên (0/2)</span>
-        </button>
-        <button id="btnShoot" class="ui-surface rounded-2xl p-3 sm:p-4 flex flex-col items-center gap-1 border-rose-400/50 hover:bg-rose-500/20 active:scale-95 transition disabled:opacity-45 disabled:cursor-not-allowed">
-          <span class="text-2xl sm:text-3xl leading-none">🔫</span>
-          <span class="font-display font-bold text-sm sm:text-base text-rose-300">Bắn <span class="hidden sm:inline text-[11px] opacity-75">[2]</span></span>
-          <span id="subShoot" class="text-[10px] sm:text-[11px] font-bold text-slate-300">Cần có đạn</span>
-        </button>
-        <button id="btnShield" class="ui-surface rounded-2xl p-3 sm:p-4 flex flex-col items-center gap-1 border-sky-400/50 hover:bg-sky-500/20 active:scale-95 transition disabled:opacity-45 disabled:cursor-not-allowed">
-          <span class="text-2xl sm:text-3xl leading-none">🛡️</span>
-          <span class="font-display font-bold text-sm sm:text-base text-sky-300">Khiên <span class="hidden sm:inline text-[11px] opacity-75">[3]</span></span>
-          <span class="text-[10px] sm:text-[11px] font-bold text-slate-300">Chặn mọi phát bắn</span>
-        </button>
-      </div>
+    <div class="w-full max-w-2xl mx-auto grid grid-cols-3 gap-2.5 pointer-events-auto pb-1">
+      <button id="btnReload" class="ui-surface rounded-2xl py-3 px-2 flex flex-col items-center gap-0.5 border-2 border-emerald-400/50 hover:border-emerald-300 disabled:opacity-45 transition active:scale-95">
+        <span class="text-xl sm:text-2xl">🔋</span>
+        <span class="font-display font-bold text-sm sm:text-base text-emerald-300">[1] Nạp Đạn</span>
+        <span id="subReload" class="text-[10px] text-slate-300 font-semibold">+1 viên (0/2)</span>
+      </button>
+      <button id="btnShoot" class="ui-surface rounded-2xl py-3 px-2 flex flex-col items-center gap-0.5 border-2 border-rose-400/50 hover:border-rose-300 disabled:opacity-45 transition active:scale-95">
+        <span class="text-xl sm:text-2xl">🔫</span>
+        <span class="font-display font-bold text-sm sm:text-base text-rose-300">[2] Bắn</span>
+        <span id="subShoot" class="text-[10px] text-slate-300 font-semibold">Cần có đạn</span>
+      </button>
+      <button id="btnShield" class="ui-surface rounded-2xl py-3 px-2 flex flex-col items-center gap-0.5 border-2 border-sky-400/50 hover:border-sky-300 disabled:opacity-45 transition active:scale-95">
+        <span class="text-xl sm:text-2xl">🛡️</span>
+        <span class="font-display font-bold text-sm sm:text-base text-sky-300">[3] Khiên</span>
+        <span class="text-[10px] text-slate-300 font-semibold">Bất khả xâm phạm</span>
+      </button>
     </div>
   </section>
 
-  <!-- MODAL CHỌN ĐỘ KHÓ ĐẤU BOT AI (PLAY) -->
+  <!-- MODAL CHỌN ĐỘ KHÓ AI -->
   <div id="modeModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
-    <div class="w-full max-w-md ui-surface rounded-3xl p-5 space-y-3 pop-in">
+    <div class="w-full max-w-sm ui-surface rounded-3xl p-5 space-y-3 pop-in">
       <div class="flex items-center justify-between">
-        <div class="font-display text-2xl font-bold" style="color: var(--accent);">🤖 ĐẤU VỚI BOT (AI)</div>
+        <div class="font-display text-2xl font-bold" style="color: var(--accent);">🤖 ĐẤU VỚI BOT AI</div>
         <button id="modeCloseBtn" class="text-sm font-bold px-2 py-1 rounded-lg hover:bg-white/10">✕</button>
       </div>
-      <div class="ui-card rounded-2xl p-4 space-y-3">
-        <p class="text-xs text-slate-300">Chế độ <b>Play</b> chỉ đấu luyện tập với máy tính AI. Mỗi trận nhận <b>+25 sad</b> (không tính điểm Rank).</p>
+      <div class="grid grid-cols-1 gap-2">
+        <button data-diff="easy" class="mode-ai-btn ui-card rounded-2xl p-3.5 text-left flex items-center justify-between hover:bg-white/10">
+          <div><div class="font-extrabold text-sm text-emerald-300">🌱 AI Dễ</div><div class="text-[11px] text-slate-300">Phù hợp làm quen luật 007.</div></div>
+          <span class="text-xs font-black px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300">Chọn</span>
+        </button>
+        <button data-diff="normal" class="mode-ai-btn ui-card rounded-2xl p-3.5 text-left flex items-center justify-between hover:bg-white/10">
+          <div><div class="font-extrabold text-sm text-amber-300">⚡ AI Thường</div><div class="text-[11px] text-slate-300">Cân bằng giữa nạp, thủ và bắn.</div></div>
+          <span class="text-xs font-black px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300">Chọn</span>
+        </button>
+        <button data-diff="hard" class="mode-ai-btn ui-card rounded-2xl p-3.5 text-left flex items-center justify-between hover:bg-white/10">
+          <div><div class="font-extrabold text-sm text-rose-300">🔥 AI Khó</div><div class="text-[11px] text-slate-300">Bắt bài khiên/nạp khá rát.</div></div>
+          <span class="text-xs font-black px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-300">Chọn</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL NẠP XU (THANH TOÁN TỰ ĐỘNG VIETQR) -->
+  <div id="topupModal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="w-full max-w-md ui-surface rounded-3xl p-5 space-y-3 pop-in max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <div class="font-display text-2xl font-bold text-amber-300">🪙 NẠP XU TỰ ĐỘNG</div>
+        <button id="topupCloseBtn" class="text-sm font-bold px-2 py-1 rounded-lg hover:bg-white/10">✕</button>
+      </div>
+
+      <!-- Bước 1: Chọn gói Xu & phương thức -->
+      <div id="topupStepSelect" class="space-y-3">
         <div class="grid grid-cols-3 gap-2">
-          <button data-diff="easy" class="mode-ai-btn bg-emerald-600/85 hover:bg-emerald-500 py-3 rounded-xl text-sm font-black text-white">Dễ</button>
-          <button data-diff="normal" class="mode-ai-btn bg-amber-500 hover:bg-amber-400 py-3 rounded-xl text-sm font-black text-slate-950">Thường</button>
-          <button data-diff="hard" class="mode-ai-btn bg-rose-600/85 hover:bg-rose-500 py-3 rounded-xl text-sm font-black text-white">Khó</button>
+          <button data-pm="vietqr" class="topup-pm py-2 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950">VietQR</button>
+          <button data-pm="momo" class="topup-pm py-2 rounded-xl text-xs font-extrabold bg-white/10 text-slate-300">MoMo</button>
+          <button data-pm="bank" class="topup-pm py-2 rounded-xl text-xs font-extrabold bg-white/10 text-slate-300">Chuyển khoản</button>
+        </div>
+        <div id="topupPacks" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+        <button id="topupCreateOrderBtn" class="btn-primary w-full py-3 rounded-xl font-display font-bold text-lg text-white">💳 Tạo đơn thanh toán</button>
+      </div>
+
+      <!-- Bước 2: Mã QR & Kiểm tra thanh toán tự động -->
+      <div id="topupStepPay" class="hidden space-y-3 text-center">
+        <div class="bg-white rounded-2xl p-3 inline-block mx-auto shadow-xl">
+          <img id="topupQrImg" alt="Mã QR thanh toán" class="w-48 h-48 object-contain" />
+        </div>
+        <div class="ui-card rounded-2xl p-3 text-left text-xs space-y-1.5">
+          <div class="flex justify-between gap-2"><span class="text-slate-400">Ngân hàng:</span><b id="topupBankName" class="text-white">MB Bank</b></div>
+          <div class="flex justify-between gap-2"><span class="text-slate-400">Số tiền:</span><b id="topupAmountText" class="text-amber-300 font-mono">0đ</b></div>
+          <div class="flex justify-between gap-2"><span class="text-slate-400">Nhận được:</span><b id="topupXuText" class="text-emerald-300">0 Xu</b></div>
+          <div class="flex justify-between items-center gap-2 pt-1 border-t border-white/10">
+            <span class="text-slate-400">Nội dung CK:</span>
+            <span class="flex items-center gap-1.5">
+              <b id="topupOrderCode" class="font-mono text-sky-300">NAP00000001</b>
+              <button id="topupCopyCodeBtn" type="button" class="text-[10px] px-2 py-0.5 rounded bg-white/15 hover:bg-white/25 font-bold">Copy</button>
+            </span>
+          </div>
+        </div>
+        <div id="topupTimerText" class="text-xs font-mono text-amber-200">⏱️ Hết hạn sau: 05:00</div>
+        <div id="topupStatusText" class="text-xs font-bold text-slate-300 bg-black/35 rounded-xl py-2 px-3 border border-white/10">
+          ⏳ Đang chờ hệ thống xác nhận giao dịch...
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <button id="topupBackBtn" type="button" class="ui-card py-2.5 rounded-xl text-xs font-bold">← Đổi gói</button>
+          <button id="topupVerifyBtn" type="button" class="btn-primary py-2.5 rounded-xl text-xs font-black text-white">✅ Kiểm tra & Cộng Xu</button>
         </div>
       </div>
     </div>
@@ -687,12 +740,12 @@
         <div>
           <label class="text-xs font-bold text-slate-300">Mật khẩu (tối thiểu 6 ký tự)</label>
           <div class="relative mt-1">
-            <input id="authPass" type="password" required minlength="6" placeholder="VD: Dausi@123" class="w-full bg-black/40 border border-white/20 rounded-xl px-3 py-2 pr-10 text-sm outline-none focus:border-sky-400" />
+            <input id="authPass" type="password" required minlength="6" placeholder="VD: StarGun@123" class="w-full bg-black/40 border border-white/20 rounded-xl px-3 py-2 pr-10 text-sm outline-none focus:border-sky-400" />
             <button id="authTogglePass" type="button" class="absolute right-2 top-1/2 -translate-y-1/2 text-xs px-1.5 py-0.5 rounded hover:bg-white/10 text-slate-300" title="Hiện/Ẩn mật khẩu">👁️</button>
           </div>
           <!-- Bảng gợi ý yêu cầu mật khẩu khi đăng ký -->
           <div id="authPassHint" class="hidden mt-1.5 text-[10px] text-slate-300 bg-black/30 border border-white/10 rounded-lg px-2.5 py-1.5 space-y-0.5">
-            <div class="font-bold text-amber-300 mb-0.5">Gợi ý đạt chuẩn Firebase (VD: Dausi@123):</div>
+            <div class="font-bold text-amber-300 mb-0.5">Gợi ý đạt chuẩn Firebase (VD: StarGun@123):</div>
             <div class="grid grid-cols-2 gap-x-2 gap-y-0.5">
               <span id="pwChkLen">○ ≥ 6 ký tự</span>
               <span id="pwChkLower">○ Chữ thường (a-z)</span>
@@ -712,26 +765,6 @@
         <button id="authSubmitBtn" type="submit" class="btn-primary w-full py-2.5 rounded-xl font-display font-bold text-base text-white">Đăng nhập</button>
       </form>
       <p class="text-[11px] text-slate-400 text-center">Tài khoản đăng ký sẽ được cấp UID 8 số tự động từ <b>00000001</b> → ∞.</p>
-    </div>
-  </div>
-
-  <!-- MODAL NẠP XU (MÔ PHỎNG) -->
-   <div id="topupModal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
-    <div class="w-full max-w-md ui-surface rounded-3xl p-5 space-y-3 pop-in">
-      <div class="flex items-center justify-between">
-        <div class="font-display text-2xl font-bold text-amber-300">🪙 NẠP XU</div>
-        <button id="topupCloseBtn" class="text-sm font-bold px-2 py-1 rounded-lg hover:bg-white/10">✕</button>
-      </div>
-      <div class="text-[11px] font-bold bg-amber-500/15 border border-amber-400/40 text-amber-200 rounded-xl px-3 py-2 text-center">
-        ⚠️ Chế độ mô phỏng thử nghiệm — không trừ tiền thật.
-      </div>
-      <div class="grid grid-cols-3 gap-2">
-        <button data-pm="vietqr" class="topup-pm py-2 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950">VietQR</button>
-        <button data-pm="momo" class="topup-pm py-2 rounded-xl text-xs font-extrabold bg-white/10 text-slate-300">MoMo</button>
-        <button data-pm="card" class="topup-pm py-2 rounded-xl text-xs font-extrabold bg-white/10 text-slate-300">Thẻ cào</button>
-      </div>
-      <div id="topupPacks" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
-      <button id="topupConfirmBtn" class="btn-primary w-full py-3 rounded-xl font-display font-bold text-lg text-white">✅ Xác nhận nạp (Mô phỏng)</button>
     </div>
   </div>
 
@@ -767,48 +800,48 @@
     // ============================================================
     const SKINS = [
       { id: 'default', name: 'Tân Binh 007', desc: 'Bộ giáp tiêu chuẩn gọn nhẹ, cân bằng tốc độ.', sad: 0, xu: 0, body: '#334155', accent: '#fbbf24', cape: '#b45309', visor: '#38bdf8', gun: '#1e293b' },
-    //  { id: 'shadow_sad', name: 'Bóng Đêm Sad', desc: 'Sát thủ đêm đen với áo choàng tím huyền bí.', sad: 500000, xu: 100, body: '#1e1b4b', accent: '#a855f7', cape: '#4c1d95', visor: '#e879f9', gun: '#0f172a' },
-    //  { id: 'cyber_ronin', name: 'Cyber Ronin', desc: 'Chiến binh neon tương lai từ Tokyo 2099.', sad: 650000, xu: 130, body: '#0f172a', accent: '#22d3ee', cape: '#0891b2', visor: '#67e8f9', gun: '#164e63' },
-    //  { id: 'frost_valkyrie', name: 'Băng Giá Valkyrie', desc: 'Giáp tinh thể băng phát sáng lạnh buốt.', sad: 750000, xu: 150, body: '#1e3a5f', accent: '#bae6fd', cape: '#0284c7', visor: '#e0f2fe', gun: '#0c4a6e' },
-    //  { id: 'inferno_duke', name: 'Hỏa Ngục Bá Tước', desc: 'Chúa tể dung nham với khẩu pháo rực lửa.', sad: 900000, xu: 180, body: '#450a0a', accent: '#fb923c', cape: '#dc2626', visor: '#fef08a', gun: '#2a0808' },
-    //  { id: 'emerald_ninja', name: 'Lục Bảo Nhẫn Giả', desc: 'Nhẫn giả ngọc bích thoắt ẩn thoắt hiện.', sad: 1200000, xu: 220, body: '#064e3b', accent: '#34d399', cape: '#047857', visor: '#a7f3d0', gun: '#022c22' },
-    //  { id: 'gold_emperor', name: 'Hoàng Kim Đế Vương', desc: 'Trang phục tối thượng ánh vàng vương giả.', sad: 2000000, xu: 350, body: '#422006', accent: '#facc15', cape: '#ca8a04', visor: '#fef9c3', gun: '#713f12' },
-    //  { id: 'celestial_void', name: 'Thần Vũ Trụ (Xu)', desc: '★ ĐỘC QUYỀN XU • Vòng sao quỹ đạo, hào quang tím-cyan & tia năng lượng bay quanh.', sad: 0, xu: 450, xuOnly: true, fx: 'void', body: '#171033', accent: '#38bdf8', cape: '#6d28d9', visor: '#f0abfc', gun: '#0f172a', glow: '#a855f7' },
-    //  { id: 'phoenix_sovereign', name: 'Phượng Hoàng Chí Tôn (Xu)', desc: '★ ĐỘC QUYỀN XU • Đôi cánh lửa rực cháy, vương miện hào quang & tàn lửa bay lên.', sad: 0, xu: 600, xuOnly: true, fx: 'phoenix', body: '#3b0707', accent: '#fde047', cape: '#ef4444', visor: '#fef08a', gun: '#7c2d12', glow: '#fb923c' }
+      { id: 'shadow_sad', name: 'Bóng Đêm Sad', desc: 'Sát thủ đêm đen với áo choàng tím huyền bí.', sad: 500000, xu: 100, body: '#1e1b4b', accent: '#a855f7', cape: '#4c1d95', visor: '#e879f9', gun: '#0f172a' },
+      { id: 'cyber_ronin', name: 'Cyber Ronin', desc: 'Chiến binh neon tương lai từ Tokyo 2099.', sad: 650000, xu: 130, body: '#0f172a', accent: '#22d3ee', cape: '#0891b2', visor: '#67e8f9', gun: '#164e63' },
+      { id: 'frost_valkyrie', name: 'Băng Giá Valkyrie', desc: 'Giáp tinh thể băng phát sáng lạnh buốt.', sad: 750000, xu: 150, body: '#1e3a5f', accent: '#bae6fd', cape: '#0284c7', visor: '#e0f2fe', gun: '#0c4a6e' },
+      { id: 'inferno_duke', name: 'Hỏa Ngục Bá Tước', desc: 'Chúa tể dung nham với khẩu pháo rực lửa.', sad: 900000, xu: 180, body: '#450a0a', accent: '#fb923c', cape: '#dc2626', visor: '#fef08a', gun: '#2a0808' },
+      { id: 'emerald_ninja', name: 'Lục Bảo Nhẫn Giả', desc: 'Nhẫn giả ngọc bích thoắt ẩn thoắt hiện.', sad: 1200000, xu: 220, body: '#064e3b', accent: '#34d399', cape: '#047857', visor: '#a7f3d0', gun: '#022c22' },
+      { id: 'gold_emperor', name: 'Hoàng Kim Đế Vương', desc: 'Trang phục tối thượng ánh vàng vương giả.', sad: 2000000, xu: 350, body: '#422006', accent: '#facc15', cape: '#ca8a04', visor: '#fef9c3', gun: '#713f12' },
+      { id: 'celestial_void', name: 'Thần Vũ Trụ (Xu)', desc: '★ ĐỘC QUYỀN XU • Vòng sao quỹ đạo, hào quang tím-cyan & tia năng lượng bay quanh.', sad: 0, xu: 450, xuOnly: true, fx: 'void', body: '#171033', accent: '#38bdf8', cape: '#6d28d9', visor: '#f0abfc', gun: '#0f172a', glow: '#a855f7' },
+      { id: 'phoenix_sovereign', name: 'Phượng Hoàng Chí Tôn (Xu)', desc: '★ ĐỘC QUYỀN XU • Đôi cánh lửa rực cháy, vương miện hào quang & tàn lửa bay lên.', sad: 0, xu: 600, xuOnly: true, fx: 'phoenix', body: '#3b0707', accent: '#fde047', cape: '#ef4444', visor: '#fef08a', gun: '#7c2d12', glow: '#fb923c' }
     ];
 
     const GUNS = [
       { id: 'gun_default', name: 'Lục 007 Tiêu Chuẩn', desc: 'Khẩu súng lục cổ điển gọn nhẹ, dễ kiểm soát.', sad: 0, xu: 0, body: '#1e293b', accent: '#fbbf24', muzzle: '#fef08a', bullet: '#fef08a', glow: '#f97316', style: 'pistol' },
-    //  { id: 'gun_shadow', name: 'Giảm Thanh Bóng Đêm', desc: 'Nòng dài giảm thanh phủ tím huyền bí.', sad: 500000, xu: 100, body: '#1e1b4b', accent: '#a855f7', muzzle: '#e879f9', bullet: '#e879f9', glow: '#a855f7', style: 'silencer' },
-    //  { id: 'gun_cyber', name: 'Pháo Plasma Cyber', desc: 'Khẩu plasma tương lai bắn ra tia cyan rực sáng.', sad: 600000, xu: 120, body: '#0f172a', accent: '#22d3ee', muzzle: '#67e8f9', bullet: '#22d3ee', glow: '#06b6d4', style: 'plasma' },
-    //  { id: 'gun_ice', name: 'Nỏ Băng Tinh Thể', desc: 'Súng tinh thể băng giá phóng tia sương lạnh.', sad: 750000, xu: 150, body: '#0c4a6e', accent: '#bae6fd', muzzle: '#e0f2fe', bullet: '#bae6fd', glow: '#38bdf8', style: 'crystal' },
-    //  { id: 'gun_inferno', name: 'Đại Pháo Long Hỏa', desc: 'Pháo hạng nặng rực lửa thiêu đốt sàn đấu.', sad: 900000, xu: 180, body: '#450a0a', accent: '#fb923c', muzzle: '#fef08a', bullet: '#fb923c', glow: '#ef4444', style: 'cannon' },
-    //  { id: 'gun_emerald', name: 'Lục Bảo Song Nòng', desc: 'Mẫu súng ngọc bích hai nòng sắc bén chuẩn xác.', sad: 1100000, xu: 210, body: '#064e3b', accent: '#34d399', muzzle: '#a7f3d0', bullet: '#34d399', glow: '#10b981', style: 'dual' },
-    //  { id: 'gun_gold', name: 'Thánh Súng Hoàng Kim', desc: 'Vũ khí tối thượng đúc vàng lấp lánh vương giả.', sad: 1800000, xu: 320, body: '#713f12', accent: '#facc15', muzzle: '#fef9c3', bullet: '#facc15', glow: '#f59e0b', style: 'royal' }
+      { id: 'gun_shadow', name: 'Giảm Thanh Bóng Đêm', desc: 'Nòng dài giảm thanh phủ tím huyền bí.', sad: 500000, xu: 100, body: '#1e1b4b', accent: '#a855f7', muzzle: '#e879f9', bullet: '#e879f9', glow: '#a855f7', style: 'silencer' },
+      { id: 'gun_cyber', name: 'Pháo Plasma Cyber', desc: 'Khẩu plasma tương lai bắn ra tia cyan rực sáng.', sad: 600000, xu: 120, body: '#0f172a', accent: '#22d3ee', muzzle: '#67e8f9', bullet: '#22d3ee', glow: '#06b6d4', style: 'plasma' },
+      { id: 'gun_ice', name: 'Nỏ Băng Tinh Thể', desc: 'Súng tinh thể băng giá phóng tia sương lạnh.', sad: 750000, xu: 150, body: '#0c4a6e', accent: '#bae6fd', muzzle: '#e0f2fe', bullet: '#bae6fd', glow: '#38bdf8', style: 'crystal' },
+      { id: 'gun_inferno', name: 'Đại Pháo Long Hỏa', desc: 'Pháo hạng nặng rực lửa thiêu đốt sàn đấu.', sad: 900000, xu: 180, body: '#450a0a', accent: '#fb923c', muzzle: '#fef08a', bullet: '#fb923c', glow: '#ef4444', style: 'cannon' },
+      { id: 'gun_emerald', name: 'Lục Bảo Song Nòng', desc: 'Mẫu súng ngọc bích hai nòng sắc bén chuẩn xác.', sad: 1100000, xu: 210, body: '#064e3b', accent: '#34d399', muzzle: '#a7f3d0', bullet: '#34d399', glow: '#10b981', style: 'dual' },
+      { id: 'gun_gold', name: 'Thánh Súng Hoàng Kim', desc: 'Vũ khí tối thượng đúc vàng lấp lánh vương giả.', sad: 1800000, xu: 320, body: '#713f12', accent: '#facc15', muzzle: '#fef9c3', bullet: '#facc15', glow: '#f59e0b', style: 'royal' }
     ];
 
     const BGS = [
       { id: 'bg_default', name: 'Đấu Trường Hoàng Hôn', desc: 'Bầu trời ráng chiều cổ điển đầy khí thế.', sad: 0, xu: 0, c1: '#1e1b4b', c2: '#9a3412', c3: '#0f172a' },
-    //  { id: 'bg_forest', name: 'Rừng Đom Đóm', desc: 'Khu rừng huyền ảo lấp lánh ánh sáng xanh.', sad: 500000, xu: 100, c1: '#052e16', c2: '#065f46', c3: '#022c22' },
-    //  { id: 'bg_cyber', name: 'Thành Phố Cyber', desc: 'Đường chân trời rực sáng đèn neon tương lai.', sad: 650000, xu: 130, c1: '#090d1e', c2: '#1e1b4b', c3: '#083344' },
-    //  { id: 'bg_snow', name: 'Đỉnh Núi Cực Quang', desc: 'Dải cực quang xanh lung linh giữa tuyết rơi.', sad: 800000, xu: 160, c1: '#0c2340', c2: '#1d4e89', c3: '#0f172a' },
-    //  { id: 'bg_temple', name: 'Thần Điện Rồng Lửa', desc: 'Thánh địa đỏ rực dưới ánh trăng hoàng kim.', sad: 1000000, xu: 200, c1: '#2a0808', c2: '#7f1d1d', c3: '#1c0505' }
+      { id: 'bg_forest', name: 'Rừng Đom Đóm', desc: 'Khu rừng huyền ảo lấp lánh ánh sáng xanh.', sad: 500000, xu: 100, c1: '#052e16', c2: '#065f46', c3: '#022c22' },
+      { id: 'bg_cyber', name: 'Thành Phố Cyber', desc: 'Đường chân trời rực sáng đèn neon tương lai.', sad: 650000, xu: 130, c1: '#090d1e', c2: '#1e1b4b', c3: '#083344' },
+      { id: 'bg_snow', name: 'Đỉnh Núi Cực Quang', desc: 'Dải cực quang xanh lung linh giữa tuyết rơi.', sad: 800000, xu: 160, c1: '#0c2340', c2: '#1d4e89', c3: '#0f172a' },
+      { id: 'bg_temple', name: 'Thần Điện Rồng Lửa', desc: 'Thánh địa đỏ rực dưới ánh trăng hoàng kim.', sad: 1000000, xu: 200, c1: '#2a0808', c2: '#7f1d1d', c3: '#1c0505' }
     ];
 
     const ARENAS = [
       { id: 'arena_default', name: 'Sàn Đấu Tiêu Chuẩn', desc: 'Mặt sàn đá xám viền vàng cổ điển.', sad: 0, xu: 0, top: '#334155', edge: '#fbbf24', line: '#f8fafc' },
-    //  { id: 'arena_neon', name: 'Sàn Lưới Neon', desc: 'Mặt kính phản quang phát sáng sắc cyan.', sad: 500000, xu: 100, top: '#0f172a', edge: '#22d3ee', line: '#d946ef' },
-    //  { id: 'arena_ice', name: 'Sàn Băng Vĩnh Cửu', desc: 'Bề mặt băng trong suốt mát lạnh.', sad: 600000, xu: 120, top: '#1e3a5f', edge: '#bae6fd', line: '#38bdf8' },
-    //  { id: 'arena_magma', name: 'Sàn Dung Nham', desc: 'Đá núi lửa nứt rãnh rực sáng đỏ cam.', sad: 750000, xu: 150, top: '#2a0d0f', edge: '#fb923c', line: '#ef4444' },
-    //  { id: 'arena_jade', name: 'Sàn Ngọc Bích', desc: 'Ngọc thạch quý chạm khắc đường vân vàng.', sad: 900000, xu: 180, top: '#064e3b', edge: '#facc15', line: '#34d399' }
+      { id: 'arena_neon', name: 'Sàn Lưới Neon', desc: 'Mặt kính phản quang phát sáng sắc cyan.', sad: 500000, xu: 100, top: '#0f172a', edge: '#22d3ee', line: '#d946ef' },
+      { id: 'arena_ice', name: 'Sàn Băng Vĩnh Cửu', desc: 'Bề mặt băng trong suốt mát lạnh.', sad: 600000, xu: 120, top: '#1e3a5f', edge: '#bae6fd', line: '#38bdf8' },
+      { id: 'arena_magma', name: 'Sàn Dung Nham', desc: 'Đá núi lửa nứt rãnh rực sáng đỏ cam.', sad: 750000, xu: 150, top: '#2a0d0f', edge: '#fb923c', line: '#ef4444' },
+      { id: 'arena_jade', name: 'Sàn Ngọc Bích', desc: 'Ngọc thạch quý chạm khắc đường vân vàng.', sad: 900000, xu: 180, top: '#064e3b', edge: '#facc15', line: '#34d399' }
     ];
 
     const UIS = [
       { id: 'ui_default', name: 'Hoàng Kim Cổ Điển', desc: 'Giao diện mặc định ấm áp và sắc nét.', sad: 0, xu: 0, preview: ['#f59e0b', '#0f172a'] },
-    //  { id: 'ui_neon', name: 'Cyber Neon', desc: 'Tông cyan – tím đậm chất khoa học viễn tưởng.', sad: 500000, xu: 100, preview: ['#22d3ee', '#090d1e'] },
-    //  { id: 'ui_ice', name: 'Băng Giá Arctic', desc: 'Sắc xanh băng trong trẻo và dịu mắt.', sad: 600000, xu: 120, preview: ['#38bdf8', '#0f1c30'] },
-    //  { id: 'ui_inferno', name: 'Hỏa Ngục Inferno', desc: 'Đỏ cam rực cháy mang tinh thần chiến đấu.', sad: 750000, xu: 150, preview: ['#ef4444', '#1c0a0c'] },
-    //  { id: 'ui_emerald', name: 'Lục Bảo Emerald', desc: 'Xanh ngọc sang trọng điểm xuyết ánh vàng.', sad: 850000, xu: 170, preview: ['#10b981', '#061c16'] }
+      { id: 'ui_neon', name: 'Cyber Neon', desc: 'Tông cyan – tím đậm chất khoa học viễn tưởng.', sad: 500000, xu: 100, preview: ['#22d3ee', '#090d1e'] },
+      { id: 'ui_ice', name: 'Băng Giá Arctic', desc: 'Sắc xanh băng trong trẻo và dịu mắt.', sad: 600000, xu: 120, preview: ['#38bdf8', '#0f1c30'] },
+      { id: 'ui_inferno', name: 'Hỏa Ngục Inferno', desc: 'Đỏ cam rực cháy mang tinh thần chiến đấu.', sad: 750000, xu: 150, preview: ['#ef4444', '#1c0a0c'] },
+      { id: 'ui_emerald', name: 'Lục Bảo Emerald', desc: 'Xanh ngọc sang trọng điểm xuyết ánh vàng.', sad: 850000, xu: 170, preview: ['#10b981', '#061c16'] }
     ];
 
     const AVATARS = [
@@ -823,117 +856,130 @@
     ];
 
     const TOPUP_PACKS = [
-      { xu: 100, vnd: '10.000đ' },
-      { xu: 200, vnd: '20.000đ' },
-      { xu: 500, vnd: '50.000đ' },
-      { xu: 1000, vnd: '100.000đ' },
-      { xu: 2000, vnd: '200.000đ' },
-      { xu: 5000, vnd: '500.000đ' }
+      { xu: 50, vnd: '10.000đ', amount: 10000 },
+      { xu: 120, vnd: '20.000đ', amount: 20000 },
+      { xu: 300, vnd: '50.000đ', amount: 50000 },
+      { xu: 650, vnd: '100.000đ', amount: 100000 },
+      { xu: 1400, vnd: '200.000đ', amount: 200000 },
+      { xu: 3800, vnd: '500.000đ', amount: 500000 }
     ];
 
-    //const BOT_POOL = [
-    //  { uid: '90000101', displayName: '[BOT] Kaito', avatar: 'av3', sad: 520400, rankPoints: 980, equipped: { skin: 'cyber_ronin', gun: 'gun_cyber', arena: 'arena_neon', bg: 'bg_cyber', ui: 'ui_neon' }, isBot: true },
-    //  { uid: '90000102', displayName: '[BOT] HanaIce', avatar: 'av4', sad: 380200, rankPoints: 760, equipped: { skin: 'frost_valkyrie', gun: 'gun_ice', arena: 'arena_ice', bg: 'bg_snow', ui: 'ui_ice' }, isBot: true },
-    //  { uid: '90000103', displayName: '[BOT] BlazeX', avatar: 'av5', sad: 810000, rankPoints: 1240, equipped: { skin: 'inferno_duke', gun: 'gun_inferno', arena: 'arena_magma', bg: 'bg_temple', ui: 'ui_inferno' }, isBot: true },
-    //  { uid: '90000104', displayName: '[BOT] JadeFox', avatar: 'av6', sad: 295000, rankPoints: 540, equipped: { skin: 'emerald_ninja', gun: 'gun_emerald', arena: 'arena_jade', bg: 'bg_forest', ui: 'ui_emerald' }, isBot: true },
-    //  { uid: '90000105', displayName: '[BOT] ShadowVN', avatar: 'av2', sad: 640500, rankPoints: 890, equipped: { skin: 'shadow_sad', gun: 'gun_shadow', arena: 'arena_neon', bg: 'bg_forest', ui: 'ui_neon' }, isBot: true },
-    //  { uid: '90000106', displayName: '[BOT] GoldenRex', avatar: 'av7', sad: 1450000, rankPoints: 1580, equipped: { skin: 'gold_emperor', gun: 'gun_gold', arena: 'arena_jade', bg: 'bg_temple', ui: 'ui_default' }, isBot: true },
-    //  { uid: '90000107', displayName: '[BOT] Pinky007', avatar: 'av8', sad: 125000, rankPoints: 260, equipped: { skin: 'default', gun: 'gun_default', arena: 'arena_default', bg: 'bg_default', ui: 'ui_default' }, isBot: true },
-    //  { uid: '90000108', displayName: '[BOT] ZeroTwo', avatar: 'av1', sad: 430000, rankPoints: 620, equipped: { skin: 'cyber_ronin', gun: 'gun_ice', arena: 'arena_ice', bg: 'bg_cyber', ui: 'ui_ice' }, isBot: true }
-    //];
+    // Cấu hình tài khoản nhận VietQR (đã đồng bộ với Render + PayOS)
+    const PAYMENT_CONFIG = {
+      bankId: 'MB',
+      bankName: 'MB Bank',
+      accountNo: '0949857924',
+      accountName: 'STAR GUN'
+    };
 
     // ============================================================
-    // 2. HÀM TIỆN ÍCH, HỆ THỐNG 5 BẬC RANK, ÂM THANH & THÔNG BÁO
+    // 2. TIỆN ÍCH CHUNG, ÂM THANH & HỆ THỐNG 5 BẬC / 19 LOGO RANK
     // ============================================================
-    let soundMuted = false;
-    try { soundMuted = localStorage.getItem('dausi007_muted') === '1'; } catch {}
+    let soundMuted = localStorage.getItem('dausi007_muted') === '1';
     let audioCtx = null;
 
     const fmt = (n) => Number(n || 0).toLocaleString('vi-VN');
-    const formatUid = (num) => String(num || 1).padStart(8, '0');
+    const formatUid = (num) => String(Math.max(1, Math.floor(Number(num || 1)))).padStart(8, '0');
     const findItem = (list, id) => list.find(x => x.id === id) || list[0];
+
+    const RANK_IMG_MAP = {
+      'Dirt I': 'https://i.ibb.co/7JfmFQvH/image.png',
+      'Dirt II': 'https://i.ibb.co/MDp59bxM/image.png',
+      'Dirt III': 'https://i.ibb.co/C3vgkryp/image.png',
+      'Silver I': 'https://i.ibb.co/WvqB2qdM/image.png',
+      'Silver II': 'https://i.ibb.co/tT4BXfZc/image.png',
+      'Silver III': 'https://i.ibb.co/3ys1m2Rv/image.png',
+      'Iron I': 'https://i.ibb.co/xKXYxx9V/image.png',
+      'Iron II': 'https://i.ibb.co/ch187bKc/image.png',
+      'Iron III': 'https://i.ibb.co/VcFYLWC0/image.png',
+      'Gold I': 'https://i.ibb.co/tw1mXc58/image.png',
+      'Gold II': 'https://i.ibb.co/Cpy0WFDr/image.png',
+      'Gold III': 'https://i.ibb.co/s9fhqfP1/image.png',
+      'Gold IV': 'https://i.ibb.co/KjRPdP6G/image.png',
+      'Gold V': 'https://i.ibb.co/0yzRPND5/image.png',
+      'Diamond I': 'https://i.ibb.co/zTTtHyhn/image.png',
+      'Diamond II': 'https://i.ibb.co/DDyS0pHd/image.png',
+      'Diamond III': 'https://i.ibb.co/krw8791/image.png',
+      'Diamond IV': 'https://i.ibb.co/8nqZKxvF/image.png',
+      'Diamond V': 'https://i.ibb.co/BVpbqzXk/image.png'
+    };
+
+    const RANK_TIER_FALLBACK_MAP = {
+      'Dirt I': 'dirt', 'Dirt II': 'dirt', 'Dirt III': 'dirt',
+      'Silver I': 'silver', 'Silver II': 'silver', 'Silver III': 'silver',
+      'Iron I': 'iron', 'Iron II': 'iron', 'Iron III': 'iron',
+      'Gold I': 'gold', 'Gold II': 'gold', 'Gold III': 'gold', 'Gold IV': 'gold', 'Gold V': 'gold',
+      'Diamond I': 'diamond', 'Diamond II': 'diamond', 'Diamond III': 'diamond', 'Diamond IV': 'diamond', 'Diamond V': 'diamond'
+    };
 
     const RANK_TIERS = [
       {
-        id: 'dirt', name: 'Dirt', color: '#c08457', color2: '#7c4a26', border: 'rgba(192,132,87,0.55)',
+        id: 'dirt', name: 'Dirt', color: '#d69e6c', color2: '#7c4a26',
         divisions: [
-          { name: 'Dirt I', min: 0, max: 25, img: 'https://i.ibb.co/7JfmFQvH/image.png' },
-          { name: 'Dirt II', min: 26, max: 50, img: 'https://i.ibb.co/MDp59bxM/image.png' },
-          { name: 'Dirt III', min: 51, max: 75, img: 'https://i.ibb.co/C3vgkryp/image.png' }
+          { name: 'Dirt I', min: 0, max: 25 },
+          { name: 'Dirt II', min: 26, max: 50 },
+          { name: 'Dirt III', min: 51, max: 75 }
         ]
       },
       {
-        id: 'silver', name: 'Silver', color: '#e2e8f0', color2: '#64748b', border: 'rgba(203,213,225,0.6)',
+        id: 'silver', name: 'Silver', color: '#cbd5e1', color2: '#64748b',
         divisions: [
-          { name: 'Silver I', min: 76, max: 125, img: 'https://i.ibb.co/WvqB2qdM/image.png' },
-          { name: 'Silver II', min: 126, max: 175, img: 'https://i.ibb.co/tT4BXfZc/image.png' },
-          { name: 'Silver III', min: 176, max: 225, img: 'https://i.ibb.co/3ys1m2Rv/image.png' }
+          { name: 'Silver I', min: 76, max: 125 },
+          { name: 'Silver II', min: 126, max: 175 },
+          { name: 'Silver III', min: 176, max: 225 }
         ]
       },
       {
-        id: 'iron', name: 'Iron', color: '#93c5fd', color2: '#475569', border: 'rgba(147,197,253,0.55)',
+        id: 'iron', name: 'Iron', color: '#93c5fd', color2: '#475569',
         divisions: [
-          { name: 'Iron I', min: 226, max: 325, img: 'https://i.ibb.co/xKXYxx9V/image.png' },
-          { name: 'Iron II', min: 326, max: 425, img: 'https://i.ibb.co/ch187bKc/image.png' },
-          { name: 'Iron III', min: 426, max: 525, img: 'https://i.ibb.co/VcFYLWC0/image.png' }
+          { name: 'Iron I', min: 226, max: 325 },
+          { name: 'Iron II', min: 326, max: 425 },
+          { name: 'Iron III', min: 426, max: 525 }
         ]
       },
       {
-        id: 'gold', name: 'Gold', color: '#facc15', color2: '#b45309', border: 'rgba(250,204,21,0.65)',
+        id: 'gold', name: 'Gold', color: '#facc15', color2: '#b45309',
         divisions: [
-          { name: 'Gold I', min: 526, max: 650, img: 'https://i.ibb.co/tw1mXc58/image.png' },
-          { name: 'Gold II', min: 651, max: 775, img: 'https://i.ibb.co/Cpy0WFDr/image.png' },
-          { name: 'Gold III', min: 776, max: 900, img: 'https://i.ibb.co/s9fhqfP1/image.png' },
-          { name: 'Gold IV', min: 901, max: 1025, img: 'https://i.ibb.co/KjRPdP6G/image.png' },
-          { name: 'Gold V', min: 1026, max: 1150, img: 'https://i.ibb.co/0yzRPND5/image.png' }
+          { name: 'Gold I', min: 526, max: 650 },
+          { name: 'Gold II', min: 651, max: 775 },
+          { name: 'Gold III', min: 776, max: 900 },
+          { name: 'Gold IV', min: 901, max: 1025 },
+          { name: 'Gold V', min: 1026, max: 1150 }
         ]
       },
       {
-        id: 'diamond', name: 'Diamond', color: '#67e8f9', color2: '#0284c7', border: 'rgba(56,189,248,0.75)',
+        id: 'diamond', name: 'Diamond', color: '#38bdf8', color2: '#1d4ed8',
         divisions: [
-          { name: 'Diamond I', min: 1151, max: 1300, img: 'https://i.ibb.co/zTTtHyhn/image.png' },
-          { name: 'Diamond II', min: 1301, max: 1450, img: 'https://i.ibb.co/DDyS0pHd/image.png' },
-          { name: 'Diamond III', min: 1451, max: 1600, img: 'https://i.ibb.co/krw8791/image.png' },
-          { name: 'Diamond IV', min: 1601, max: 1750, img: 'https://i.ibb.co/8nqZKxvF/image.png' },
-          { name: 'Diamond V', min: 1751, max: 1900, img: 'https://i.ibb.co/BVpbqzXk/image.png' }
+          { name: 'Diamond I', min: 1151, max: 1300 },
+          { name: 'Diamond II', min: 1301, max: 1450 },
+          { name: 'Diamond III', min: 1451, max: 1600 },
+          { name: 'Diamond IV', min: 1601, max: 1750 },
+          { name: 'Diamond V', min: 1751, max: 1900 }
         ]
       }
     ];
 
-    const RANK_DIVISIONS = RANK_TIERS.flatMap(tier =>
-      tier.divisions.map(div => ({ ...div, tierId: tier.id, tierName: tier.name, color: tier.color, color2: tier.color2 }))
-    );
-
-    const RANK_IMG_MAP = Object.fromEntries(RANK_DIVISIONS.map(d => [d.name, d.img]));
-    const RANK_TIER_FALLBACK_MAP = Object.fromEntries(RANK_DIVISIONS.map(d => [d.name, d.tierId]));
-
     function getRank(rawRp) {
-      const rp = Math.max(0, Math.floor(Number(rawRp) || 0));
-      let idx = RANK_DIVISIONS.findIndex(d => rp >= d.min && rp <= d.max);
-      if (idx === -1) idx = RANK_DIVISIONS.length - 1;
-      const cur = RANK_DIVISIONS[idx];
-      const next = RANK_DIVISIONS[idx + 1] || null;
+      const rp = Math.max(0, Math.floor(Number(rawRp || 0)));
+      const flat = [];
+      RANK_TIERS.forEach(t => {
+        t.divisions.forEach(d => flat.push({ ...d, tierId: t.id, tierName: t.name, color: t.color, color2: t.color2 }));
+      });
+      let idx = flat.findIndex(d => rp >= d.min && rp <= d.max);
+      if (idx === -1) idx = flat.length - 1;
+      const cur = flat[idx];
+      const next = flat[idx + 1] || null;
+      const isMax = rp >= 1900;
       const span = Math.max(1, cur.max - cur.min + 1);
-      const progress = next
-        ? Math.min(100, Math.max(0, ((rp - cur.min) / span) * 100))
-        : Math.min(100, Math.max(0, ((Math.min(rp, cur.max) - cur.min) / span) * 100));
-      const needed = next ? Math.max(0, next.min - rp) : 0;
-      const isMax = !next && rp >= cur.max;
+      const progress = isMax ? 100 : Math.min(100, Math.max(0, Math.round(((rp - cur.min) / span) * 100)));
       return {
-        name: cur.name,
-        tierId: cur.tierId,
-        tierName: cur.tierName,
-        color: cur.color,
-        color2: cur.color2,
-        min: cur.min,
-        max: cur.max,
+        ...cur,
         rp,
-        progress,
-        needed,
-        nextName: next ? next.name : null,
-        nextMin: next ? next.min : cur.max,
         isMax,
-        img: cur.img
+        progress,
+        nextName: next ? next.name : null,
+        nextMin: next ? next.min : 1900,
+        needed: next ? Math.max(0, next.min - rp) : 0
       };
     }
 
@@ -1144,6 +1190,11 @@ service cloud.firestore {
     match /matches/{matchId} {
       allow read, write: if request.auth != null;
     }
+    match /topupOrders/{orderId} {
+      allow read: if request.auth != null && resource.data.authUid == request.auth.uid;
+      allow create: if request.auth != null && request.resource.data.authUid == request.auth.uid;
+      allow update, delete: if false;
+    }
   }
 }`;
 
@@ -1165,7 +1216,7 @@ service cloud.firestore {
         if (/non-alphanumeric/i.test(msg)) missing.push('ký tự đặc biệt (@, !, #, _, ...)');
         if (/at least \d+ characters/i.test(msg)) missing.push('đủ độ dài tối thiểu');
         const detail = missing.length ? missing.join(', ') : 'chữ hoa, chữ thường, ký tự đặc biệt';
-        return `[${code}] Mật khẩu chưa đủ mạnh — còn thiếu: ${detail}. Ví dụ hợp lệ: Dausi@123 (hoặc nới lỏng ở Firebase Console → Authentication → Settings → Password policy).`;
+        return `[${code}] Mật khẩu chưa đủ mạnh — còn thiếu: ${detail}. Ví dụ hợp lệ: StarGun@123 (hoặc nới lỏng ở Firebase Console → Authentication → Settings → Password policy).`;
       }
       if (code === 'permission-denied') return `[${code}] Firestore Rules đang chặn quyền đọc/ghi. Hãy kiểm tra tab Rules cho collection users và counters.`;
       if (code === 'unavailable') return `[${code}] Không kết nối được máy chủ Firestore (mạng offline hoặc bị chặn).`;
@@ -3044,7 +3095,21 @@ service cloud.firestore {
     };
 
     let selectedPack = TOPUP_PACKS[1];
+    let selectedPm = 'vietqr';
+    let activeOrder = null;
+    let topupTimerInterval = null;
+    let topupUnsubOrder = null;
+
+    function stopTopupTimers() {
+      if (topupTimerInterval) { clearInterval(topupTimerInterval); topupTimerInterval = null; }
+      if (topupUnsubOrder) { try { topupUnsubOrder(); } catch {} topupUnsubOrder = null; }
+    }
+
     function openTopupModal() {
+      stopTopupTimers();
+      activeOrder = null;
+      document.getElementById('topupStepSelect').classList.remove('hidden');
+      document.getElementById('topupStepPay').classList.add('hidden');
       const wrap = document.getElementById('topupPacks');
       wrap.innerHTML = '';
       TOPUP_PACKS.forEach(pk => {
@@ -3058,66 +3123,221 @@ service cloud.firestore {
       document.getElementById('topupModal').classList.add('flex');
     }
 
+    async function completeTopupOrder(order) {
+      if (!order || order.credited) return;
+      order.credited = true;
+      stopTopupTimers();
+
+      if (useFirebase && fbDb && currentUser?.authUid && !String(currentUser.authUid).startsWith('local_')) {
+        try {
+          const freshSnap = await getDoc(doc(fbDb, 'users', currentUser.authUid));
+          if (freshSnap.exists()) {
+            currentUser = normalizeProfile(freshSnap.data(), fbAuth?.currentUser || null);
+          } else {
+            currentUser.xu = Number(currentUser.xu || 0) + Number(order.xu || 0);
+          }
+        } catch {
+          currentUser.xu = Number(currentUser.xu || 0) + Number(order.xu || 0);
+        }
+      } else {
+        currentUser.xu = Number(currentUser.xu || 0) + Number(order.xu || 0);
+        await saveUserProfile();
+      }
+
+      syncHeaderAndTheme();
+      playSfx('win');
+      document.getElementById('topupStatusText').innerHTML = '✅ <span class="text-emerald-300">Thanh toán thành công! Đã cộng Xu tự động.</span>';
+      toast(`Thanh toán hoàn tất! Đã cộng +${fmt(order.xu)} Xu.`, 'success');
+      setTimeout(() => {
+        document.getElementById('topupModal').classList.add('hidden');
+        document.getElementById('topupModal').classList.remove('flex');
+      }, 900);
+    }
+
+    async function createTopupOrder() {
+      if (!currentUser) { openAuthModal('login'); return; }
+      const rand = Math.floor(1000 + Math.random() * 9000);
+      const orderId = `NAP${currentUser.uid}${rand}`;
+      const order = {
+        id: orderId,
+        uid: currentUser.uid,
+        authUid: currentUser.authUid,
+        method: selectedPm,
+        xu: selectedPack.xu,
+        amount: selectedPack.amount,
+        status: 'pending',
+        credited: false,
+        createdAt: Date.now(),
+        expiresAt: Date.now() + 5 * 60 * 1000
+      };
+      activeOrder = order;
+
+      // Hiển thị mã QR VietQR chuẩn theo số tiền & nội dung CK
+      const qrUrl = `https://img.vietqr.io/image/${PAYMENT_CONFIG.bankId}-${PAYMENT_CONFIG.accountNo}-compact2.png?amount=${order.amount}&addInfo=${encodeURIComponent(order.id)}&accountName=${encodeURIComponent(PAYMENT_CONFIG.accountName)}`;
+      document.getElementById('topupQrImg').src = qrUrl;
+      document.getElementById('topupBankName').textContent = `${PAYMENT_CONFIG.bankName} — ${PAYMENT_CONFIG.accountNo}`;
+      document.getElementById('topupAmountText').textContent = `${fmt(order.amount)}đ`;
+      document.getElementById('topupXuText').textContent = `+${fmt(order.xu)} Xu`;
+      document.getElementById('topupOrderCode').textContent = order.id;
+      document.getElementById('topupStatusText').textContent = '⏳ Đang chờ hệ thống xác nhận giao dịch...';
+
+      document.getElementById('topupStepSelect').classList.add('hidden');
+      document.getElementById('topupStepPay').classList.remove('hidden');
+
+      // Lưu hóa đơn chờ lên Firestore (để webhook ngân hàng tự động cập nhật status: 'paid')
+      if (useFirebase && fbDb && fbAuth?.currentUser) {
+        try {
+          await setDoc(doc(fbDb, 'topupOrders', order.id), order);
+          topupUnsubOrder = onSnapshot(doc(fbDb, 'topupOrders', order.id), (snap) => {
+            if (!snap.exists()) return;
+            const d = snap.data();
+            if (d.status === 'paid' && activeOrder && activeOrder.id === order.id) {
+              completeTopupOrder(activeOrder);
+            }
+          });
+        } catch (err) {
+          if (err?.code === 'permission-denied') {
+            document.getElementById('topupStatusText').innerHTML =
+              '⚠️ Chưa mở quyền <code>topupOrders</code> trên Firestore Rules (vẫn có thể quét QR và bấm Kiểm tra).';
+          } else {
+            console.error('Chưa lưu được topupOrders lên Firestore:', err);
+          }
+        }
+      }
+
+      // Đếm ngược hết hạn đơn 5 phút
+      topupTimerInterval = setInterval(() => {
+        if (!activeOrder) { stopTopupTimers(); return; }
+        const left = Math.max(0, Math.floor((activeOrder.expiresAt - Date.now()) / 1000));
+        const mm = String(Math.floor(left / 60)).padStart(2, '0');
+        const ss = String(left % 60).padStart(2, '0');
+        document.getElementById('topupTimerText').textContent = `⏱️ Hết hạn sau: ${mm}:${ss}`;
+        if (left <= 0) {
+          stopTopupTimers();
+          document.getElementById('topupStatusText').textContent = '⚠️ Đơn thanh toán đã hết hạn. Vui lòng tạo lại.';
+        }
+      }, 1000);
+    }
+
     // ============================================================
     // 10. GẮN SỰ KIỆN NÚT BẤM & PHÍM TẮT (CHỈ 1, 2, 3 TRONG TRẬN)
     // ============================================================
-    document.getElementById('hdrHomeBtn').onclick = () => { playSfx('click'); showScreen('home'); };
-    document.getElementById('hdrRankBtn').onclick = () => { playSfx('click'); showScreen('leaderboard'); };
-    document.getElementById('hdrUpdateBtn').onclick = () => { playSfx('click'); showScreen('update'); };
-    document.getElementById('hdrSoundBtn').onclick = () => { soundMuted = !soundMuted; localStorage.setItem('dausi007_muted', soundMuted ? '1' : '0'); syncHeaderAndTheme(); playSfx('click'); };
-    document.getElementById('hdrTopupBtn').onclick = () => currentUser ? openTopupModal() : openAuthModal('login');
-    document.getElementById('hdrAuthBtn').onclick = () => currentUser ? showScreen('profile') : openAuthModal('login');
-
-    document.getElementById('homePlayBtn').onclick = () => { playSfx('click'); document.getElementById('modeModal').classList.remove('hidden'); document.getElementById('modeModal').classList.add('flex'); };
-    document.getElementById('homeRankBtn').onclick = () => { playSfx('click'); showScreen('rank'); };
-    document.getElementById('homeShopBtn').onclick = () => { playSfx('click'); showScreen('shop'); };
-    document.getElementById('homeGuideBtn').onclick = () => { playSfx('click'); showScreen('guide'); };
-    document.getElementById('navProfileBtn').onclick = () => { playSfx('click'); currentUser ? showScreen('profile') : openAuthModal('login'); };
-    document.getElementById('navInventoryBtn').onclick = () => { playSfx('click'); showScreen('inventory'); };
-    document.getElementById('navRankBtn').onclick = () => { playSfx('click'); showScreen('leaderboard'); };
-    document.getElementById('navUpdateBtn').onclick = () => { playSfx('click'); showScreen('update'); };
-
-    document.getElementById('shopBackBtn').onclick = () => showScreen('home');
-    document.getElementById('shopInventoryBtn').onclick = () => { playSfx('click'); showScreen('inventory'); };
-    document.getElementById('profileInventoryBtn').onclick = () => { playSfx('click'); showScreen('inventory'); };
-    document.getElementById('invShopBtn').onclick = () => { playSfx('click'); showScreen('shop'); };
-    document.getElementById('inventoryBackBtn').onclick = () => showScreen('home');
-    document.getElementById('guideBackBtn').onclick = () => showScreen('home');
-    document.getElementById('profileBackBtn').onclick = () => showScreen('home');
-    document.getElementById('lbBackBtn').onclick = () => showScreen('home');
-    document.getElementById('rankBackBtn').onclick = () => showScreen('home');
-    document.getElementById('rankToLbBtn').onclick = () => { playSfx('click'); showScreen('leaderboard'); };
-    document.getElementById('rankFindMatchBtn').onclick = () => { playSfx('click'); startPvpQueue(); };
-    document.getElementById('updateBackBtn').onclick = () => showScreen('home');
-    document.getElementById('playHomeBtn').onclick = () => showScreen('home');
-
-    document.querySelectorAll('.shop-tab').forEach(b => b.onclick = () => { shopTab = b.dataset.stab; playSfx('click'); renderShop(); });
-    document.querySelectorAll('.inv-tab').forEach(b => b.onclick = () => { invTab = b.dataset.itab; playSfx('click'); renderInventory(); });
-    document.getElementById('modeCloseBtn').onclick = () => {
-      document.getElementById('modeModal').classList.add('hidden');
-      document.getElementById('modeModal').classList.remove('flex');
+    const bindClick = (id, fn) => {
+      const el = document.getElementById(id);
+      if (el) el.onclick = fn;
     };
+
+    bindClick('hdrHomeBtn', () => { playSfx('click'); showScreen('home'); });
+    bindClick('hdrTopupBtn', () => { playSfx('click'); openTopupModal(); });
+    bindClick('hdrRankBtn', () => { playSfx('click'); showScreen('leaderboard'); });
+    bindClick('hdrUpdateBtn', () => { playSfx('click'); showScreen('update'); });
+    bindClick('hdrSoundBtn', () => { soundMuted = !soundMuted; localStorage.setItem('dausi007_muted', soundMuted ? '1' : '0'); syncHeaderAndTheme(); playSfx('click'); });
+    bindClick('hdrAuthBtn', () => {
+      playSfx('click');
+      if (currentUser) showScreen('profile');
+      else openAuthModal('login');
+    });
+
+    // Điều hướng Home
+    bindClick('homePlayBtn', () => {
+      playSfx('click');
+      const m = document.getElementById('modeModal');
+      if (m) { m.classList.remove('hidden'); m.classList.add('flex'); }
+    });
+    bindClick('homeRankBtn', () => { playSfx('click'); showScreen('rank'); });
+    bindClick('homeShopBtn', () => { playSfx('click'); showScreen('shop'); });
+    bindClick('homeGuideBtn', () => { playSfx('click'); showScreen('guide'); });
+    bindClick('navProfileBtn', () => {
+      playSfx('click');
+      if (currentUser) showScreen('profile');
+      else openAuthModal('login');
+    });
+    bindClick('navInventoryBtn', () => { playSfx('click'); showScreen('inventory'); });
+    bindClick('navRankBtn', () => { playSfx('click'); showScreen('leaderboard'); });
+    bindClick('navUpdateBtn', () => { playSfx('click'); showScreen('update'); });
+
+    // Điều hướng các màn hình phụ
+    bindClick('shopInventoryBtn', () => { playSfx('click'); showScreen('inventory'); });
+    bindClick('shopBackBtn', () => { playSfx('click'); showScreen('home'); });
+    bindClick('updateBackBtn', () => { playSfx('click'); showScreen('home'); });
+    bindClick('rankToLbBtn', () => { playSfx('click'); showScreen('leaderboard'); });
+    bindClick('rankBackBtn', () => { playSfx('click'); showScreen('home'); });
+    bindClick('rankFindMatchBtn', () => { playSfx('click'); startPvpQueue(); });
+    bindClick('guideBackBtn', () => { playSfx('click'); showScreen('home'); });
+    bindClick('profileInventoryBtn', () => { playSfx('click'); showScreen('inventory'); });
+    bindClick('profileBackBtn', () => { playSfx('click'); showScreen('home'); });
+    bindClick('lbBackBtn', () => { playSfx('click'); showScreen('home'); });
+    bindClick('invShopBtn', () => { playSfx('click'); showScreen('shop'); });
+    bindClick('inventoryBackBtn', () => { playSfx('click'); showScreen('home'); });
+    bindClick('playHomeBtn', () => { playSfx('click'); showScreen('home'); });
+
+    // Tab Shop & Kho đồ
+    document.querySelectorAll('.shop-tab').forEach(b => {
+      b.onclick = () => { shopTab = b.dataset.stab; playSfx('click'); renderShop(); };
+    });
+    document.querySelectorAll('.inv-tab').forEach(b => {
+      b.onclick = () => { invTab = b.dataset.itab; playSfx('click'); renderInventory(); };
+    });
+
+    // Modal chọn độ khó AI
+    bindClick('modeCloseBtn', () => {
+      const m = document.getElementById('modeModal');
+      if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
+    });
+
+    bindClick('topupCloseBtn', () => {
+      stopTopupTimers();
+      document.getElementById('topupModal').classList.add('hidden');
+      document.getElementById('topupModal').classList.remove('flex');
+    });
+    document.querySelectorAll('.topup-pm').forEach(b => b.onclick = () => {
+      selectedPm = b.dataset.pm;
+      document.querySelectorAll('.topup-pm').forEach(x => x.className = 'topup-pm py-2 rounded-xl text-xs font-extrabold bg-white/10 text-slate-300');
+      b.className = 'topup-pm py-2 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950';
+    });
+    bindClick('topupCreateOrderBtn', () => createTopupOrder());
+    bindClick('topupBackBtn', () => openTopupModal());
+    bindClick('topupCopyCodeBtn', () => {
+      const code = document.getElementById('topupOrderCode').textContent;
+      const ta = document.createElement('textarea'); ta.value = code; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast(`Đã copy nội dung CK: ${code}`, 'success'); } catch {}
+      ta.remove();
+    });
+    bindClick('topupVerifyBtn', async () => {
+      if (!activeOrder) return;
+      if (useFirebase && fbDb && fbAuth?.currentUser) {
+        try {
+          const snap = await getDoc(doc(fbDb, 'topupOrders', activeOrder.id));
+          if (snap.exists() && snap.data().status === 'paid') {
+            await completeTopupOrder(activeOrder);
+            return;
+          }
+        } catch {}
+      }
+      toast('Chưa ghi nhận chuyển khoản. Vui lòng quét QR đúng nội dung!', 'info');
+    });
     document.querySelectorAll('.mode-ai-btn').forEach(b => b.onclick = () => {
-      document.getElementById('modeModal').classList.add('hidden');
-      document.getElementById('modeModal').classList.remove('flex');
+      const m = document.getElementById('modeModal');
+      if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
       startMatch('ai', b.dataset.diff);
     });
 
-    document.getElementById('radarCancelBtn').onclick = () => { cancelPvpQueue(); };
-    document.getElementById('radarCopyRulesBtn').onclick = () => {
+    bindClick('radarCancelBtn', () => { cancelPvpQueue(); });
+    bindClick('radarCopyRulesBtn', () => {
       const ta = document.createElement('textarea');
       ta.value = FIRESTORE_PVP_RULES;
       document.body.appendChild(ta); ta.select();
       try { document.execCommand('copy'); toast('Đã copy Firestore Rules cho PvP!', 'success'); } catch {}
       ta.remove();
-    };
+    });
 
-    document.getElementById('btnReload').onclick = () => playTurn('reload');
-    document.getElementById('btnShoot').onclick = () => playTurn('shoot');
-    document.getElementById('btnShield').onclick = () => playTurn('shield');
-    document.getElementById('difficultySelect').onchange = (e) => { state.difficulty = e.target.value; };
+    bindClick('btnReload', () => playTurn('reload'));
+    bindClick('btnShoot', () => playTurn('shoot'));
+    bindClick('btnShield', () => playTurn('shield'));
+    const diffSel = document.getElementById('difficultySelect');
+    if (diffSel) diffSel.onchange = (e) => { state.difficulty = e.target.value; };
 
-    document.getElementById('resAgainBtn').onclick = () => {
+    bindClick('resAgainBtn', () => {
       document.getElementById('resultModal').classList.add('hidden');
       document.getElementById('resultModal').classList.remove('flex');
       if (state.mode === 'rank') {
@@ -3126,36 +3346,37 @@ service cloud.firestore {
       } else {
         startMatch('ai', state.difficulty);
       }
-    };
-    document.getElementById('resHomeBtn').onclick = () => {
+    });
+    bindClick('resHomeBtn', () => {
       document.getElementById('resultModal').classList.add('hidden');
       document.getElementById('resultModal').classList.remove('flex');
       showScreen('home');
-    };
+    });
 
-    document.getElementById('authCloseBtn').onclick = () => { document.getElementById('authModal').classList.add('hidden'); document.getElementById('authModal').classList.remove('flex'); };
-    document.getElementById('authTabLogin').onclick = () => openAuthModal('login');
-    document.getElementById('authTabReg').onclick = () => openAuthModal('reg');
-    document.getElementById('authClearSavedBtn').onclick = () => {
+    bindClick('authCloseBtn', () => { document.getElementById('authModal').classList.add('hidden'); document.getElementById('authModal').classList.remove('flex'); });
+    bindClick('authTabLogin', () => openAuthModal('login'));
+    bindClick('authTabReg', () => openAuthModal('reg'));
+    bindClick('authClearSavedBtn', () => {
       try { localStorage.removeItem(LOCAL_REMEMBER_KEY); } catch {}
       document.getElementById('authEmail').value = '';
       document.getElementById('authClearSavedBtn').classList.add('hidden');
       toast('Đã xóa email đã lưu.', 'info');
-    };
-    document.getElementById('authPass').addEventListener('input', updatePasswordHint);
-    document.getElementById('authTogglePass').onclick = () => {
+    });
+    const authPassEl = document.getElementById('authPass');
+    if (authPassEl) authPassEl.addEventListener('input', updatePasswordHint);
+    bindClick('authTogglePass', () => {
       const inp = document.getElementById('authPass');
       const isPw = inp.type === 'password';
       inp.type = isPw ? 'text' : 'password';
       document.getElementById('authTogglePass').textContent = isPw ? '🙈' : '👁️';
-    };
-    document.getElementById('profCopyUidBtn').onclick = () => {
+    });
+    bindClick('profCopyUidBtn', () => {
       const uid = document.getElementById('profUid').textContent;
       const ta = document.createElement('textarea'); ta.value = uid; document.body.appendChild(ta); ta.select();
       try { document.execCommand('copy'); toast(`Đã copy UID: ${uid}`, 'success'); } catch {}
       ta.remove();
-    };
-    document.getElementById('profileLogoutBtn').onclick = async () => {
+    });
+    bindClick('profileLogoutBtn', async () => {
       if (useFirebase && fbAuth) {
         try { await signOut(fbAuth); } catch {}
       }
@@ -3167,8 +3388,8 @@ service cloud.firestore {
       syncHeaderAndTheme();
       showScreen('home');
       toast('Đã đăng xuất tài khoản.', 'info');
-    };
-    document.getElementById('profRenameBtn').onclick = async () => {
+    });
+    bindClick('profRenameBtn', async () => {
       if (!currentUser) return;
       const nw = document.getElementById('profNewNameInput').value.trim();
       if (nw.length < 2 || nw.length > 18) { toast('Tên phải từ 2–18 ký tự.', 'error'); return; }
@@ -3183,8 +3404,9 @@ service cloud.firestore {
       await saveUserProfile();
       syncHeaderAndTheme(); renderProfile();
       toast('Đổi tên thành công!', 'success');
-    };
-    document.getElementById('profAvatarUpload').onchange = (e) => {
+    });
+    const profAvatarUploadEl = document.getElementById('profAvatarUpload');
+    if (profAvatarUploadEl) profAvatarUploadEl.onchange = (e) => {
       const file = e.target.files?.[0];
       if (!file || !currentUser) return;
       const reader = new FileReader();
@@ -3205,24 +3427,9 @@ service cloud.firestore {
       reader.readAsDataURL(file);
     };
 
-    document.getElementById('lbTabRp').onclick = () => { lbSort = 'rp'; renderLeaderboard(); };
-    document.getElementById('lbTabSad').onclick = () => { lbSort = 'sad'; renderLeaderboard(); };
-    document.getElementById('insCloseBtn').onclick = () => { document.getElementById('inspectModal').classList.add('hidden'); document.getElementById('inspectModal').classList.remove('flex'); };
-
-    document.getElementById('topupCloseBtn').onclick = () => { document.getElementById('topupModal').classList.add('hidden'); document.getElementById('topupModal').classList.remove('flex'); };
-    document.querySelectorAll('.topup-pm').forEach(b => b.onclick = () => {
-      document.querySelectorAll('.topup-pm').forEach(x => x.className = 'topup-pm py-2 rounded-xl text-xs font-extrabold bg-white/10 text-slate-300');
-      b.className = 'topup-pm py-2 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950';
-    });
-    document.getElementById('topupConfirmBtn').onclick = async () => {
-      if (!currentUser) { openAuthModal('login'); return; }
-      currentUser.xu = (currentUser.xu || 0) + selectedPack.xu;
-      await saveUserProfile();
-      syncHeaderAndTheme(); playSfx('win');
-      document.getElementById('topupModal').classList.add('hidden');
-      document.getElementById('topupModal').classList.remove('flex');
-      toast(`Đã nạp thành công +${selectedPack.xu} Xu (Mô phỏng)!`, 'success');
-    };
+    bindClick('lbTabRp', () => { lbSort = 'rp'; renderLeaderboard(); });
+    bindClick('lbTabSad', () => { lbSort = 'sad'; renderLeaderboard(); });
+    bindClick('insCloseBtn', () => { document.getElementById('inspectModal').classList.add('hidden'); document.getElementById('inspectModal').classList.remove('flex'); });
 
     // Chỉ lắng nghe phím 1, 2, 3 khi đang trong trận đấu
     window.addEventListener('keydown', (e) => {
