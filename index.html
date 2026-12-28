@@ -173,9 +173,7 @@
     </div>
   </header>
 
-  <!-- ============================================================
-       MÀN HÌNH 1: HOME (3 DÒNG CHÍNH: Play / Shop / Hướng dẫn)
-       ============================================================ -->
+  <!-- MÀN HÌNH 1: HOME -->
   <section id="homeScreen" class="screen active justify-between items-center pt-20 pb-5 px-4">
     <div class="w-full max-w-md flex flex-col items-center text-center my-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-extrabold tracking-widest uppercase ui-surface mb-2" style="color: var(--accent);">
@@ -190,10 +188,8 @@
         Nạp Đạn • Bắn • Khiên — HD-2D Arena
       </p>
 
-      <!-- Huy hiệu Rank hiện tại nhỏ gọn trên Home -->
       <div id="homeRankPill" class="inline-flex items-center gap-2 px-3 py-1 rounded-full ui-surface mt-2.5 text-xs font-extrabold"></div>
 
-      <!-- 4 Dòng Menu chính: Play (Bot AI) / Rank (PvP) / Shop / Hướng dẫn -->
       <div class="w-full flex flex-col gap-2.5 mt-5">
         <button id="homePlayBtn" class="home-line-btn btn-primary w-full py-3.5 px-5 rounded-2xl font-display font-bold text-2xl tracking-wide text-white flex items-center justify-between">
           <span>🤖</span><span>Play</span><span class="text-xs font-sans font-bold opacity-90">Đấu Bot AI</span>
@@ -209,7 +205,6 @@
         </button>
       </div>
 
-      <!-- Thanh điều hướng phụ -->
       <div class="grid grid-cols-4 gap-2 w-full mt-4">
         <button id="navProfileBtn" class="ui-surface rounded-xl py-2.5 px-1.5 text-[11px] sm:text-xs font-extrabold flex flex-col items-center gap-1 hover:brightness-110 transition">
           <span class="text-base">🪪</span><span>Profile</span>
@@ -232,9 +227,7 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       MÀN HÌNH 2: SHOP (6 DANH MỤC)
-       ============================================================ -->
+  <!-- MÀN HÌNH 2: SHOP -->
   <section id="shopScreen" class="screen pt-20 pb-5 px-3 sm:px-5 items-center">
     <div class="w-full max-w-5xl ui-surface rounded-3xl flex flex-col max-h-full overflow-hidden pop-in">
       <div class="px-4 py-3 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
@@ -256,9 +249,7 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       MÀN HÌNH 6: UPDATE v3.1
-       ============================================================ -->
+  <!-- MÀN HÌNH UPDATE -->
   <section id="updateScreen" class="screen pt-20 pb-5 px-3 sm:px-5 items-center">
     <div class="w-full max-w-3xl ui-surface rounded-3xl flex flex-col max-h-full overflow-hidden pop-in">
       <div class="px-4 py-3 border-b border-white/10 flex items-center justify-between gap-2">
@@ -268,44 +259,19 @@
       <div class="p-4 overflow-y-auto space-y-3 text-xs sm:text-sm text-slate-200">
         <div class="ui-card rounded-2xl p-4 space-y-2 border-cyan-400/40">
           <div class="flex items-center justify-between">
-            <h3 class="font-display text-lg font-bold text-cyan-300">Phiên bản v3.2 — 19 Logo Rank Thật</h3>
+            <h3 class="font-display text-lg font-bold text-cyan-300">Phiên bản v3.2 — Star Gun & PayOS</h3>
             <span class="text-[10px] font-black px-2 py-0.5 rounded-full bg-cyan-400 text-slate-950">MỚI NHẤT</span>
           </div>
           <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
-            <li><b>Tích hợp 19 logo ảnh Rank thật (i.ibb.co):</b> Hiển thị đầy đủ bộ huy hiệu riêng cho <b>Dirt I–III</b>, <b>Silver I–III</b>, <b>Iron I–III</b>, <b>Gold I–V</b> và <b>Diamond I–V</b> trên toàn bộ màn hình Home, Rank, Profile, Bảng xếp hạng và trận đấu PvP.</li>
-            <li><b>Cơ chế dự phòng an toàn:</b> Tự động fallback về huy hiệu SVG nếu mạng chậm hoặc ảnh lỗi tải.</li>
-            <li><b>Xem trọn 19 bậc Rank:</b> Ngay trong màn hình <b>Rank</b>, mỗi nhóm Rank hiển thị đầy đủ các logo cấp bậc con kèm mốc điểm và viền sáng ở hạng hiện tại của bạn.</li>
-          </ul>
-        </div>
-        <div class="ui-card rounded-2xl p-4 space-y-2 border-amber-400/30">
-          <div class="flex items-center justify-between">
-            <h3 class="font-display text-lg font-bold text-amber-300">Phiên bản v3.1 — Rank PvP & Skin Súng</h3>
-          </div>
-          <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
-            <li><b>Nút Rank riêng & 5 Bậc Rank:</b> Tách <b>Play</b> (chỉ đấu Bot AI) và <b>Rank</b> (hiển thị đầy đủ 5 bậc <b>Dirt • Silver • Iron • Gold • Diamond</b> với hình Rank và số điểm cần lên hạng tiếp theo).</li>
-            <li><b>Ghép trận PvP người chơi thật:</b> Đấu Rank ghép ngẫu nhiên trực tiếp với người chơi online qua Cloud Firestore thay vì bot.</li>
-            <li><b>7 Skin Súng mới:</b> Bổ sung danh mục <b>Súng</b> trong Shop và Kho đồ với kiểu dáng nòng, tia lửa và màu đạn riêng biệt.</li>
-            <li><b>Lưu thông tin đăng nhập:</b> Thêm tùy chọn ghi nhớ email và duy trì phiên đăng nhập trên trình duyệt.</li>
-          </ul>
-        </div>
-        <div class="ui-card rounded-2xl p-4 space-y-2">
-          <div class="flex items-center justify-between">
-            <h3 class="font-display text-lg font-bold text-sky-300">Phiên bản v3.0 — Cloud & Kho Đồ</h3>
-          </div>
-          <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
-            <li><b>Đồ họa HD-2D:</b> Nâng cấp nhân vật cel-shaded mượt mà, 5 Background, 5 Sàn đấu, 7 Skin nhân vật và 5 Giao diện UI.</li>
-            <li><b>Kinh tế kép (sad & Xu):</b> Mỗi trận thưởng <b>+25 sad</b>; <b>Xu</b> chỉ nhận qua nạp mô phỏng (VietQR / MoMo / Thẻ cào).</li>
-            <li><b>Tài khoản & UID 8 số:</b> Đăng nhập/đăng ký đồng bộ Cloud Firebase, cấp UID tăng dần từ <b>00000001</b> → ∞, Profile trưng bày trực tiếp.</li>
-            <li><b>Kho đồ (Inventory) & Shop mới:</b> Trang bị vật phẩm đã sở hữu trong Kho đồ; đồ mua rồi tự ẩn khỏi Shop, <b>Thẻ Đổi Tên</b> mua được nhiều lần.</li>
+            <li><b>Đồng bộ nạp Xu tự động qua PayOS:</b> Tạo mã QR trực tiếp từ PayOS API qua Render, tiền vào là Xu tự nhảy vào tài khoản.</li>
+            <li><b>19 logo ảnh Rank thật:</b> Đầy đủ huy hiệu riêng cho <b>Dirt I–III</b>, <b>Silver I–III</b>, <b>Iron I–III</b>, <b>Gold I–V</b> và <b>Diamond I–V</b>.</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       MÀN HÌNH 6.2: ĐẤU RANK (5 BẬC RANK & GHÉP TRẬN PVP NGƯỜI CHƠI)
-       ============================================================ -->
+  <!-- MÀN HÌNH ĐẤU RANK -->
   <section id="rankScreen" class="screen pt-20 pb-5 px-3 sm:px-5 items-center">
     <div class="w-full max-w-5xl ui-surface rounded-3xl flex flex-col max-h-full overflow-hidden pop-in">
       <div class="px-4 py-3 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
@@ -317,7 +283,6 @@
       </div>
 
       <div class="p-4 overflow-y-auto space-y-4 flex-1">
-        <!-- Thẻ Rank hiện tại của người chơi & nút Ghép trận PvP -->
         <div class="ui-card rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row items-center gap-4 border-amber-400/45 bg-gradient-to-br from-slate-900/90 via-slate-900/70 to-amber-950/35">
           <div id="rankHeroEmblem" class="w-28 h-28 sm:w-32 sm:h-32 shrink-0 flex items-center justify-center"></div>
           <div class="flex-1 min-w-0 w-full text-center md:text-left space-y-2">
@@ -341,8 +306,6 @@
             </div>
           </div>
         </div>
-
-        <!-- Bảng chi tiết 5 Bậc Rank -->
         <div>
           <div class="font-display text-base sm:text-lg font-bold mb-2.5" style="color: var(--accent);">📋 HỆ THỐNG 5 BẬC RANK (0 → 1.900 RP)</div>
           <div id="rankTiersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-3"></div>
@@ -351,9 +314,7 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       MÀN HÌNH 6.5: KHO ĐỒ (INVENTORY - SKIN, SÚNG, SÀN, BACKGROUND)
-       ============================================================ -->
+  <!-- MÀN HÌNH HƯỚNG DẪN -->
   <section id="guideScreen" class="screen pt-20 pb-5 px-3 sm:px-5 items-center">
     <div class="w-full max-w-3xl ui-surface rounded-3xl flex flex-col max-h-full overflow-hidden pop-in">
       <div class="px-4 py-3 border-b border-white/10 flex items-center justify-between gap-2">
@@ -369,43 +330,18 @@
             <div class="bg-black/30 rounded-xl p-3 border border-sky-400/30"><b class="text-sky-300">[3] 🛡️ Khiên</b><p class="text-xs mt-1 text-slate-300"><b>Bất khả xâm phạm</b> trước mọi phát bắn!</p></div>
           </div>
         </div>
-
-        <div class="ui-card rounded-2xl p-4">
-          <h3 class="font-display text-lg font-bold text-sky-300 mb-2">⚔️ Bảng Khắc Chế Chi Tiết</h3>
-          <div class="overflow-x-auto">
-            <table class="w-full text-center text-xs border-collapse">
-              <thead>
-                <tr class="border-b border-white/15 text-slate-300">
-                  <th class="p-2 text-left">Bạn \ Đối thủ</th>
-                  <th class="p-2 text-emerald-300">🔋 Nạp đạn</th>
-                  <th class="p-2 text-rose-300">🔫 Bắn</th>
-                  <th class="p-2 text-sky-300">🛡️ Khiên</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-white/10">
-                <tr><td class="p-2 font-bold text-left text-emerald-300">🔋 Nạp đạn</td><td class="p-2">Chơi tiếp</td><td class="p-2 text-rose-400 font-black">THUA</td><td class="p-2">Chơi tiếp</td></tr>
-                <tr><td class="p-2 font-bold text-left text-rose-300">🔫 Bắn</td><td class="p-2 text-emerald-400 font-black">THẮNG</td><td class="p-2 text-amber-300 font-black">HÒA VÁN</td><td class="p-2">Chơi tiếp (-1 đạn)</td></tr>
-                <tr><td class="p-2 font-bold text-left text-sky-300">🛡️ Khiên</td><td class="p-2">Chơi tiếp</td><td class="p-2">Chơi tiếp</td><td class="p-2">Chơi tiếp</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
         <div class="ui-card rounded-2xl p-4 space-y-1.5">
           <h3 class="font-display text-lg font-bold text-emerald-300">💧 Tiền Tệ & Phần Thưởng</h3>
           <ul class="list-disc pl-5 space-y-1 text-slate-300">
-            <li>Mỗi trận kết thúc (Thắng / Thua / Hòa) nhận <b>+25 sad</b>.</li>
-            <li><b>Xu</b> chỉ có thể nhận qua mục <b>Nạp Xu</b> (mô phỏng VietQR / MoMo / Thẻ cào), không rơi từ trận đấu.</li>
-            <li><b>Thẻ Đổi Tên</b> có giá <b>50 Xu</b> (lần đổi tên đầu tiên trong Profile luôn miễn phí).</li>
+            <li>Mỗi trận kết thúc nhận <b>+25 sad</b>.</li>
+            <li><b>Xu</b> nhận qua mục <b>Nạp Xu</b> tự động qua PayOS.</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ============================================================
-       MÀN HÌNH 4: PROFILE
-       ============================================================ -->
+  <!-- MÀN HÌNH PROFILE -->
   <section id="profileScreen" class="screen pt-20 pb-5 px-3 sm:px-5 items-center">
     <div class="w-full max-w-5xl ui-surface rounded-3xl flex flex-col max-h-full overflow-hidden pop-in">
       <div class="px-4 py-3 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
@@ -416,7 +352,6 @@
           <button id="profileBackBtn" class="ui-card rounded-lg px-3 py-1.5 text-xs font-bold hover:brightness-110">← Home</button>
         </div>
       </div>
-
       <div class="p-4 overflow-y-auto grid grid-cols-1 lg:grid-cols-12 gap-4">
         <div class="lg:col-span-5 space-y-3">
           <div class="ui-card rounded-2xl p-4 flex items-center gap-3.5">
@@ -430,19 +365,16 @@
               <div id="profRankBadge" class="inline-flex items-center gap-1 text-xs font-extrabold mt-2 px-2.5 py-0.5 rounded-full bg-black/40 border border-white/15"></div>
             </div>
           </div>
-
           <div class="grid grid-cols-3 gap-2 text-center">
             <div class="ui-card rounded-xl p-2.5"><div id="profSad" class="font-display font-bold text-base text-sky-300">0</div><div class="text-[10px] text-slate-400 font-bold">sad</div></div>
             <div class="ui-card rounded-xl p-2.5"><div id="profXu" class="font-display font-bold text-base text-amber-300">0</div><div class="text-[10px] text-slate-400 font-bold">Xu</div></div>
             <div class="ui-card rounded-xl p-2.5"><div id="profCards" class="font-display font-bold text-base text-pink-300">0</div><div class="text-[10px] text-slate-400 font-bold">Thẻ Đổi Tên</div></div>
           </div>
-
           <div class="ui-card rounded-2xl p-3.5 text-xs flex justify-between font-bold">
             <span class="text-emerald-300">Thắng: <b id="profWins">0</b></span>
             <span class="text-amber-300">Hòa: <b id="profDraws">0</b></span>
             <span class="text-rose-300">Thua: <b id="profLosses">0</b></span>
           </div>
-
           <div class="ui-card rounded-2xl p-3.5 space-y-2">
             <div class="flex items-center justify-between">
               <span class="text-xs font-extrabold">✏️ Đổi tên hiển thị</span>
@@ -453,7 +385,6 @@
               <button id="profRenameBtn" class="btn-primary px-3.5 py-2 rounded-xl text-xs font-black text-white">Đổi</button>
             </div>
           </div>
-
           <div class="ui-card rounded-2xl p-3.5 space-y-2">
             <div class="flex items-center justify-between">
               <span class="text-xs font-extrabold">🖼️ Đổi Avatar</span>
@@ -465,7 +396,6 @@
             <div id="profAvatarPicker" class="grid grid-cols-4 gap-2"></div>
           </div>
         </div>
-
         <div class="lg:col-span-7 flex flex-col gap-3">
           <div class="ui-card rounded-2xl p-3 flex-1 flex flex-col">
             <div class="text-xs font-extrabold mb-2" style="color: var(--accent);">✨ TRƯNG BÀY TRANG BỊ TRỰC TIẾP</div>
@@ -477,9 +407,7 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       MÀN HÌNH 5: BẢNG XẾP HẠNG
-       ============================================================ -->
+  <!-- MÀN HÌNH BẢNG XẾP HẠNG -->
   <section id="leaderboardScreen" class="screen pt-20 pb-5 px-3 sm:px-5 items-center">
     <div class="w-full max-w-4xl ui-surface rounded-3xl flex flex-col max-h-full overflow-hidden pop-in">
       <div class="px-4 py-3 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
@@ -497,9 +425,7 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       MÀN HÌNH 6.5: KHO ĐỒ (INVENTORY - CHỈ SKIN, SÀN, BACKGROUND)
-       ============================================================ -->
+  <!-- MÀN HÌNH KHO ĐỒ -->
   <section id="inventoryScreen" class="screen pt-20 pb-5 px-3 sm:px-5 items-center">
     <div class="w-full max-w-5xl ui-surface rounded-3xl flex flex-col max-h-full overflow-hidden pop-in">
       <div class="px-4 py-3 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
@@ -512,21 +438,14 @@
           <button id="inventoryBackBtn" class="ui-card rounded-lg px-3 py-1.5 text-xs font-bold hover:brightness-110">← Home</button>
         </div>
       </div>
-
       <div class="p-4 overflow-y-auto grid grid-cols-1 lg:grid-cols-12 gap-4 flex-1">
-        <!-- Xem trước trực tiếp -->
         <div class="lg:col-span-5 flex flex-col gap-2.5">
           <div class="ui-card rounded-2xl p-3">
             <div class="text-xs font-extrabold mb-2" style="color: var(--accent);">✨ XEM TRƯỚC ĐANG TRANG BỊ</div>
             <canvas id="invShowcaseCanvas" class="w-full h-56 sm:h-64 rounded-xl border border-white/10 bg-slate-950 block"></canvas>
             <div id="invEquippedSummary" class="grid grid-cols-1 gap-1.5 mt-2.5 text-xs"></div>
           </div>
-          <div class="text-[11px] text-slate-300 bg-black/30 border border-white/10 rounded-xl px-3 py-2">
-            ℹ️ Kho đồ hỗ trợ trang bị <b>Skin nhân vật</b>, <b>Skin súng</b>, <b>Sàn đấu</b> và <b>Background</b> đã sở hữu.
-          </div>
         </div>
-
-        <!-- Danh sách đồ đã sở hữu theo 4 tab -->
         <div class="lg:col-span-7 flex flex-col min-h-0">
           <div id="invTabs" class="flex gap-2 overflow-x-auto pb-3 border-b border-white/10">
             <button data-itab="skin" class="inv-tab shrink-0 px-3.5 py-2 rounded-xl text-xs font-extrabold transition">🥷 Nhân vật</button>
@@ -540,9 +459,7 @@
     </div>
   </section>
 
-  <!-- ============================================================
-       MÀN HÌNH 7: CHIẾN ĐẤU (PLAY)
-       ============================================================ -->
+  <!-- MÀN HÌNH CHIẾN ĐẤU -->
   <section id="playScreen" class="screen justify-between px-3 py-3 pointer-events-none">
     <div class="w-full max-w-4xl mx-auto flex flex-col gap-2 pointer-events-auto">
       <div class="flex items-center justify-between gap-2 flex-wrap">
@@ -554,7 +471,6 @@
           <option value="hard" class="bg-slate-900">AI: Khó</option>
         </select>
       </div>
-
       <div class="grid grid-cols-2 gap-2">
         <div class="ui-surface rounded-2xl px-3 py-2 flex items-center justify-between gap-2">
           <div class="min-w-0">
@@ -586,7 +502,6 @@
         </div>
       </div>
     </div>
-
     <div class="w-full max-w-2xl mx-auto grid grid-cols-3 gap-2.5 pointer-events-auto pb-1">
       <button id="btnReload" class="ui-surface rounded-2xl py-3 px-2 flex flex-col items-center gap-0.5 border-2 border-emerald-400/50 hover:border-emerald-300 disabled:opacity-45 transition active:scale-95">
         <span class="text-xl sm:text-2xl">🔋</span>
@@ -615,7 +530,7 @@
       </div>
       <div class="grid grid-cols-1 gap-2">
         <button data-diff="easy" class="mode-ai-btn ui-card rounded-2xl p-3.5 text-left flex items-center justify-between hover:bg-white/10">
-          <div><div class="font-extrabold text-sm text-emerald-300">🌱 AI Dễ</div><div class="text-[11px] text-slate-300">Phù hợp làm quen luật 007.</div></div>
+          <div><div class="font-extrabold text-sm text-emerald-300">🌱 AI Dễ</div><div class="text-[11px] text-slate-300">Phù hợp làm quen luật Star Gun.</div></div>
           <span class="text-xs font-black px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300">Chọn</span>
         </button>
         <button data-diff="normal" class="mode-ai-btn ui-card rounded-2xl p-3.5 text-left flex items-center justify-between hover:bg-white/10">
@@ -630,15 +545,13 @@
     </div>
   </div>
 
-  <!-- MODAL NẠP XU (THANH TOÁN TỰ ĐỘNG VIETQR) -->
+  <!-- MODAL NẠP XU (PAYOS TỰ ĐỘNG) -->
   <div id="topupModal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
     <div class="w-full max-w-md ui-surface rounded-3xl p-5 space-y-3 pop-in max-h-[92vh] overflow-y-auto">
       <div class="flex items-center justify-between">
         <div class="font-display text-2xl font-bold text-amber-300">🪙 NẠP XU TỰ ĐỘNG</div>
         <button id="topupCloseBtn" class="text-sm font-bold px-2 py-1 rounded-lg hover:bg-white/10">✕</button>
       </div>
-
-      <!-- Bước 1: Chọn gói Xu & phương thức -->
       <div id="topupStepSelect" class="space-y-3">
         <div class="grid grid-cols-3 gap-2">
           <button data-pm="vietqr" class="topup-pm py-2 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950">VietQR</button>
@@ -648,8 +561,6 @@
         <div id="topupPacks" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
         <button id="topupCreateOrderBtn" class="btn-primary w-full py-3 rounded-xl font-display font-bold text-lg text-white">💳 Tạo đơn thanh toán</button>
       </div>
-
-      <!-- Bước 2: Mã QR & Kiểm tra thanh toán tự động -->
       <div id="topupStepPay" class="hidden space-y-3 text-center">
         <div class="bg-white rounded-2xl p-3 inline-block mx-auto shadow-xl">
           <img id="topupQrImg" alt="Mã QR thanh toán" class="w-48 h-48 object-contain" />
@@ -678,7 +589,7 @@
     </div>
   </div>
 
-  <!-- MODAL RADAR GHÉP TRẬN RANK (PVP NGƯỜI CHƠI THẬT) -->
+  <!-- MODAL RADAR PVP -->
   <div id="radarModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
     <div class="w-full max-w-sm ui-surface rounded-3xl p-6 text-center space-y-3.5 pop-in">
       <div class="font-display text-2xl font-bold text-amber-300">ĐANG TÌM NGƯỜI CHƠI...</div>
@@ -691,7 +602,6 @@
         <span id="radarElapsed" class="px-2 py-0.5 rounded bg-black/40 border border-white/15">00:00</span>
         <span id="radarQueueCount" class="px-2 py-0.5 rounded bg-black/40 border border-white/15">Chờ: 1 người</span>
       </div>
-      <p class="text-[11px] text-slate-400">Chỉ ghép với người chơi thật online (mở 2 thiết bị hoặc 2 tài khoản để test ngay).</p>
       <div id="radarRulesBox" class="hidden text-left bg-rose-950/70 border border-rose-400/45 rounded-xl p-2.5 space-y-1.5">
         <div class="text-[11px] font-bold text-rose-200">Firestore Rules chưa mở quyền cho PvP (<code>matchQueue</code> / <code>matches</code>).</div>
         <button id="radarCopyRulesBtn" type="button" class="w-full py-1.5 rounded-lg bg-amber-400 text-slate-950 text-[11px] font-black hover:bg-amber-300">📋 Copy Firestore Rules chuẩn PvP</button>
@@ -741,9 +651,8 @@
           <label class="text-xs font-bold text-slate-300">Mật khẩu (tối thiểu 6 ký tự)</label>
           <div class="relative mt-1">
             <input id="authPass" type="password" required minlength="6" placeholder="VD: StarGun@123" class="w-full bg-black/40 border border-white/20 rounded-xl px-3 py-2 pr-10 text-sm outline-none focus:border-sky-400" />
-            <button id="authTogglePass" type="button" class="absolute right-2 top-1/2 -translate-y-1/2 text-xs px-1.5 py-0.5 rounded hover:bg-white/10 text-slate-300" title="Hiện/Ẩn mật khẩu">👁️</button>
+            <button id="authTogglePass" type="button" class="absolute right-2 top-1/2 -translate-y-1/2 text-xs px-1.5 py-0.5 rounded hover:bg-white/10 text-slate-300">👁️</button>
           </div>
-          <!-- Bảng gợi ý yêu cầu mật khẩu khi đăng ký -->
           <div id="authPassHint" class="hidden mt-1.5 text-[10px] text-slate-300 bg-black/30 border border-white/10 rounded-lg px-2.5 py-1.5 space-y-0.5">
             <div class="font-bold text-amber-300 mb-0.5">Gợi ý đạt chuẩn Firebase (VD: StarGun@123):</div>
             <div class="grid grid-cols-2 gap-x-2 gap-y-0.5">
@@ -764,11 +673,10 @@
         <div id="authErr" class="hidden text-xs font-bold text-rose-400 bg-rose-500/10 border border-rose-400/30 rounded-xl p-2"></div>
         <button id="authSubmitBtn" type="submit" class="btn-primary w-full py-2.5 rounded-xl font-display font-bold text-base text-white">Đăng nhập</button>
       </form>
-      <p class="text-[11px] text-slate-400 text-center">Tài khoản đăng ký sẽ được cấp UID 8 số tự động từ <b>00000001</b> → ∞.</p>
     </div>
   </div>
 
-  <!-- MODAL XEM NHANH TRANG BỊ (BXH) -->
+  <!-- MODAL XEM HỒ SƠ (BXH) -->
   <div id="inspectModal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
     <div class="w-full max-w-md ui-surface rounded-3xl p-4 space-y-3 pop-in">
       <div class="flex items-center justify-between">
@@ -793,11 +701,6 @@
     import { getFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc, onSnapshot, runTransaction, collection, getDocs, query, limit } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
     import { getAnalytics, isSupported } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics.js";
 
-    // ============================================================
-    // 1. DỮ LIỆU DANH MỤC (SKIN, SÚNG, NỀN, SÀN ĐẤU, UI, AVATAR, BOT)
-    // ============================================================
-    // 1. DỮ LIỆU DANH MỤC (SKIN, NỀN, SÀN ĐẤU, UI, AVATAR, BOT)
-    // ============================================================
     const SKINS = [
       { id: 'default', name: 'Tân Binh 007', desc: 'Bộ giáp tiêu chuẩn gọn nhẹ, cân bằng tốc độ.', sad: 0, xu: 0, body: '#334155', accent: '#fbbf24', cape: '#b45309', visor: '#38bdf8', gun: '#1e293b' },
       { id: 'shadow_sad', name: 'Bóng Đêm Sad', desc: 'Sát thủ đêm đen với áo choàng tím huyền bí.', sad: 500000, xu: 100, body: '#1e1b4b', accent: '#a855f7', cape: '#4c1d95', visor: '#e879f9', gun: '#0f172a' },
@@ -806,8 +709,8 @@
       { id: 'inferno_duke', name: 'Hỏa Ngục Bá Tước', desc: 'Chúa tể dung nham với khẩu pháo rực lửa.', sad: 900000, xu: 180, body: '#450a0a', accent: '#fb923c', cape: '#dc2626', visor: '#fef08a', gun: '#2a0808' },
       { id: 'emerald_ninja', name: 'Lục Bảo Nhẫn Giả', desc: 'Nhẫn giả ngọc bích thoắt ẩn thoắt hiện.', sad: 1200000, xu: 220, body: '#064e3b', accent: '#34d399', cape: '#047857', visor: '#a7f3d0', gun: '#022c22' },
       { id: 'gold_emperor', name: 'Hoàng Kim Đế Vương', desc: 'Trang phục tối thượng ánh vàng vương giả.', sad: 2000000, xu: 350, body: '#422006', accent: '#facc15', cape: '#ca8a04', visor: '#fef9c3', gun: '#713f12' },
-      { id: 'celestial_void', name: 'Thần Vũ Trụ (Xu)', desc: '★ ĐỘC QUYỀN XU • Vòng sao quỹ đạo, hào quang tím-cyan & tia năng lượng bay quanh.', sad: 0, xu: 450, xuOnly: true, fx: 'void', body: '#171033', accent: '#38bdf8', cape: '#6d28d9', visor: '#f0abfc', gun: '#0f172a', glow: '#a855f7' },
-      { id: 'phoenix_sovereign', name: 'Phượng Hoàng Chí Tôn (Xu)', desc: '★ ĐỘC QUYỀN XU • Đôi cánh lửa rực cháy, vương miện hào quang & tàn lửa bay lên.', sad: 0, xu: 600, xuOnly: true, fx: 'phoenix', body: '#3b0707', accent: '#fde047', cape: '#ef4444', visor: '#fef08a', gun: '#7c2d12', glow: '#fb923c' }
+      { id: 'celestial_void', name: 'Thần Vũ Trụ (Xu)', desc: '★ ĐỘC QUYỀN XU • Vòng sao quỹ đạo, hào quang tím-cyan.', sad: 0, xu: 450, xuOnly: true, fx: 'void', body: '#171033', accent: '#38bdf8', cape: '#6d28d9', visor: '#f0abfc', gun: '#0f172a', glow: '#a855f7' },
+      { id: 'phoenix_sovereign', name: 'Phượng Hoàng Chí Tôn (Xu)', desc: '★ ĐỘC QUYỀN XU • Đôi cánh lửa rực cháy & vương miện hào quang.', sad: 0, xu: 600, xuOnly: true, fx: 'phoenix', body: '#3b0707', accent: '#fde047', cape: '#ef4444', visor: '#fef08a', gun: '#7c2d12', glow: '#fb923c' }
     ];
 
     const GUNS = [
@@ -869,12 +772,10 @@
       bankId: 'MB',
       bankName: 'MB Bank',
       accountNo: '0949857924',
-      accountName: 'STAR GUN'
+      accountName: 'STAR GUN',
+      renderBaseUrl: 'https://dausi007-webhook.onrender.com'
     };
 
-    // ============================================================
-    // 2. TIỆN ÍCH CHUNG, ÂM THANH & HỆ THỐNG 5 BẬC / 19 LOGO RANK
-    // ============================================================
     let soundMuted = localStorage.getItem('dausi007_muted') === '1';
     let audioCtx = null;
 
@@ -913,58 +814,17 @@
     };
 
     const RANK_TIERS = [
-      {
-        id: 'dirt', name: 'Dirt', color: '#d69e6c', color2: '#7c4a26',
-        divisions: [
-          { name: 'Dirt I', min: 0, max: 25 },
-          { name: 'Dirt II', min: 26, max: 50 },
-          { name: 'Dirt III', min: 51, max: 75 }
-        ]
-      },
-      {
-        id: 'silver', name: 'Silver', color: '#cbd5e1', color2: '#64748b',
-        divisions: [
-          { name: 'Silver I', min: 76, max: 125 },
-          { name: 'Silver II', min: 126, max: 175 },
-          { name: 'Silver III', min: 176, max: 225 }
-        ]
-      },
-      {
-        id: 'iron', name: 'Iron', color: '#93c5fd', color2: '#475569',
-        divisions: [
-          { name: 'Iron I', min: 226, max: 325 },
-          { name: 'Iron II', min: 326, max: 425 },
-          { name: 'Iron III', min: 426, max: 525 }
-        ]
-      },
-      {
-        id: 'gold', name: 'Gold', color: '#facc15', color2: '#b45309',
-        divisions: [
-          { name: 'Gold I', min: 526, max: 650 },
-          { name: 'Gold II', min: 651, max: 775 },
-          { name: 'Gold III', min: 776, max: 900 },
-          { name: 'Gold IV', min: 901, max: 1025 },
-          { name: 'Gold V', min: 1026, max: 1150 }
-        ]
-      },
-      {
-        id: 'diamond', name: 'Diamond', color: '#38bdf8', color2: '#1d4ed8',
-        divisions: [
-          { name: 'Diamond I', min: 1151, max: 1300 },
-          { name: 'Diamond II', min: 1301, max: 1450 },
-          { name: 'Diamond III', min: 1451, max: 1600 },
-          { name: 'Diamond IV', min: 1601, max: 1750 },
-          { name: 'Diamond V', min: 1751, max: 1900 }
-        ]
-      }
+      { id: 'dirt', name: 'Dirt', color: '#d69e6c', color2: '#7c4a26', divisions: [{ name: 'Dirt I', min: 0, max: 25 }, { name: 'Dirt II', min: 26, max: 50 }, { name: 'Dirt III', min: 51, max: 75 }] },
+      { id: 'silver', name: 'Silver', color: '#cbd5e1', color2: '#64748b', divisions: [{ name: 'Silver I', min: 76, max: 125 }, { name: 'Silver II', min: 126, max: 175 }, { name: 'Silver III', min: 176, max: 225 }] },
+      { id: 'iron', name: 'Iron', color: '#93c5fd', color2: '#475569', divisions: [{ name: 'Iron I', min: 226, max: 325 }, { name: 'Iron II', min: 326, max: 425 }, { name: 'Iron III', min: 426, max: 525 }] },
+      { id: 'gold', name: 'Gold', color: '#facc15', color2: '#b45309', divisions: [{ name: 'Gold I', min: 526, max: 650 }, { name: 'Gold II', min: 651, max: 775 }, { name: 'Gold III', min: 776, max: 900 }, { name: 'Gold IV', min: 901, max: 1025 }, { name: 'Gold V', min: 1026, max: 1150 }] },
+      { id: 'diamond', name: 'Diamond', color: '#38bdf8', color2: '#1d4ed8', divisions: [{ name: 'Diamond I', min: 1151, max: 1300 }, { name: 'Diamond II', min: 1301, max: 1450 }, { name: 'Diamond III', min: 1451, max: 1600 }, { name: 'Diamond IV', min: 1601, max: 1750 }, { name: 'Diamond V', min: 1751, max: 1900 }] }
     ];
 
     function getRank(rawRp) {
       const rp = Math.max(0, Math.floor(Number(rawRp || 0)));
       const flat = [];
-      RANK_TIERS.forEach(t => {
-        t.divisions.forEach(d => flat.push({ ...d, tierId: t.id, tierName: t.name, color: t.color, color2: t.color2 }));
-      });
+      RANK_TIERS.forEach(t => t.divisions.forEach(d => flat.push({ ...d, tierId: t.id, tierName: t.name, color: t.color, color2: t.color2 })));
       let idx = flat.findIndex(d => rp >= d.min && rp <= d.max);
       if (idx === -1) idx = flat.length - 1;
       const cur = flat[idx];
@@ -972,15 +832,7 @@
       const isMax = rp >= 1900;
       const span = Math.max(1, cur.max - cur.min + 1);
       const progress = isMax ? 100 : Math.min(100, Math.max(0, Math.round(((rp - cur.min) / span) * 100)));
-      return {
-        ...cur,
-        rp,
-        isMax,
-        progress,
-        nextName: next ? next.name : null,
-        nextMin: next ? next.min : 1900,
-        needed: next ? Math.max(0, next.min - rp) : 0
-      };
+      return { ...cur, rp, isMax, progress, nextName: next ? next.name : null, nextMin: next ? next.min : 1900, needed: next ? Math.max(0, next.min - rp) : 0 };
     }
 
     function renderRankEmblem(tierIdOrName, sizeClass = 'w-20 h-20') {
@@ -988,65 +840,10 @@
       const tierId = RANK_TIER_FALLBACK_MAP[tierIdOrName] || tierIdOrName || 'dirt';
       if (imgUrl) {
         return `<span class="inline-flex items-center justify-center relative shrink-0 ${sizeClass}">
-          <img src="${imgUrl}" alt="${tierIdOrName}" referrerpolicy="no-referrer" decoding="async" class="w-full h-full object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.55)]" onerror="if(!this.dataset.retried){this.dataset.retried='1';const sep=this.src.includes('?')?'&':'?';this.src=this.src+sep+'r='+Date.now();}else{this.style.display='none';if(this.nextElementSibling)this.nextElementSibling.style.display='block';}" />
-          <span style="display:none;" class="w-full h-full">${renderRankEmblemSvg(tierId, 'w-full h-full')}</span>
+          <img src="${imgUrl}" alt="${tierIdOrName}" referrerpolicy="no-referrer" decoding="async" class="w-full h-full object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.55)]" onerror="this.style.display='none';" />
         </span>`;
       }
-      return renderRankEmblemSvg(tierId, sizeClass);
-    }
-
-    function renderRankEmblemSvg(tierId, sizeClass = 'w-20 h-20') {
-      if (tierId === 'dirt') {
-        return `<svg viewBox="0 0 100 100" class="${sizeClass} drop-shadow-[0_4px_12px_rgba(124,74,38,0.6)]">
-          <defs><linearGradient id="gDirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d69e6c"/><stop offset="100%" stop-color="#5b3416"/></linearGradient></defs>
-          <path d="M50 10 L84 26 L78 66 L50 90 L22 66 L16 26 Z" fill="url(#gDirt)" stroke="#e7b98a" stroke-width="4"/>
-          <path d="M50 22 L70 32 L66 60 L50 76 L34 60 L30 32 Z" fill="#45240e" stroke="#b07547" stroke-width="2"/>
-          <path d="M40 48 L50 38 L60 48 L55 58 L45 58 Z" fill="#d99b66"/>
-          <path d="M28 42 L38 46 M72 42 L62 46" stroke="#e7b98a" stroke-width="2.5" stroke-linecap="round"/>
-        </svg>`;
-      }
-      if (tierId === 'silver') {
-        return `<svg viewBox="0 0 100 100" class="${sizeClass} drop-shadow-[0_4px_12px_rgba(203,213,225,0.55)]">
-          <defs><linearGradient id="gSil" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="50%" stop-color="#94a3b8"/><stop offset="100%" stop-color="#475569"/></linearGradient></defs>
-          <path d="M12 34 L28 24 L26 52 L14 48 Z M88 34 L72 24 L74 52 L86 48 Z" fill="#cbd5e1" opacity="0.85"/>
-          <path d="M50 8 L82 24 L76 64 L50 92 L24 64 L18 24 Z" fill="url(#gSil)" stroke="#f8fafc" stroke-width="3.5"/>
-          <path d="M50 22 L68 32 L63 58 L50 74 L37 58 L32 32 Z" fill="#1e293b" stroke="#cbd5e1" stroke-width="2"/>
-          <path d="M36 48 L50 34 L64 48 L50 42 Z" fill="#f8fafc"/>
-          <path d="M38 58 L50 46 L62 58 L50 53 Z" fill="#cbd5e1"/>
-        </svg>`;
-      }
-      if (tierId === 'iron') {
-        return `<svg viewBox="0 0 100 100" class="${sizeClass} drop-shadow-[0_4px_14px_rgba(147,197,253,0.5)]">
-          <defs><linearGradient id="gIrn" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#94a3b8"/><stop offset="50%" stop-color="#475569"/><stop offset="100%" stop-color="#1e293b"/></linearGradient></defs>
-          <path d="M50 6 L86 20 L82 64 L50 94 L18 64 L14 20 Z" fill="url(#gIrn)" stroke="#93c5fd" stroke-width="4"/>
-          <path d="M50 16 L76 26 L73 60 L50 82 L27 60 L24 26 Z" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
-          <path d="M50 24 V74 M30 44 H70" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="50" cy="44" r="9" fill="#bfdbfe" stroke="#1e293b" stroke-width="3"/>
-          <circle cx="28" cy="28" r="2.5" fill="#e2e8f0"/><circle cx="72" cy="28" r="2.5" fill="#e2e8f0"/>
-          <circle cx="32" cy="60" r="2.5" fill="#e2e8f0"/><circle cx="68" cy="60" r="2.5" fill="#e2e8f0"/>
-        </svg>`;
-      }
-      if (tierId === 'gold') {
-        return `<svg viewBox="0 0 100 100" class="${sizeClass} drop-shadow-[0_4px_16px_rgba(250,204,21,0.65)]">
-          <defs><linearGradient id="gGld" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef08a"/><stop offset="50%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#92400e"/></linearGradient></defs>
-          <path d="M8 28 L30 18 L24 58 L10 46 Z M92 28 L70 18 L76 58 L90 46 Z" fill="#f59e0b" stroke="#fef08a" stroke-width="2"/>
-          <path d="M34 18 L42 6 L50 15 L58 6 L66 18 Z" fill="#fde047" stroke="#92400e" stroke-width="1.5"/>
-          <path d="M50 14 L82 28 L76 66 L50 94 L24 66 L18 28 Z" fill="url(#gGld)" stroke="#fef9c3" stroke-width="3.5"/>
-          <path d="M50 26 L68 35 L63 60 L50 76 L37 60 L32 35 Z" fill="#451a03" stroke="#facc15" stroke-width="2"/>
-          <polygon points="50,32 55,44 68,46 58,54 61,66 50,59 39,66 42,54 32,46 45,44" fill="#fde047"/>
-        </svg>`;
-      }
-      return `<svg viewBox="0 0 100 100" class="${sizeClass} drop-shadow-[0_4px_20px_rgba(56,189,248,0.85)]">
-        <defs><linearGradient id="gDia" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e0f2fe"/><stop offset="45%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient></defs>
-        <polygon points="10,40 20,26 16,52" fill="#7dd3fc" opacity="0.85"/>
-        <polygon points="90,40 80,26 84,52" fill="#7dd3fc" opacity="0.85"/>
-        <polygon points="50,6 84,32 50,94 16,32" fill="url(#gDia)" stroke="#f0f9ff" stroke-width="3.5"/>
-        <polygon points="50,6 68,32 50,50 32,32" fill="#bae6fd" opacity="0.9"/>
-        <polygon points="32,32 50,50 50,94 16,32" fill="#0284c7" opacity="0.65"/>
-        <polygon points="68,32 84,32 50,94 50,50" fill="#1e3a8a" opacity="0.55"/>
-        <polygon points="50,24 58,38 50,52 42,38" fill="#ffffff" opacity="0.9"/>
-        <circle cx="50" cy="8" r="4" fill="#fff"/>
-      </svg>`;
+      return `<span class="inline-flex items-center justify-center ${sizeClass} rounded-full bg-slate-700 text-xs font-bold">${tierId}</span>`;
     }
 
     function renderAvatarHTML(av) {
@@ -1064,10 +861,7 @@
         }
       } catch {}
       let h = 2166136261;
-      for (let i = 0; i < str.length; i++) {
-        h ^= str.charCodeAt(i);
-        h = Math.imul(h, 16777619);
-      }
+      for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
       return 'fnv_' + (h >>> 0).toString(16);
     }
 
@@ -1075,19 +869,13 @@
       const wrap = document.getElementById('toastWrap');
       if (!wrap) return;
       const el = document.createElement('div');
-      const cls = type === 'success'
-        ? 'bg-emerald-950/90 border-emerald-400/70 text-emerald-200'
-        : type === 'error'
-          ? 'bg-rose-950/90 border-rose-400/70 text-rose-200'
-          : 'bg-slate-900/90 border-amber-400/60 text-amber-100';
+      const cls = type === 'success' ? 'bg-emerald-950/90 border-emerald-400/70 text-emerald-200'
+        : type === 'error' ? 'bg-rose-950/90 border-rose-400/70 text-rose-200'
+        : 'bg-slate-900/90 border-amber-400/60 text-amber-100';
       el.className = `pop-in px-4 py-2 rounded-xl border text-xs font-bold shadow-xl max-w-full text-center backdrop-blur ${cls}`;
       el.textContent = msg;
       wrap.appendChild(el);
-      setTimeout(() => {
-        el.style.transition = 'opacity 0.25s ease';
-        el.style.opacity = '0';
-        setTimeout(() => el.remove(), 260);
-      }, 2600);
+      setTimeout(() => { el.style.transition = 'opacity 0.25s ease'; el.style.opacity = '0'; setTimeout(() => el.remove(), 260); }, 2600);
     }
 
     function playSfx(type) {
@@ -1098,63 +886,16 @@
         const now = audioCtx.currentTime;
         const osc = audioCtx.createOscillator();
         const gain = audioCtx.createGain();
-        osc.connect(gain);
-        gain.connect(audioCtx.destination);
-        if (type === 'shoot') {
-          osc.type = 'sawtooth';
-          osc.frequency.setValueAtTime(520, now);
-          osc.frequency.exponentialRampToValueAtTime(90, now + 0.16);
-          gain.gain.setValueAtTime(0.16, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
-          osc.start(now); osc.stop(now + 0.18);
-        } else if (type === 'reload') {
-          osc.type = 'square';
-          osc.frequency.setValueAtTime(340, now);
-          osc.frequency.setValueAtTime(520, now + 0.06);
-          gain.gain.setValueAtTime(0.09, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
-          osc.start(now); osc.stop(now + 0.14);
-        } else if (type === 'shield') {
-          osc.type = 'triangle';
-          osc.frequency.setValueAtTime(280, now);
-          osc.frequency.exponentialRampToValueAtTime(640, now + 0.14);
-          gain.gain.setValueAtTime(0.12, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
-          osc.start(now); osc.stop(now + 0.16);
-        } else if (type === 'win') {
-          osc.type = 'triangle';
-          osc.frequency.setValueAtTime(523, now);
-          osc.frequency.setValueAtTime(659, now + 0.08);
-          osc.frequency.setValueAtTime(784, now + 0.16);
-          gain.gain.setValueAtTime(0.12, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
-          osc.start(now); osc.stop(now + 0.32);
-        } else if (type === 'lose') {
-          osc.type = 'sawtooth';
-          osc.frequency.setValueAtTime(260, now);
-          osc.frequency.linearRampToValueAtTime(110, now + 0.28);
-          gain.gain.setValueAtTime(0.11, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-          osc.start(now); osc.stop(now + 0.3);
-        } else if (type === 'draw') {
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(420, now);
-          gain.gain.setValueAtTime(0.1, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
-          osc.start(now); osc.stop(now + 0.22);
-        } else {
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(620, now);
-          gain.gain.setValueAtTime(0.06, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
-          osc.start(now); osc.stop(now + 0.06);
-        }
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        if (type === 'shoot') { osc.type = 'sawtooth'; osc.frequency.setValueAtTime(520, now); osc.frequency.exponentialRampToValueAtTime(90, now + 0.16); gain.gain.setValueAtTime(0.16, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18); osc.start(now); osc.stop(now + 0.18); }
+        else if (type === 'reload') { osc.type = 'square'; osc.frequency.setValueAtTime(340, now); osc.frequency.setValueAtTime(520, now + 0.06); gain.gain.setValueAtTime(0.09, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14); osc.start(now); osc.stop(now + 0.14); }
+        else if (type === 'shield') { osc.type = 'triangle'; osc.frequency.setValueAtTime(280, now); osc.frequency.exponentialRampToValueAtTime(640, now + 0.14); gain.gain.setValueAtTime(0.12, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16); osc.start(now); osc.stop(now + 0.16); }
+        else if (type === 'win') { osc.type = 'triangle'; osc.frequency.setValueAtTime(523, now); osc.frequency.setValueAtTime(659, now + 0.08); osc.frequency.setValueAtTime(784, now + 0.16); gain.gain.setValueAtTime(0.12, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32); osc.start(now); osc.stop(now + 0.32); }
+        else if (type === 'lose') { osc.type = 'sawtooth'; osc.frequency.setValueAtTime(260, now); osc.frequency.linearRampToValueAtTime(110, now + 0.28); gain.gain.setValueAtTime(0.11, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3); osc.start(now); osc.stop(now + 0.3); }
+        else { osc.type = 'sine'; osc.frequency.setValueAtTime(620, now); gain.gain.setValueAtTime(0.06, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06); osc.start(now); osc.stop(now + 0.06); }
       } catch {}
     }
 
-    // ============================================================
-    // 3. FIREBASE AUTH + FIRESTORE (game-5b294) + FALLBACK LOCALSTORAGE
-    // ============================================================
     const firebaseConfig = {
       apiKey: "AIzaSyCBWrTtYy0jmxa8BgSsHbXbIuT_UMAqz58",
       authDomain: "game-5b294.firebaseapp.com",
@@ -1173,53 +914,12 @@
     const LOCAL_REMEMBER_KEY = 'dausi007_remembered_email';
     const REMEMBER_PREF_KEY = 'dausi007_remember_pref';
 
-    const FIRESTORE_PVP_RULES = `rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /users/{userId} {
-      allow read: if request.auth != null;
-      allow create, update: if request.auth != null && request.auth.uid == userId;
-      allow delete: if false;
-    }
-    match /counters/{counterId} {
-      allow read, write: if request.auth != null;
-    }
-    match /matchQueue/{queueId} {
-      allow read, write: if request.auth != null;
-    }
-    match /matches/{matchId} {
-      allow read, write: if request.auth != null;
-    }
-    match /topupOrders/{orderId} {
-      allow read: if request.auth != null && resource.data.authUid == request.auth.uid;
-      allow create: if request.auth != null && request.resource.data.authUid == request.auth.uid;
-      allow update, delete: if false;
-    }
-  }
-}`;
-
     function formatFirebaseError(err) {
       const code = err?.code || '';
-      if (code === 'auth/configuration-not-found') return `[${code}] Project game-5b294 chưa bật Authentication. Vào Firebase Console → Build → Authentication → bấm "Get started" → bật Email/Password.`;
-      if (code === 'auth/operation-not-allowed') return `[${code}] Bạn chưa bật phương thức đăng nhập Email/Password trong Authentication → Sign-in method.`;
-      if (code === 'auth/unauthorized-domain') return `[${code}] Tên miền hiện tại chưa được thêm vào Authorized domains trong Firebase Authentication → Settings.`;
-      if (code === 'auth/invalid-email') return `[${code}] Định dạng email chưa hợp lệ. Hãy nhập đúng dạng email (ví dụ: player@gmail.com).`;
-      if (code === 'auth/email-already-in-use') return `[${code}] Email này đã được đăng ký rồi. Hãy chuyển sang tab Đăng nhập.`;
+      if (code === 'auth/email-already-in-use') return `[${code}] Email này đã được đăng ký rồi.`;
       if (code === 'auth/invalid-credential' || code === 'auth/wrong-password' || code === 'auth/user-not-found') return `[${code}] Sai email hoặc mật khẩu.`;
       if (code === 'auth/weak-password') return `[${code}] Mật khẩu quá yếu (tối thiểu 6 ký tự).`;
-      if (code === 'auth/password-does-not-meet-requirements') {
-        const msg = err?.message || '';
-        const missing = [];
-        if (/contain a lower case/i.test(msg)) missing.push('chữ thường (a-z)');
-        if (/contain an upper case/i.test(msg)) missing.push('chữ hoa (A-Z)');
-        if (/contain a numeric character/i.test(msg)) missing.push('chữ số (0-9)');
-        if (/non-alphanumeric/i.test(msg)) missing.push('ký tự đặc biệt (@, !, #, _, ...)');
-        if (/at least \d+ characters/i.test(msg)) missing.push('đủ độ dài tối thiểu');
-        const detail = missing.length ? missing.join(', ') : 'chữ hoa, chữ thường, ký tự đặc biệt';
-        return `[${code}] Mật khẩu chưa đủ mạnh — còn thiếu: ${detail}. Ví dụ hợp lệ: StarGun@123 (hoặc nới lỏng ở Firebase Console → Authentication → Settings → Password policy).`;
-      }
-      if (code === 'permission-denied') return `[${code}] Firestore Rules đang chặn quyền đọc/ghi. Hãy kiểm tra tab Rules cho collection users và counters.`;
-      if (code === 'unavailable') return `[${code}] Không kết nối được máy chủ Firestore (mạng offline hoặc bị chặn).`;
+      if (code === 'permission-denied') return `[${code}] Firestore Rules đang chặn quyền đọc/ghi.`;
       return `${code ? '[' + code + '] ' : ''}${err?.message || 'Lỗi kết nối Firebase.'}`;
     }
 
@@ -1228,86 +928,42 @@ service cloud.firestore {
       fbAuth = getAuth(fbApp);
       fbDb = getFirestore(fbApp);
       useFirebase = true;
-      (async () => {
-        try { if (await isSupported()) getAnalytics(fbApp); } catch {}
-      })();
-    } catch (err) {
-      useFirebase = false;
-    }
+      (async () => { try { if (await isSupported()) getAnalytics(fbApp); } catch {} })();
+    } catch { useFirebase = false; }
 
-    function getLocalAccounts() {
-      try { return JSON.parse(localStorage.getItem(LOCAL_DB_KEY) || '{}'); } catch { return {}; }
-    }
-    function saveLocalAccounts(obj) {
-      try { localStorage.setItem(LOCAL_DB_KEY, JSON.stringify(obj)); } catch {}
-    }
+    function getLocalAccounts() { try { return JSON.parse(localStorage.getItem(LOCAL_DB_KEY) || '{}'); } catch { return {}; } }
+    function saveLocalAccounts(obj) { try { localStorage.setItem(LOCAL_DB_KEY, JSON.stringify(obj)); } catch {} }
 
     function createDefaultProfile(authUid, uidNum, displayName, email = '') {
       return {
-        authUid,
-        uidNum,
-        uid: formatUid(uidNum),
-        displayName: displayName || 'Đấu Sĩ Mới',
-        email,
-        avatar: 'av1',
-        sad: 0,
-        xu: 0,
-        renameUsedFree: false,
-        renameCards: 0,
-        ownedSkins: ['default'],
-        ownedGuns: ['gun_default'],
-        ownedArenas: ['arena_default'],
-        ownedBgs: ['bg_default'],
-        ownedUis: ['ui_default'],
+        authUid, uidNum, uid: formatUid(uidNum), displayName: displayName || 'Đấu Sĩ Mới', email, avatar: 'av1',
+        sad: 0, xu: 0, renameUsedFree: false, renameCards: 0,
+        ownedSkins: ['default'], ownedGuns: ['gun_default'], ownedArenas: ['arena_default'], ownedBgs: ['bg_default'], ownedUis: ['ui_default'],
         equipped: { skin: 'default', gun: 'gun_default', arena: 'arena_default', bg: 'bg_default', ui: 'ui_default' },
-        rankPoints: 0,
-        wins: 0, draws: 0, losses: 0,
-        isBot: false,
-        createdAt: Date.now(),
-        updatedAt: Date.now()
+        rankPoints: 0, wins: 0, draws: 0, losses: 0, isBot: false, createdAt: Date.now(), updatedAt: Date.now()
       };
     }
 
-    // Chuẩn hóa dữ liệu tài khoản để tránh undefined / NaN khi ghi Firestore
     function normalizeProfile(raw, fbUser = null) {
-      const safeNum = (v, d = 0) => {
-        const n = Number(v);
-        return Number.isFinite(n) ? Math.max(0, n) : d;
-      };
+      const safeNum = (v, d = 0) => { const n = Number(v); return Number.isFinite(n) ? Math.max(0, n) : d; };
       const uidNum = Math.max(1, Math.floor(safeNum(raw?.uidNum, 1)));
-      const base = createDefaultProfile(
-        raw?.authUid || fbUser?.uid || 'local_0',
-        uidNum,
-        raw?.displayName || fbUser?.email?.split('@')[0] || 'Đấu Sĩ Mới',
-        raw?.email || fbUser?.email || ''
-      );
+      const base = createDefaultProfile(raw?.authUid || fbUser?.uid || 'local_0', uidNum, raw?.displayName || fbUser?.email?.split('@')[0] || 'Đấu Sĩ Mới', raw?.email || fbUser?.email || '');
       const eqRaw = raw?.equipped || {};
-      const ownSkins = Array.isArray(raw?.ownedSkins) ? raw.ownedSkins : [];
-      const ownGuns = Array.isArray(raw?.ownedGuns) ? raw.ownedGuns : [];
-      const ownArenas = Array.isArray(raw?.ownedArenas) ? raw.ownedArenas : [];
-      const ownBgs = Array.isArray(raw?.ownedBgs) ? raw.ownedBgs : [];
-      const ownUis = Array.isArray(raw?.ownedUis) ? raw.ownedUis : [];
       return {
-        ...base,
-        ...raw,
+        ...base, ...raw,
         authUid: raw?.authUid || fbUser?.uid || base.authUid,
         email: raw?.email || fbUser?.email || base.email,
-        uidNum,
-        uid: raw?.uid || formatUid(uidNum),
-        sad: safeNum(raw?.sad, 0),
-        xu: safeNum(raw?.xu, 0),
+        uidNum, uid: raw?.uid || formatUid(uidNum),
+        sad: safeNum(raw?.sad, 0), xu: safeNum(raw?.xu, 0),
         renameCards: Math.floor(safeNum(raw?.renameCards, 0)),
         rankPoints: Math.floor(safeNum(raw?.rankPoints, 0)),
-        wins: Math.floor(safeNum(raw?.wins, 0)),
-        draws: Math.floor(safeNum(raw?.draws, 0)),
-        losses: Math.floor(safeNum(raw?.losses, 0)),
-        renameUsedFree: Boolean(raw?.renameUsedFree),
-        isBot: Boolean(raw?.isBot),
-        ownedSkins: [...new Set(['default', ...ownSkins])],
-        ownedGuns: [...new Set(['gun_default', ...ownGuns])],
-        ownedArenas: [...new Set(['arena_default', ...ownArenas])],
-        ownedBgs: [...new Set(['bg_default', ...ownBgs])],
-        ownedUis: [...new Set(['ui_default', ...ownUis])],
+        wins: Math.floor(safeNum(raw?.wins, 0)), draws: Math.floor(safeNum(raw?.draws, 0)), losses: Math.floor(safeNum(raw?.losses, 0)),
+        renameUsedFree: Boolean(raw?.renameUsedFree), isBot: Boolean(raw?.isBot),
+        ownedSkins: [...new Set(['default', ...(Array.isArray(raw?.ownedSkins) ? raw.ownedSkins : [])])],
+        ownedGuns: [...new Set(['gun_default', ...(Array.isArray(raw?.ownedGuns) ? raw.ownedGuns : [])])],
+        ownedArenas: [...new Set(['arena_default', ...(Array.isArray(raw?.ownedArenas) ? raw.ownedArenas : [])])],
+        ownedBgs: [...new Set(['bg_default', ...(Array.isArray(raw?.ownedBgs) ? raw.ownedBgs : [])])],
+        ownedUis: [...new Set(['ui_default', ...(Array.isArray(raw?.ownedUis) ? raw.ownedUis : [])])],
         equipped: {
           skin: SKINS.some(x => x.id === eqRaw.skin) ? eqRaw.skin : 'default',
           gun: GUNS.some(x => x.id === eqRaw.gun) ? eqRaw.gun : 'gun_default',
@@ -1327,28 +983,17 @@ service cloud.firestore {
       currentUser = normalizeProfile(currentUser);
       currentUser.updatedAt = Date.now();
       const all = getLocalAccounts();
-      if (currentUser.email) {
-        const k = currentUser.email.toLowerCase();
-        all[k] = { ...(all[k] || {}), profile: currentUser };
-        saveLocalAccounts(all);
-      }
+      if (currentUser.email) { const k = currentUser.email.toLowerCase(); all[k] = { ...(all[k] || {}), profile: currentUser }; saveLocalAccounts(all); }
       if (useFirebase && fbDb && currentUser.authUid && !String(currentUser.authUid).startsWith('local_')) {
-        try {
-          await setDoc(doc(fbDb, 'users', currentUser.authUid), currentUser, { merge: true });
-          if (showSavedToast) toast('☁️ Đã lưu dữ liệu tài khoản', 'success');
-        } catch (err) {
-          toast('Không thể ghi lên Cloud — đã lưu tạm LocalStorage.', 'error');
-        }
+        try { await setDoc(doc(fbDb, 'users', currentUser.authUid), currentUser, { merge: true }); if (showSavedToast) toast('☁️ Đã lưu dữ liệu', 'success'); }
+        catch { toast('Lưu tạm LocalStorage.', 'error'); }
       }
     }
 
     async function loadOrInitFirebaseProfile(fbUser, displayName) {
       const ref = doc(fbDb, 'users', fbUser.uid);
       const snap = await getDoc(ref);
-      if (snap.exists()) {
-        currentUser = normalizeProfile(snap.data(), fbUser);
-        return;
-      }
+      if (snap.exists()) { currentUser = normalizeProfile(snap.data(), fbUser); return; }
       const counterRef = doc(fbDb, 'counters', 'userUid');
       const newUidNum = await runTransaction(fbDb, async (tx) => {
         const cSnap = await tx.get(counterRef);
@@ -1363,129 +1008,30 @@ service cloud.firestore {
 
     if (useFirebase && fbAuth) {
       onAuthStateChanged(fbAuth, async (fbUser) => {
-        if (fbUser) {
-          try {
-            await loadOrInitFirebaseProfile(fbUser, fbUser.email?.split('@')[0]);
-          } catch (err) {
-            console.error(err);
-          }
-        }
+        if (fbUser) { try { await loadOrInitFirebaseProfile(fbUser, fbUser.email?.split('@')[0]); } catch (err) { console.error(err); } }
         syncHeaderAndTheme();
         if (state.screen === 'shop') renderShop();
         if (state.screen === 'inventory') renderInventory();
         if (state.screen === 'rank') renderRankScreen();
         if (state.screen === 'leaderboard') renderLeaderboard();
       });
-    } else {
-      try {
-        const sessEmail = localStorage.getItem(LOCAL_SESSION_KEY) || sessionStorage.getItem(LOCAL_SESSION_KEY);
-        const all = getLocalAccounts();
-        if (sessEmail && all[sessEmail] && all[sessEmail].profile) {
-          currentUser = normalizeProfile(all[sessEmail].profile);
-        }
-      } catch {}
     }
 
-    // ============================================================
-    // 4. TRẠNG THÁI GAME, PVP & ĐIỀU HƯỚNG MÀN HÌNH
-    // ============================================================
     const state = {
-      screen: 'home',
-      mode: 'ai',
-      difficulty: 'normal',
-      opponent: null,
-      playerAmmo: 0,
-      enemyAmmo: 0,
-      maxAmmo: 2,
-      isBusy: false,
-      isGameOver: false,
-      turnTimer: null,
-      shake: 0,
-      hitstop: 0,
-      time: 0,
-      pAnim: { action: 'idle', timer: 0, ko: false },
-      eAnim: { action: 'idle', timer: 0, ko: false },
-      bullets: [],
-      callouts: [],
-      particles: [],
-      // Trạng thái ghép trận & thi đấu PvP Firestore
-      pvpMatchId: null,
-      pvpMySlot: null,
-      pvpRound: 1,
-      pvpLastResolvedRound: 0,
-      pvpMyMove: null,
-      pvpLatestMatchData: null,
-      pvpUnsubMatch: null,
-      pvpUnsubQueue: null,
-      pvpQueuePollTimer: null,
-      pvpHeartbeatTimer: null,
-      pvpElapsedTimer: null,
-      pvpSearchStart: 0,
-      pvpTurnLeft: 20,
-      pvpTurnInterval: null,
-      pvpIsSearching: false
+      screen: 'home', mode: 'ai', difficulty: 'normal', opponent: null,
+      playerAmmo: 0, enemyAmmo: 0, maxAmmo: 2, isBusy: false, isGameOver: false,
+      turnTimer: null, shake: 0, hitstop: 0, time: 0,
+      pAnim: { action: 'idle', timer: 0, ko: false }, eAnim: { action: 'idle', timer: 0, ko: false },
+      bullets: [], callouts: [], particles: [],
+      pvpMatchId: null, pvpMySlot: null, pvpRound: 1, pvpLastResolvedRound: 0, pvpMyMove: null,
+      pvpLatestMatchData: null, pvpUnsubMatch: null, pvpUnsubQueue: null, pvpQueuePollTimer: null,
+      pvpHeartbeatTimer: null, pvpElapsedTimer: null, pvpSearchStart: 0, pvpTurnLeft: 20, pvpTurnInterval: null, pvpIsSearching: false
     };
 
-    function stopPvpTurnTimer() {
-      if (state.pvpTurnInterval) { clearInterval(state.pvpTurnInterval); state.pvpTurnInterval = null; }
-      const b = document.getElementById('pvpTurnBadge');
-      if (b) b.classList.add('hidden');
-    }
-
-    function stopPvpMatchListeners() {
-      if (state.pvpUnsubMatch) { try { state.pvpUnsubMatch(); } catch {} state.pvpUnsubMatch = null; }
-      stopPvpTurnTimer();
-    }
-
-    function resetCombatVisuals() {
-      if (state.turnTimer) {
-        clearTimeout(state.turnTimer);
-        state.turnTimer = null;
-      }
-      stopPvpTurnTimer();
-      state.isBusy = false;
-      state.shake = 0;
-      state.hitstop = 0;
-      state.pAnim = { action: 'idle', timer: 0, ko: false };
-      state.eAnim = { action: 'idle', timer: 0, ko: false };
-      state.bullets = [];
-      state.callouts = [];
-    }
-
-    async function leavePvpMatch(notifyForfeit = true) {
-      const mId = state.pvpMatchId;
-      const mySlot = state.pvpMySlot;
-      const wasActive = state.mode === 'rank' && !state.isGameOver && mId && mySlot;
-      stopPvpMatchListeners();
-      state.pvpMatchId = null;
-      state.pvpMySlot = null;
-      state.pvpMyMove = null;
-      state.pvpLatestMatchData = null;
-      if (notifyForfeit && wasActive && useFirebase && fbDb) {
-        try {
-          await updateDoc(doc(fbDb, 'matches', mId), {
-            status: 'abandoned',
-            forfeitBy: mySlot,
-            updatedAt: Date.now()
-          });
-        } catch {}
-      }
-    }
-
     function showScreen(name) {
-      if (state.screen === 'play' && name !== 'play') {
-        if (state.mode === 'rank' && state.pvpMatchId) {
-          leavePvpMatch(!state.isGameOver);
-        }
-        resetCombatVisuals();
-      }
       state.screen = name;
       document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
-      const map = {
-        home: 'homeScreen', shop: 'shopScreen', inventory: 'inventoryScreen',
-        guide: 'guideScreen', profile: 'profileScreen', leaderboard: 'leaderboardScreen',
-        rank: 'rankScreen', update: 'updateScreen', play: 'playScreen'
-      };
+      const map = { home: 'homeScreen', shop: 'shopScreen', inventory: 'inventoryScreen', guide: 'guideScreen', profile: 'profileScreen', leaderboard: 'leaderboardScreen', rank: 'rankScreen', update: 'updateScreen', play: 'playScreen' };
       document.getElementById(map[name] || 'homeScreen').classList.add('active');
       document.getElementById('globalHeader').style.display = name === 'play' ? 'none' : 'flex';
       if (name === 'shop') renderShop();
@@ -1519,21 +1065,12 @@ service cloud.firestore {
       }
     }
 
-    // ============================================================
-    // 5. ĐỒ HỌA HD-2D CANVAS (NỀN, SÀN ĐẤU, NHÂN VẬT, HIỆU ỨNG)
-    // ============================================================
     const mainCanvas = document.getElementById('gameCanvas');
-
     function resizeCanvas(c) {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const w = Math.max(1, c.clientWidth || window.innerWidth);
       const h = Math.max(1, c.clientHeight || window.innerHeight);
-      const nw = Math.round(w * dpr);
-      const nh = Math.round(h * dpr);
-      if (c.width !== nw || c.height !== nh) {
-        c.width = nw;
-        c.height = nh;
-      }
+      if (c.width !== Math.round(w * dpr) || c.height !== Math.round(h * dpr)) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); }
       const ctx = c.getContext('2d');
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       return { ctx, w, h };
@@ -1542,402 +1079,32 @@ service cloud.firestore {
     function drawBackground(ctx, w, h, bgId, t) {
       const bg = findItem(BGS, bgId);
       const g = ctx.createLinearGradient(0, 0, 0, h);
-      g.addColorStop(0, bg.c1);
-      g.addColorStop(0.55, bg.c2);
-      g.addColorStop(1, bg.c3);
-      ctx.fillStyle = g;
-      ctx.fillRect(0, 0, w, h);
-
-      if (bgId === 'bg_default') {
-        // Mặt trời hoàng hôn & dãy núi mờ
-        const sunX = w * 0.5, sunY = h * 0.42, sunR = Math.min(w, h) * 0.16;
-        const sg = ctx.createRadialGradient(sunX, sunY, sunR * 0.15, sunX, sunY, sunR * 1.9);
-        sg.addColorStop(0, 'rgba(254, 240, 138, 0.85)');
-        sg.addColorStop(0.45, 'rgba(249, 115, 22, 0.35)');
-        sg.addColorStop(1, 'rgba(249, 115, 22, 0)');
-        ctx.fillStyle = sg;
-        ctx.beginPath(); ctx.arc(sunX, sunY, sunR * 1.9, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = '#fde68a';
-        ctx.beginPath(); ctx.arc(sunX, sunY, sunR * 0.72, 0, Math.PI * 2); ctx.fill();
-
-        ctx.fillStyle = 'rgba(15, 23, 42, 0.52)';
-        ctx.beginPath();
-        ctx.moveTo(0, h * 0.72);
-        for (let i = 0; i <= 8; i++) {
-          const mx = (w * i) / 8;
-          const my = h * (0.50 + Math.sin(i * 1.45) * 0.08);
-          ctx.lineTo(mx, my);
-        }
-        ctx.lineTo(w, h * 0.72); ctx.closePath(); ctx.fill();
-
-        ctx.fillStyle = 'rgba(253, 224, 71, 0.45)';
-        for (let i = 0; i < 18; i++) {
-          const px = ((i * 137.5 + t * 18) % (w + 20)) - 10;
-          const py = ((i * 73.1 + Math.sin(t + i) * 20) % (h * 0.65)) + 16;
-          ctx.beginPath(); ctx.arc(px, py, 1.5 + (i % 3) * 0.6, 0, Math.PI * 2); ctx.fill();
-        }
-      } else if (bgId === 'bg_forest') {
-        // Ánh trăng rừng & bóng cây lớp sâu
-        ctx.fillStyle = 'rgba(167, 243, 208, 0.25)';
-        ctx.beginPath(); ctx.arc(w * 0.72, h * 0.22, Math.min(w, h) * 0.14, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = 'rgba(236, 253, 245, 0.85)';
-        ctx.beginPath(); ctx.arc(w * 0.72, h * 0.22, Math.min(w, h) * 0.06, 0, Math.PI * 2); ctx.fill();
-
-        for (let i = 0; i < 11; i++) {
-          const tx = (w / 10) * i;
-          const tw = 22 + (i % 3) * 10;
-          ctx.fillStyle = i % 2 === 0 ? 'rgba(2, 44, 34, 0.75)' : 'rgba(6, 78, 59, 0.5)';
-          ctx.fillRect(tx - tw * 0.5, h * 0.18 + (i % 3) * 20, tw, h * 0.58);
-        }
-        // Đom đóm lung linh
-        for (let i = 0; i < 26; i++) {
-          const fx = ((i * 91.3 + Math.sin(t * 0.7 + i) * 35) % w + w) % w;
-          const fy = h * 0.15 + ((i * 53.7 + Math.cos(t * 0.9 + i * 1.3) * 28) % (h * 0.55));
-          const alpha = 0.35 + 0.55 * (0.5 + 0.5 * Math.sin(t * 2.8 + i));
-          ctx.fillStyle = `rgba(110, 231, 183, ${alpha.toFixed(2)})`;
-          ctx.beginPath(); ctx.arc(fx, fy, 2.2 + (i % 2), 0, Math.PI * 2); ctx.fill();
-        }
-      } else if (bgId === 'bg_cyber') {
-        // Thành phố neon & đường chân trời cyber
-        ctx.strokeStyle = 'rgba(34, 211, 238, 0.16)';
-        ctx.lineWidth = 1;
-        for (let x = 0; x < w; x += 60) {
-          ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h * 0.72); ctx.stroke();
-        }
-        for (let i = 0; i < 16; i++) {
-          const bw = Math.max(36, w / 14);
-          const bx = i * bw * 0.92 - 10;
-          const bh = h * (0.20 + ((i * 37) % 30) / 100);
-          const by = h * 0.72 - bh;
-          ctx.fillStyle = i % 2 === 0 ? '#0b1126' : '#131838';
-          ctx.fillRect(bx, by, bw * 0.85, bh);
-          ctx.strokeStyle = i % 3 === 0 ? 'rgba(217, 70, 239, 0.45)' : 'rgba(34, 211, 238, 0.45)';
-          ctx.lineWidth = 1.5;
-          ctx.strokeRect(bx, by, bw * 0.85, bh);
-          ctx.fillStyle = i % 2 === 0 ? 'rgba(34, 211, 238, 0.5)' : 'rgba(232, 121, 249, 0.45)';
-          for (let wy = by + 12; wy < h * 0.68; wy += 18) {
-            if (((wy + i * 7) % 3) !== 0) {
-              ctx.fillRect(bx + 8, wy, bw * 0.25, 4);
-              ctx.fillRect(bx + bw * 0.46, wy, bw * 0.25, 4);
-            }
-          }
-        }
-        const scanY = (t * 60) % (h * 0.7);
-        const lg = ctx.createLinearGradient(0, scanY - 24, 0, scanY + 24);
-        lg.addColorStop(0, 'rgba(34,211,238,0)');
-        lg.addColorStop(0.5, 'rgba(34,211,238,0.12)');
-        lg.addColorStop(1, 'rgba(34,211,238,0)');
-        ctx.fillStyle = lg;
-        ctx.fillRect(0, scanY - 24, w, 48);
-      } else if (bgId === 'bg_snow') {
-        // Cực quang & núi tuyết
-        ctx.save();
-        for (let band = 0; band < 3; band++) {
-          ctx.beginPath();
-          const baseY = h * (0.16 + band * 0.08);
-          ctx.moveTo(0, baseY);
-          for (let x = 0; x <= w; x += 28) {
-            const y = baseY + Math.sin(x * 0.008 + t * (0.6 + band * 0.2) + band) * 24;
-            ctx.lineTo(x, y);
-          }
-          ctx.lineTo(w, baseY + 70);
-          ctx.lineTo(0, baseY + 70);
-          ctx.closePath();
-          const ag = ctx.createLinearGradient(0, baseY - 20, 0, baseY + 70);
-          ag.addColorStop(0, 'rgba(56, 189, 248, 0)');
-          ag.addColorStop(0.5, band === 1 ? 'rgba(52, 211, 153, 0.26)' : 'rgba(125, 211, 252, 0.24)');
-          ag.addColorStop(1, 'rgba(56, 189, 248, 0)');
-          ctx.fillStyle = ag;
-          ctx.fill();
-        }
-        ctx.restore();
-        ctx.fillStyle = '#1e3a5f';
-        ctx.beginPath(); ctx.moveTo(0, h * 0.72); ctx.lineTo(w * 0.22, h * 0.42); ctx.lineTo(w * 0.45, h * 0.65); ctx.lineTo(w * 0.68, h * 0.36); ctx.lineTo(w * 0.9, h * 0.58); ctx.lineTo(w, h * 0.48); ctx.lineTo(w, h * 0.72); ctx.closePath(); ctx.fill();
-        ctx.fillStyle = 'rgba(224, 242, 254, 0.65)';
-        ctx.beginPath(); ctx.moveTo(w * 0.22, h * 0.42); ctx.lineTo(w * 0.16, h * 0.5); ctx.lineTo(w * 0.28, h * 0.51); ctx.closePath(); ctx.fill();
-        ctx.beginPath(); ctx.moveTo(w * 0.68, h * 0.36); ctx.lineTo(w * 0.61, h * 0.46); ctx.lineTo(w * 0.74, h * 0.45); ctx.closePath(); ctx.fill();
-        ctx.fillStyle = 'rgba(240, 249, 255, 0.78)';
-        for (let i = 0; i < 36; i++) {
-          const sx = ((i * 83.7 + Math.sin(t + i) * 24) % w + w) % w;
-          const sy = ((i * 47.3 + t * (28 + (i % 4) * 10)) % (h * 0.74));
-          ctx.beginPath(); ctx.arc(sx, sy, 1.4 + (i % 3) * 0.7, 0, Math.PI * 2); ctx.fill();
-        }
-      } else {
-        // bg_temple: Thần điện rồng lửa & trăng hoàng kim
-        const moonX = w * 0.5, moonY = h * 0.28, moonR = Math.min(w, h) * 0.14;
-        const mg = ctx.createRadialGradient(moonX, moonY, moonR * 0.2, moonX, moonY, moonR * 2);
-        mg.addColorStop(0, 'rgba(254, 240, 138, 0.9)');
-        mg.addColorStop(0.5, 'rgba(239, 68, 68, 0.32)');
-        mg.addColorStop(1, 'rgba(239, 68, 68, 0)');
-        ctx.fillStyle = mg;
-        ctx.beginPath(); ctx.arc(moonX, moonY, moonR * 2, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = '#fde047';
-        ctx.beginPath(); ctx.arc(moonX, moonY, moonR * 0.66, 0, Math.PI * 2); ctx.fill();
-
-        ctx.fillStyle = '#2d0a0a';
-        const pxL = w * 0.12, pxR = w * 0.88 - 28;
-        ctx.fillRect(pxL, h * 0.22, 28, h * 0.52);
-        ctx.fillRect(pxR, h * 0.22, 28, h * 0.52);
-        ctx.fillStyle = '#f59e0b';
-        ctx.fillRect(pxL - 6, h * 0.22, 40, 8);
-        ctx.fillRect(pxR - 6, h * 0.22, 40, 8);
-        ctx.fillStyle = '#7f1d1d';
-        ctx.fillRect(pxL - 14, h * 0.20, 56, 6);
-        ctx.fillRect(pxR - 14, h * 0.20, 56, 6);
-
-        for (let i = 0; i < 28; i++) {
-          const ex = ((i * 79.1 + Math.sin(t * 1.4 + i) * 28) % w + w) % w;
-          const ey = h * 0.72 - ((i * 41.9 + t * (45 + (i % 4) * 14)) % (h * 0.68));
-          const alpha = Math.max(0.15, ey / (h * 0.72));
-          ctx.fillStyle = i % 2 === 0 ? `rgba(251, 146, 60, ${alpha.toFixed(2)})` : `rgba(254, 240, 138, ${alpha.toFixed(2)})`;
-          ctx.beginPath(); ctx.arc(ex, ey, 1.8 + (i % 2) * 0.9, 0, Math.PI * 2); ctx.fill();
-        }
-      }
+      g.addColorStop(0, bg.c1); g.addColorStop(0.55, bg.c2); g.addColorStop(1, bg.c3);
+      ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
     }
 
     function drawArenaFloor(ctx, w, h, arenaId, fy, scale = 1) {
       const ar = findItem(ARENAS, arenaId);
       const topY = fy - 18 * scale;
-      const botY = h + 10;
-      const sidePad = Math.max(18, w * 0.04);
-
       ctx.save();
-      // Bề mặt sàn phối cảnh
-      const fg = ctx.createLinearGradient(0, topY, 0, h);
-      fg.addColorStop(0, ar.top);
-      fg.addColorStop(1, '#020617');
-      ctx.fillStyle = fg;
-      ctx.beginPath();
-      ctx.moveTo(sidePad, topY);
-      ctx.lineTo(w - sidePad, topY);
-      ctx.lineTo(w + 24, botY);
-      ctx.lineTo(-24, botY);
-      ctx.closePath();
-      ctx.fill();
-
-      // Viền phát sáng cạnh trên sàn đấu
-      ctx.strokeStyle = ar.edge;
-      ctx.lineWidth = Math.max(2.5, 4 * scale);
-      ctx.shadowColor = ar.edge;
-      ctx.shadowBlur = arenaId === 'arena_neon' || arenaId === 'arena_magma' ? 14 : 6;
-      ctx.beginPath();
-      ctx.moveTo(sidePad, topY);
-      ctx.lineTo(w - sidePad, topY);
-      ctx.stroke();
-      ctx.shadowBlur = 0;
-
-      // Đường kẻ lưới / vân sàn
-      ctx.strokeStyle = ar.line;
-      ctx.globalAlpha = arenaId === 'arena_neon' ? 0.42 : arenaId === 'arena_magma' ? 0.35 : 0.22;
-      ctx.lineWidth = 1.5;
-      for (let i = 1; i <= 7; i++) {
-        const tx = sidePad + ((w - sidePad * 2) * i) / 8;
-        const bx = -24 + ((w + 48) * i) / 8;
-        ctx.beginPath(); ctx.moveTo(tx, topY); ctx.lineTo(bx, botY); ctx.stroke();
-      }
-      for (let j = 1; j <= 3; j++) {
-        const ry = topY + (botY - topY) * (j * 0.14 + j * j * 0.04);
-        ctx.beginPath(); ctx.moveTo(0, ry); ctx.lineTo(w, ry); ctx.stroke();
-      }
-      // Vòng trung tâm
-      ctx.globalAlpha = 0.28;
-      ctx.strokeStyle = ar.edge;
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.ellipse(w * 0.5, fy + 8 * scale, Math.min(w * 0.22, 180), 22 * scale, 0, 0, Math.PI * 2);
-      ctx.stroke();
+      ctx.fillStyle = ar.top;
+      ctx.beginPath(); ctx.moveTo(24, topY); ctx.lineTo(w - 24, topY); ctx.lineTo(w + 24, h + 10); ctx.lineTo(-24, h + 10); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = ar.edge; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(24, topY); ctx.lineTo(w - 24, topY); ctx.stroke();
       ctx.restore();
     }
 
-    function drawGunShape(ctx, gunId, yOff) {
-      const gn = findItem(GUNS, gunId);
-      ctx.save();
-      ctx.translate(30, yOff);
-      ctx.fillStyle = gn.body;
-      ctx.strokeStyle = gn.accent;
-      ctx.lineWidth = 1.6;
-      let muzzleX = 28;
-      if (gn.style === 'silencer') {
-        ctx.beginPath(); ctx.roundRect(0, -10, 22, 10, 3); ctx.fill(); ctx.stroke();
-        ctx.fillStyle = '#0f172a';
-        ctx.beginPath(); ctx.roundRect(22, -8, 16, 6, 2); ctx.fill();
-        ctx.fillStyle = gn.accent; ctx.fillRect(6, -10, 12, 3);
-        muzzleX = 40;
-      } else if (gn.style === 'plasma') {
-        ctx.beginPath(); ctx.roundRect(-2, -13, 30, 15, 4); ctx.fill(); ctx.stroke();
-        ctx.fillStyle = gn.accent;
-        ctx.beginPath(); ctx.roundRect(8, -9, 18, 6, 2); ctx.fill();
-        ctx.fillStyle = '#fff'; ctx.fillRect(24, -10, 5, 8);
-        muzzleX = 32;
-      } else if (gn.style === 'crystal') {
-        ctx.beginPath(); ctx.moveTo(-2, -11); ctx.lineTo(28, -14); ctx.lineTo(36, -6); ctx.lineTo(24, 2); ctx.lineTo(-2, 1); ctx.closePath(); ctx.fill(); ctx.stroke();
-        ctx.fillStyle = gn.muzzle; ctx.beginPath(); ctx.moveTo(10, -8); ctx.lineTo(26, -6); ctx.lineTo(14, -2); ctx.closePath(); ctx.fill();
-        muzzleX = 37;
-      } else if (gn.style === 'cannon') {
-        ctx.beginPath(); ctx.roundRect(-4, -15, 34, 19, 4); ctx.fill(); ctx.stroke();
-        ctx.fillStyle = gn.accent; ctx.fillRect(4, -14, 10, 17); ctx.fillRect(22, -16, 10, 21);
-        ctx.fillStyle = '#fef08a'; ctx.fillRect(28, -11, 5, 11);
-        muzzleX = 35;
-      } else if (gn.style === 'dual') {
-        ctx.beginPath(); ctx.roundRect(-2, -13, 30, 6, 2); ctx.fill(); ctx.stroke();
-        ctx.beginPath(); ctx.roundRect(-2, -5, 32, 6, 2); ctx.fill(); ctx.stroke();
-        ctx.fillStyle = gn.accent; ctx.fillRect(8, -12, 12, 2); ctx.fillRect(8, -4, 12, 2);
-        muzzleX = 32;
-      } else if (gn.style === 'royal') {
-        ctx.beginPath(); ctx.roundRect(-3, -12, 34, 13, 3); ctx.fill(); ctx.stroke();
-        ctx.fillStyle = gn.accent; ctx.fillRect(4, -12, 22, 4);
-        ctx.beginPath(); ctx.moveTo(31, -13); ctx.lineTo(40, -6); ctx.lineTo(31, 1); ctx.closePath(); ctx.fill();
-        ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(16, -6, 2.5, 0, Math.PI * 2); ctx.fill();
-        muzzleX = 41;
-      } else {
-        ctx.beginPath(); ctx.roundRect(0, -10, 28, 11, 3); ctx.fill();
-        ctx.fillStyle = gn.accent; ctx.fillRect(12, -10, 12, 4);
-        muzzleX = 28;
-      }
-      ctx.restore();
-      return { muzzleX: 30 + muzzleX, color: gn.muzzle };
-    }
-
-    function drawFighter(ctx, x, y, skinId, dir, scale, anim, ammo, t, gunId = 'gun_default') {
+    function drawFighter(ctx, x, y, skinId, dir, scale, anim, ammo, t) {
       const sk = findItem(SKINS, skinId);
       const bob = anim.ko ? 0 : Math.sin(t * 4.5 + (dir < 0 ? 1.5 : 0)) * 4;
-      const recoil = anim.action === 'shoot' ? -dir * 12 * Math.sin((anim.timer / 0.4) * Math.PI) : 0;
-
       ctx.save();
-      ctx.translate(x + recoil, y);
-      ctx.scale(dir * scale, scale);
-
-      // Hiệu ứng đặc biệt cho Skin ĐỘC QUYỀN XU (vẽ phía sau nhân vật)
-      if (!anim.ko && sk.xuOnly) {
-        ctx.save();
-        if (sk.fx === 'void') {
-          const pulse = 0.22 + 0.12 * Math.sin(t * 3.5);
-          const ag = ctx.createRadialGradient(0, -68 + bob, 10, 0, -68 + bob, 88);
-          ag.addColorStop(0, `rgba(168, 85, 247, ${pulse + 0.2})`);
-          ag.addColorStop(0.55, `rgba(56, 189, 248, ${pulse})`);
-          ag.addColorStop(1, 'rgba(56, 189, 248, 0)');
-          ctx.fillStyle = ag;
-          ctx.beginPath(); ctx.arc(0, -68 + bob, 88, 0, Math.PI * 2); ctx.fill();
-
-          // Vòng quỹ đạo xoay quanh
-          ctx.translate(0, -70 + bob);
-          ctx.rotate(t * 1.1);
-          ctx.strokeStyle = 'rgba(192, 132, 252, 0.75)';
-          ctx.lineWidth = 2.5;
-          ctx.setLineDash([12, 8]);
-          ctx.beginPath(); ctx.ellipse(0, 0, 56, 22, 0.45, 0, Math.PI * 2); ctx.stroke();
-          ctx.strokeStyle = 'rgba(56, 189, 248, 0.8)';
-          ctx.beginPath(); ctx.ellipse(0, 0, 56, 22, -0.45, 0, Math.PI * 2); ctx.stroke();
-          ctx.setLineDash([]);
-          for (let i = 0; i < 4; i++) {
-            const ang = t * 2.4 + (i * Math.PI) / 2;
-            const sx = Math.cos(ang) * 52, sy = Math.sin(ang) * 24;
-            ctx.fillStyle = i % 2 === 0 ? '#f0abfc' : '#7dd3fc';
-            ctx.beginPath(); ctx.arc(sx, sy, 3.8, 0, Math.PI * 2); ctx.fill();
-          }
-        } else if (sk.fx === 'phoenix') {
-          const flap = Math.sin(t * 5.2) * 14;
-          const fg = ctx.createRadialGradient(0, -64 + bob, 12, 0, -64 + bob, 96);
-          fg.addColorStop(0, 'rgba(254, 240, 138, 0.42)');
-          fg.addColorStop(0.5, 'rgba(249, 115, 22, 0.28)');
-          fg.addColorStop(1, 'rgba(239, 68, 68, 0)');
-          ctx.fillStyle = fg;
-          ctx.beginPath(); ctx.arc(0, -64 + bob, 96, 0, Math.PI * 2); ctx.fill();
-
-          // Đôi cánh lửa Phượng Hoàng
-          ctx.shadowColor = '#fb923c';
-          ctx.shadowBlur = 18;
-          ctx.fillStyle = 'rgba(239, 68, 68, 0.88)';
-          ctx.beginPath();
-          ctx.moveTo(-10, -78 + bob);
-          ctx.quadraticCurveTo(-68, -124 + flap + bob, -86, -74 + flap * 0.6 + bob);
-          ctx.quadraticCurveTo(-56, -68 + bob, -46, -42 + bob);
-          ctx.quadraticCurveTo(-24, -52 + bob, -10, -56 + bob);
-          ctx.closePath();
-          ctx.fill();
-          ctx.fillStyle = 'rgba(253, 224, 71, 0.85)';
-          ctx.beginPath();
-          ctx.moveTo(-12, -74 + bob);
-          ctx.quadraticCurveTo(-52, -108 + flap + bob, -64, -76 + flap * 0.5 + bob);
-          ctx.quadraticCurveTo(-36, -66 + bob, -12, -62 + bob);
-          ctx.closePath();
-          ctx.fill();
-          ctx.shadowBlur = 0;
-
-          // Tàn lửa bay lên
-          for (let i = 0; i < 8; i++) {
-            const p = (t * 0.9 + i * 0.13) % 1;
-            const ex = Math.sin(t * 2 + i * 1.9) * 34;
-            const ey = -10 - p * 135;
-            ctx.fillStyle = i % 2 === 0 ? `rgba(253,224,71,${(1 - p).toFixed(2)})` : `rgba(251,146,60,${(1 - p).toFixed(2)})`;
-            ctx.beginPath(); ctx.arc(ex, ey, 2.5 + (1 - p) * 2.2, 0, Math.PI * 2); ctx.fill();
-          }
-        }
-        ctx.restore();
-      }
-
-      // Bóng đổ trên sàn
-      ctx.fillStyle = 'rgba(0,0,0,0.38)';
-      ctx.beginPath(); ctx.ellipse(0, 6, 38, 10, 0, 0, Math.PI * 2); ctx.fill();
-
-      if (anim.ko) {
-        ctx.translate(0, -10);
-        ctx.rotate(-1.35);
-      }
-
-      // Áo choàng bay
-      const wave = Math.sin(t * 6) * 8;
-      ctx.fillStyle = sk.cape;
-      ctx.beginPath();
-      ctx.moveTo(-10, -82 + bob);
-      ctx.quadraticCurveTo(-48, -46 + wave, -56, -8 + bob * 0.5);
-      ctx.lineTo(-14, -18 + bob * 0.4);
-      ctx.closePath();
-      ctx.fill();
-
-      // Chân
-      ctx.strokeStyle = sk.body;
-      ctx.lineWidth = 14;
-      ctx.lineCap = 'round';
-      ctx.beginPath(); ctx.moveTo(-10, -34 + bob); ctx.lineTo(-16, -2); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(10, -34 + bob); ctx.lineTo(18, -2); ctx.stroke();
-
-      // Thân giáp cel-shaded
-      if (sk.xuOnly) {
-        ctx.shadowColor = sk.glow || sk.accent;
-        ctx.shadowBlur = 16;
-      }
-      ctx.fillStyle = sk.body;
-      ctx.beginPath(); ctx.roundRect(-20, -86 + bob, 40, 56, 12); ctx.fill();
-      ctx.fillStyle = sk.accent;
-      ctx.fillRect(-14, -74 + bob, 28, 8);
-      ctx.fillRect(-6, -64 + bob, 12, 22);
-      ctx.shadowBlur = 0;
-
-      // Đầu & Visor
-      ctx.fillStyle = sk.body;
-      ctx.beginPath(); ctx.arc(0, -108 + bob, 21, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = sk.accent; ctx.lineWidth = 3; ctx.stroke();
-      ctx.fillStyle = sk.visor;
-      ctx.beginPath(); ctx.roundRect(2, -114 + bob, 18, 9, 4); ctx.fill();
-
-      // Vương miện năng lượng cho Skin Độc Quyền Xu
-      if (sk.xuOnly && !anim.ko) {
-        ctx.save();
-        ctx.fillStyle = sk.accent;
-        ctx.shadowColor = sk.glow || sk.accent;
-        ctx.shadowBlur = 12;
-        ctx.beginPath();
-        ctx.moveTo(-14, -126 + bob);
-        ctx.lineTo(-8, -142 + bob);
-        ctx.lineTo(0, -131 + bob);
-        ctx.lineTo(8, -144 + bob);
-        ctx.lineTo(14, -126 + bob);
-        ctx.closePath();
-        ctx.fill();
-        ctx.restore();
-      }
-
+      ctx.translate(x, y); ctx.scale(dir * scale, scale);
+      ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.beginPath(); ctx.ellipse(0, 6, 38, 10, 0, 0, Math.PI * 2); ctx.fill();
+      if (anim.ko) { ctx.translate(0, -10); ctx.rotate(-1.35); }
+      ctx.fillStyle = sk.body; ctx.beginPath(); ctx.roundRect(-20, -86 + bob, 40, 56, 12); ctx.fill();
+      ctx.fillStyle = sk.accent; ctx.fillRect(-14, -74 + bob, 28, 8);
+      ctx.fillStyle = sk.body; ctx.beginPath(); ctx.arc(0, -108 + bob, 21, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = sk.visor; ctx.beginPath(); ctx.roundRect(2, -114 + bob, 18, 9, 4); ctx.fill();
       ctx.restore();
     }
 
@@ -1945,611 +1112,72 @@ service cloud.firestore {
       if (!canvasEl) return;
       const { ctx, w, h } = resizeCanvas(canvasEl);
       drawBackground(ctx, w, h, eq.bg, state.time);
-      const fy = h * 0.78;
-      drawArenaFloor(ctx, w, h, eq.arena, fy, 0.65);
-      drawFighter(ctx, w * 0.5, fy + 8, eq.skin, 1, Math.min(1.05, h / 230), { action: 'idle', timer: 0, ko: false }, 2, state.time, eq.gun || 'gun_default');
-    }
-
-    function spawnCallout(x, y, text, color) {
-      state.callouts.push({ x, y, text, color, life: 1.0 });
+      drawArenaFloor(ctx, w, h, eq.arena, h * 0.78, 0.65);
+      drawFighter(ctx, w * 0.5, h * 0.78 + 8, eq.skin, 1, Math.min(1.05, h / 230), { action: 'idle', timer: 0, ko: false }, 2, state.time);
     }
 
     let lastFrame = performance.now();
     function loop(now) {
       const dt = Math.min(0.05, (now - lastFrame) / 1000);
-      lastFrame = now;
-      state.time += dt;
-
-      if (state.hitstop > 0) {
-        state.hitstop -= dt;
-      } else {
-        if (state.pAnim.timer > 0) { state.pAnim.timer -= dt; if (state.pAnim.timer <= 0 && !state.pAnim.ko) state.pAnim.action = 'idle'; }
-        if (state.eAnim.timer > 0) { state.eAnim.timer -= dt; if (state.eAnim.timer <= 0 && !state.eAnim.ko) state.eAnim.action = 'idle'; }
-        if (state.shake > 0) state.shake = Math.max(0, state.shake - dt * 28);
-        state.bullets.forEach(b => { b.p += dt * 3.8; });
-        state.bullets = state.bullets.filter(b => b.p < 1);
-        state.callouts.forEach(c => { c.y -= dt * 36; c.life -= dt * 0.95; });
-        state.callouts = state.callouts.filter(c => c.life > 0);
-      }
-
+      lastFrame = now; state.time += dt;
       const { ctx, w, h } = resizeCanvas(mainCanvas);
       const eq = getEquipped();
-      ctx.save();
-      if (state.shake > 0) {
-        ctx.translate((Math.random() - 0.5) * state.shake, (Math.random() - 0.5) * state.shake);
-      }
-
       drawBackground(ctx, w, h, eq.bg, state.time);
       const floorY = h * 0.72;
       drawArenaFloor(ctx, w, h, eq.arena, floorY, Math.min(1, w / 900));
-
       const fScale = Math.max(0.75, Math.min(1.22, Math.min(w / 720, h / 560)));
-      const pX = w * (state.screen === 'play' ? 0.27 : 0.22);
-      const eX = w * (state.screen === 'play' ? 0.73 : 0.78);
-      const enemySkin = state.opponent?.equipped?.skin || 'shadow_sad';
-      const enemyGun = state.opponent?.equipped?.gun || 'gun_shadow';
-
-      drawFighter(ctx, pX, floorY + 8, eq.skin, 1, fScale, state.pAnim, state.screen === 'play' ? state.playerAmmo : 1, state.time, eq.gun || 'gun_default');
-      drawFighter(ctx, eX, floorY + 8, enemySkin, -1, fScale, state.eAnim, state.screen === 'play' ? state.enemyAmmo : 1, state.time, enemyGun);
-
-      state.bullets.forEach(b => {
-        const bx = b.fromX + (b.toX - b.fromX) * b.p;
-        const by = floorY - 68 * fScale;
-        ctx.fillStyle = b.color || '#fef08a';
-        ctx.shadowColor = b.glow || '#f97316'; ctx.shadowBlur = 16;
-        ctx.beginPath(); ctx.ellipse(bx, by, 16, 5, 0, 0, Math.PI * 2); ctx.fill();
-        ctx.shadowBlur = 0;
-      });
-
-      state.callouts.forEach(c => {
-        ctx.save();
-        ctx.globalAlpha = Math.max(0, c.life);
-        ctx.font = '900 22px "Chakra Petch", sans-serif';
-        ctx.textAlign = 'center';
-        ctx.strokeStyle = 'rgba(0,0,0,0.85)'; ctx.lineWidth = 5;
-        ctx.strokeText(c.text, c.x, c.y);
-        ctx.fillStyle = c.color;
-        ctx.fillText(c.text, c.x, c.y);
-        ctx.restore();
-      });
-
-      ctx.restore();
-
-      if (state.screen === 'profile' && currentUser) {
-        renderShowcase(document.getElementById('profileShowcaseCanvas'), currentUser.equipped);
-      }
-      if (state.screen === 'inventory') {
-        renderShowcase(document.getElementById('invShowcaseCanvas'), getEquipped());
-      }
-      if (!document.getElementById('inspectModal').classList.contains('hidden') && inspectTarget) {
-        renderShowcase(document.getElementById('inspectCanvas'), inspectTarget.equipped);
-      }
-
+      drawFighter(ctx, w * (state.screen === 'play' ? 0.27 : 0.22), floorY + 8, eq.skin, 1, fScale, state.pAnim, state.playerAmmo, state.time);
+      drawFighter(ctx, w * (state.screen === 'play' ? 0.73 : 0.78), floorY + 8, state.opponent?.equipped?.skin || 'shadow_sad', -1, fScale, state.eAnim, state.enemyAmmo, state.time);
+      if (state.screen === 'profile' && currentUser) renderShowcase(document.getElementById('profileShowcaseCanvas'), currentUser.equipped);
+      if (state.screen === 'inventory') renderShowcase(document.getElementById('invShowcaseCanvas'), getEquipped());
       requestAnimationFrame(loop);
     }
 
-    // ============================================================
-    // 6. LOGIC TRẬN ĐẤU 007 (AI BOT & PVP REALTIME FIRESTORE)
-    // ============================================================
-    function startMatch(mode, diff = 'normal', opponent = null, pvpMeta = null) {
-      resetCombatVisuals();
-      state.mode = mode;
-      state.difficulty = diff;
-      const aiBotGuns = GUNS.map(g => g.id);
-      state.opponent = opponent || {
-        displayName: `AI (${diff === 'easy' ? 'Dễ' : diff === 'hard' ? 'Khó' : 'Thường'})`,
-        equipped: { skin: 'shadow_sad', gun: aiBotGuns[Math.floor(Math.random() * aiBotGuns.length)] }
-      };
-      state.playerAmmo = 0;
-      state.enemyAmmo = 0;
-      state.isGameOver = false;
-      state.pvpMatchId = pvpMeta?.matchId || null;
-      state.pvpMySlot = pvpMeta?.mySlot || null;
-      state.pvpRound = 1;
-      state.pvpLastResolvedRound = 0;
-      state.pvpMyMove = null;
-      state.pvpLatestMatchData = null;
-
+    function startMatch(mode, diff = 'normal') {
+      state.mode = mode; state.difficulty = diff; state.playerAmmo = 0; state.enemyAmmo = 0; state.isGameOver = false;
+      state.pAnim = { action: 'idle', timer: 0, ko: false }; state.eAnim = { action: 'idle', timer: 0, ko: false };
       document.getElementById('resultModal').classList.add('hidden');
       document.getElementById('resultModal').classList.remove('flex');
-      document.getElementById('difficultySelect').value = diff;
-      document.getElementById('difficultySelect').classList.toggle('hidden', mode === 'rank');
-      document.getElementById('playModePill').textContent = mode === 'rank'
-        ? `🏆 Rank PvP — Hiệp 1`
-        : `🤖 Đấu AI — ${diff === 'easy' ? 'Dễ' : diff === 'hard' ? 'Khó' : 'Thường'}`;
+      document.getElementById('playModePill').textContent = mode === 'rank' ? '🏆 Rank PvP' : `🤖 Đấu AI — ${diff}`;
       document.getElementById('hudPlayerName').textContent = currentUser ? currentUser.displayName : 'Bạn (Khách)';
-      document.getElementById('hudEnemyName').textContent = state.opponent.displayName;
-      const myRp = currentUser ? Number(currentUser.rankPoints || 0) : 0;
-      const myRank = getRank(myRp);
-      document.getElementById('hudPlayerRankIcon').innerHTML = renderRankEmblem(myRank.name, 'w-5 h-5');
-      if (state.mode === 'rank' && state.opponent) {
-        const oppRank = getRank(state.opponent.rankPoints || 0);
-        document.getElementById('hudEnemyRankIcon').innerHTML = renderRankEmblem(oppRank.name, 'w-5 h-5');
-      } else {
-        document.getElementById('hudEnemyRankIcon').innerHTML = '';
-      }
-      document.getElementById('roundBanner').textContent = mode === 'rank'
-        ? 'Hiệp 1: Chọn hành động của bạn (1 • 2 • 3)'
-        : 'Chọn hành động của bạn (Phím 1 • 2 • 3)';
-      document.getElementById('hudPlayerSub').textContent = 'Sẵn sàng';
-      document.getElementById('hudEnemySub').textContent = mode === 'rank' ? 'Đang chọn...' : 'Sẵn sàng';
-      updatePlayHUD();
+      document.getElementById('hudEnemyName').textContent = 'Máy tính AI';
       showScreen('play');
-
-      if (mode === 'rank' && state.pvpMatchId) {
-        attachPvpMatchListener(state.pvpMatchId);
-        startPvpTurnTimer();
-      }
     }
 
-    function startPvpTurnTimer() {
-      stopPvpTurnTimer();
-      if (state.mode !== 'rank' || state.isGameOver || state.screen !== 'play') return;
-      state.pvpTurnLeft = 20;
-      const badge = document.getElementById('pvpTurnBadge');
-      badge.classList.remove('hidden');
-      badge.textContent = `⏱️ Còn ${state.pvpTurnLeft}s chọn chiêu`;
-      state.pvpTurnInterval = setInterval(() => {
-        if (state.mode !== 'rank' || state.isGameOver || state.screen !== 'play') {
-          stopPvpTurnTimer(); return;
-        }
-        state.pvpTurnLeft -= 1;
-        if (state.pvpMyMove) {
-          badge.textContent = `⏳ Chờ đối thủ (${Math.max(0, state.pvpTurnLeft)}s)`;
-        } else {
-          badge.textContent = `⏱️ Còn ${Math.max(0, state.pvpTurnLeft)}s chọn chiêu`;
-        }
-        if (state.pvpTurnLeft <= 0) {
-          stopPvpTurnTimer();
-          if (!state.pvpMyMove) {
-            toast('Hết giờ! Tự động bật Khiên phòng thủ.', 'info');
-            playTurn('shield');
-          }
-        }
-      }, 1000);
-    }
-
-    function updatePlayHUD() {
-      document.getElementById('hudPlayerAmmo').textContent = `Đạn: ${state.playerAmmo}/${state.maxAmmo}`;
-      document.getElementById('hudEnemyAmmo').textContent = `Đạn: ${state.enemyAmmo}/${state.maxAmmo}`;
-      const locked = state.isBusy || state.isGameOver || (state.mode === 'rank' && !!state.pvpMyMove);
-      const canReload = !locked && state.playerAmmo < state.maxAmmo;
-      const canShoot = !locked && state.playerAmmo >= 1;
-      document.getElementById('btnReload').disabled = !canReload;
-      document.getElementById('btnShoot').disabled = !canShoot;
-      document.getElementById('btnShield').disabled = locked;
-      document.getElementById('subReload').textContent = state.playerAmmo >= state.maxAmmo ? 'Đã đầy (2/2)' : `+1 viên (${state.playerAmmo}/2)`;
-      document.getElementById('subShoot').textContent = state.playerAmmo >= 1 ? `Bắn (-1 đạn)` : 'Cần có đạn';
-    }
-
-    function chooseEnemyMove() {
-      if (state.enemyAmmo === 0) {
-        if (state.playerAmmo === 0) return 'reload';
-        return Math.random() < (state.difficulty === 'hard' ? 0.55 : 0.45) ? 'shield' : 'reload';
-      }
-      if (state.enemyAmmo >= state.maxAmmo) {
-        return Math.random() < (state.difficulty === 'hard' ? 0.72 : 0.55) ? 'shoot' : 'shield';
-      }
-      if (state.playerAmmo === 0) {
-        return Math.random() < (state.difficulty === 'hard' ? 0.68 : 0.5) ? 'shoot' : 'reload';
-      }
-      const r = Math.random();
-      if (r < 0.36) return 'shoot';
-      if (r < 0.72) return 'shield';
-      return 'reload';
-    }
-
-    function animateAndResolveRound(pMove, eMove, isPvp = false) {
-      state.isBusy = true;
-      stopPvpTurnTimer();
-      updatePlayHUD();
-
-      const w = mainCanvas.clientWidth || window.innerWidth;
-      const h = mainCanvas.clientHeight || window.innerHeight;
-      const pX = w * 0.27, eX = w * 0.73, cY = h * 0.48;
-      const myGun = findItem(GUNS, getEquipped().gun);
-      const oppGun = findItem(GUNS, state.opponent?.equipped?.gun);
-
-      state.pAnim = { action: pMove, timer: 0.45, ko: false };
-      state.eAnim = { action: eMove, timer: 0.45, ko: false };
-
-      const moveLabel = (m) => m === 'reload' ? '🔋 Nạp đạn' : m === 'shoot' ? '🔫 Bắn' : '🛡️ Khiên';
-      document.getElementById('hudPlayerSub').textContent = moveLabel(pMove);
-      document.getElementById('hudEnemySub').textContent = moveLabel(eMove);
-
-      if (pMove === 'reload') { state.playerAmmo = Math.min(state.maxAmmo, state.playerAmmo + 1); spawnCallout(pX, cY, 'NẠP ĐẠN!', '#34d399'); playSfx('reload'); }
-      if (eMove === 'reload') { state.enemyAmmo = Math.min(state.maxAmmo, state.enemyAmmo + 1); spawnCallout(eX, cY, 'NẠP ĐẠN!', '#34d399'); }
-      if (pMove === 'shield') { spawnCallout(pX, cY, 'KHIÊN!', '#38bdf8'); playSfx('shield'); }
-      if (eMove === 'shield') { spawnCallout(eX, cY, 'KHIÊN!', '#38bdf8'); }
-      const bothShoot = pMove === 'shoot' && eMove === 'shoot';
-      if (pMove === 'shoot') {
-        state.playerAmmo = Math.max(0, state.playerAmmo - 1);
-        state.bullets.push({ fromX: pX + 40, toX: bothShoot ? w * 0.5 : eX - 20, p: 0, color: myGun.bullet, glow: myGun.glow });
-        spawnCallout(pX, cY, 'PẶNG!', myGun.bullet); playSfx('shoot');
-      }
-      if (eMove === 'shoot') {
-        state.enemyAmmo = Math.max(0, state.enemyAmmo - 1);
-        state.bullets.push({ fromX: eX - 40, toX: bothShoot ? w * 0.5 : pX + 20, p: 0, color: oppGun.bullet, glow: oppGun.glow });
-        spawnCallout(eX, cY, 'PẶNG!', oppGun.bullet); if (pMove !== 'shoot') playSfx('shoot');
-      }
-
-      let outcome = 'continue';
-      let msg = 'Tiếp tục đấu!';
-      if (pMove === 'shoot' && eMove === 'reload') { outcome = 'win'; msg = 'HẠ GỤC! Bạn bắn trúng lúc đối thủ đang nạp đạn!'; state.eAnim.ko = true; state.shake = 18; state.hitstop = 0.08; spawnCallout(eX, cY - 36, 'HẠ GỤC!', '#facc15'); }
-      else if (eMove === 'shoot' && pMove === 'reload') { outcome = 'lose'; msg = 'Bạn bị bắn trúng khi đang nạp đạn!'; state.pAnim.ko = true; state.shake = 18; state.hitstop = 0.08; spawnCallout(pX, cY - 36, 'HẠ GỤC!', '#fb7185'); }
-      else if (bothShoot) { outcome = 'draw'; msg = 'Cả hai cùng bắn — Hòa ván!'; state.shake = 14; spawnCallout(w * 0.5, cY - 24, 'HÒA!', '#facc15'); }
-      else if (pMove === 'shoot' && eMove === 'shield') { msg = 'Đối thủ chặn đạn bằng Khiên! Bạn mất 1 viên, chơi tiếp.'; spawnCallout(eX, cY - 28, 'CHẶN!', '#bae6fd'); }
-      else if (eMove === 'shoot' && pMove === 'shield') { msg = 'Bạn chặn thành công bằng Khiên! Chơi tiếp.'; spawnCallout(pX, cY - 28, 'CHẶN!', '#bae6fd'); }
-
-      document.getElementById('roundBanner').textContent = msg;
-
-      if (state.turnTimer) clearTimeout(state.turnTimer);
-      state.turnTimer = setTimeout(() => {
-        state.turnTimer = null;
-        if (state.screen !== 'play' || state.isGameOver) return;
-        if (outcome === 'continue') {
-          state.isBusy = false;
-          if (isPvp) {
-            state.pvpRound += 1;
-            state.pvpMyMove = null;
-            document.getElementById('playModePill').textContent = `🏆 Rank PvP — Hiệp ${state.pvpRound}`;
-            document.getElementById('hudPlayerSub').textContent = 'Sẵn sàng';
-            document.getElementById('hudEnemySub').textContent = 'Đang chọn...';
-            updatePlayHUD();
-            startPvpTurnTimer();
-            maybeResolvePvpRound(state.pvpLatestMatchData);
-          } else {
-            updatePlayHUD();
-          }
-        } else {
-          finishMatch(outcome, msg);
-        }
-      }, 650);
-    }
-
-    function maybeResolvePvpRound(data) {
-      if (!data || state.mode !== 'rank' || state.isGameOver) return;
-      if (data.status === 'abandoned' && data.forfeitBy && data.forfeitBy !== state.pvpMySlot) {
-        stopPvpMatchListeners();
-        finishMatch('win', 'Đối thủ đã rời trận! Bạn giành chiến thắng!');
-        return;
-      }
-      const r = state.pvpRound;
-      if (state.pvpLastResolvedRound >= r) return;
-      const rMoves = data.roundMoves?.[String(r)];
-      if (!rMoves || !rMoves.p1 || !rMoves.p2) {
-        if (rMoves && state.pvpMyMove) {
-          const oppSlot = state.pvpMySlot === 'p1' ? 'p2' : 'p1';
-          if (!rMoves[oppSlot]) {
-            document.getElementById('hudEnemySub').textContent = 'Đang suy nghĩ...';
-          }
-        }
-        return;
-      }
-      state.pvpLastResolvedRound = r;
-      const myMove = state.pvpMySlot === 'p1' ? rMoves.p1 : rMoves.p2;
-      const oppMove = state.pvpMySlot === 'p1' ? rMoves.p2 : rMoves.p1;
-      animateAndResolveRound(myMove, oppMove, true);
-    }
-
-    function attachPvpMatchListener(matchId) {
-      stopPvpMatchListeners();
-      state.pvpUnsubMatch = onSnapshot(doc(fbDb, 'matches', matchId), (snap) => {
-        if (!snap.exists()) return;
-        const data = snap.data();
-        state.pvpLatestMatchData = data;
-        maybeResolvePvpRound(data);
-      }, (err) => {
-        console.error('Lỗi PvP listener:', err);
-        toast('Mất đồng bộ trận PvP: ' + formatFirebaseError(err), 'error');
-      });
-    }
-
-    async function playTurn(pMove) {
+    function playTurn(pMove) {
       if (state.screen !== 'play' || state.isBusy || state.isGameOver) return;
-      if (pMove === 'reload' && state.playerAmmo >= state.maxAmmo) {
-        toast('Bạn đã nạp tối đa 2 viên đạn!', 'error'); return;
-      }
-      if (pMove === 'shoot' && state.playerAmmo < 1) {
-        toast('Cần có đạn mới bắn được! Hãy chọn Nạp đạn.', 'error'); return;
-      }
-
-      if (state.mode === 'rank') {
-        if (state.pvpMyMove || !state.pvpMatchId || !state.pvpMySlot) return;
-        state.pvpMyMove = pMove;
-        const moveLabel = (m) => m === 'reload' ? '🔋 Nạp đạn' : m === 'shoot' ? '🔫 Bắn' : '🛡️ Khiên';
-        document.getElementById('hudPlayerSub').textContent = `${moveLabel(pMove)} ✓`;
-        document.getElementById('roundBanner').textContent = '⏳ Đã khóa chiêu — đang chờ đối thủ chọn...';
-        updatePlayHUD();
-        try {
-          await updateDoc(doc(fbDb, 'matches', state.pvpMatchId), {
-            [`roundMoves.${state.pvpRound}.${state.pvpMySlot}`]: pMove,
-            updatedAt: Date.now()
-          });
-        } catch (err) {
-          state.pvpMyMove = null;
-          updatePlayHUD();
-          toast('Gửi chiêu thất bại: ' + formatFirebaseError(err), 'error');
-        }
-        return;
-      }
-
-      const eMove = chooseEnemyMove();
-      animateAndResolveRound(pMove, eMove, false);
+      if (pMove === 'reload' && state.playerAmmo >= state.maxAmmo) { toast('Đã đầy 2 viên!', 'error'); return; }
+      if (pMove === 'shoot' && state.playerAmmo < 1) { toast('Cần có đạn!', 'error'); return; }
+      const eMove = state.enemyAmmo === 0 ? 'reload' : (Math.random() < 0.45 ? 'shoot' : 'shield');
+      if (pMove === 'reload') state.playerAmmo = Math.min(2, state.playerAmmo + 1);
+      if (eMove === 'reload') state.enemyAmmo = Math.min(2, state.enemyAmmo + 1);
+      if (pMove === 'shoot') state.playerAmmo = Math.max(0, state.playerAmmo - 1);
+      if (eMove === 'shoot') state.enemyAmmo = Math.max(0, state.enemyAmmo - 1);
+      document.getElementById('hudPlayerAmmo').textContent = `Đạn: ${state.playerAmmo}/2`;
+      document.getElementById('hudEnemyAmmo').textContent = `Đạn: ${state.enemyAmmo}/2`;
+      playSfx(pMove);
+      if (pMove === 'shoot' && eMove === 'reload') finishMatch('win', 'Bạn bắn trúng khi địch đang nạp!');
+      else if (eMove === 'shoot' && pMove === 'reload') finishMatch('lose', 'Bạn bị bắn trúng khi đang nạp!');
+      else if (pMove === 'shoot' && eMove === 'shoot') finishMatch('draw', 'Cả hai cùng bắn — Hòa ván!');
     }
 
     async function finishMatch(res, desc) {
-      if (state.isGameOver) return;
-      if (state.turnTimer) { clearTimeout(state.turnTimer); state.turnTimer = null; }
-      stopPvpTurnTimer();
-      const mId = state.pvpMatchId;
-      stopPvpMatchListeners();
       state.isGameOver = true;
-      state.isBusy = false;
-      const sadReward = 25;
-      let rpDelta = 0;
-      let oldRankName = '';
-      let newRankName = '';
-
       if (currentUser) {
-        currentUser = normalizeProfile(currentUser);
-        oldRankName = getRank(currentUser.rankPoints).name;
-        currentUser.sad += sadReward;
-        if (res === 'win') {
-          currentUser.wins += 1;
-          if (state.mode === 'rank') rpDelta = 25;
-        } else if (res === 'draw') {
-          currentUser.draws += 1;
-          if (state.mode === 'rank') rpDelta = 3;
-        } else {
-          currentUser.losses += 1;
-          if (state.mode === 'rank') rpDelta = -15;
-        }
-        if (state.mode === 'rank') {
-          currentUser.rankPoints = Math.max(0, currentUser.rankPoints + rpDelta);
-          newRankName = getRank(currentUser.rankPoints).name;
-        }
+        currentUser.sad += 25;
+        if (res === 'win') currentUser.wins += 1;
+        else if (res === 'draw') currentUser.draws += 1;
+        else currentUser.losses += 1;
+        await saveUserProfile();
       }
-
-      playSfx(res);
-      syncHeaderAndTheme();
-      updatePlayHUD();
-
-      const rt = document.getElementById('resTitle');
-      rt.textContent = res === 'win' ? '🎉 CHIẾN THẮNG!' : res === 'lose' ? '💀 THẤT BẠI!' : '🤝 HÒA VÁN!';
-      rt.style.color = res === 'win' ? '#4ade80' : res === 'lose' ? '#fb7185' : '#facc15';
+      playSfx(res); syncHeaderAndTheme();
+      document.getElementById('resTitle').textContent = res === 'win' ? '🎉 CHIẾN THẮNG!' : res === 'lose' ? '💀 THẤT BẠI!' : '🤝 HÒA VÁN!';
       document.getElementById('resDesc').textContent = desc;
-      document.getElementById('resSadBadge').textContent = currentUser
-        ? `💧 +${sadReward} sad`
-        : `💧 +${sadReward} sad (Đăng nhập để lưu)`;
-      const rpb = document.getElementById('resRpBadge');
-      const rub = document.getElementById('resRankUpBadge');
-      if (state.mode === 'rank' && currentUser) {
-        rpb.classList.remove('hidden');
-        rpb.textContent = `🏆 ${rpDelta >= 0 ? '+' : ''}${rpDelta} RP`;
-        if (newRankName && newRankName !== oldRankName && rpDelta > 0) {
-          rub.classList.remove('hidden');
-          rub.textContent = `⬆️ Lên hạng: ${newRankName}!`;
-        } else if (newRankName && newRankName !== oldRankName && rpDelta < 0) {
-          rub.classList.remove('hidden');
-          rub.textContent = `⬇️ Xuống hạng: ${newRankName}`;
-        } else {
-          rub.classList.add('hidden');
-        }
-      } else {
-        rpb.classList.add('hidden');
-        rub.classList.add('hidden');
-      }
-      document.getElementById('resAgainBtn').textContent = state.mode === 'rank' ? '🔍 Tìm trận mới' : '🔄 Chơi lại';
-      const resModal = document.getElementById('resultModal');
-      resModal.classList.remove('hidden');
-      resModal.classList.add('flex');
-
-      if (state.mode === 'rank' && mId && useFirebase && fbDb) {
-        try {
-          await updateDoc(doc(fbDb, 'matches', mId), { status: 'finished', updatedAt: Date.now() });
-        } catch {}
-      }
-
-      if (currentUser) {
-        try { await saveUserProfile(); } catch (err) { console.error('Lỗi lưu dữ liệu sau trận:', err); }
-      }
+      document.getElementById('resultModal').classList.remove('hidden');
+      document.getElementById('resultModal').classList.add('flex');
     }
 
-    // ============================================================
-    // 6.5 GHÉP TRẬN PVP NGƯỜI CHƠI THẬT (FIRESTORE MATCHQUEUE)
-    // ============================================================
-    function stopPvpQueueTimers() {
-      if (state.pvpUnsubQueue) { try { state.pvpUnsubQueue(); } catch {} state.pvpUnsubQueue = null; }
-      if (state.pvpQueuePollTimer) { clearInterval(state.pvpQueuePollTimer); state.pvpQueuePollTimer = null; }
-      if (state.pvpHeartbeatTimer) { clearInterval(state.pvpHeartbeatTimer); state.pvpHeartbeatTimer = null; }
-      if (state.pvpElapsedTimer) { clearInterval(state.pvpElapsedTimer); state.pvpElapsedTimer = null; }
-      state.pvpIsSearching = false;
-    }
-
-    async function cancelPvpQueue() {
-      stopPvpQueueTimers();
-      document.getElementById('radarModal').classList.add('hidden');
-      document.getElementById('radarModal').classList.remove('flex');
-      if (useFirebase && fbDb && fbAuth?.currentUser) {
-        try { await deleteDoc(doc(fbDb, 'matchQueue', fbAuth.currentUser.uid)); } catch {}
-      }
-    }
-
-    async function enterMatchedPvpGame(matchId) {
-      if (!state.pvpIsSearching && state.pvpMatchId === matchId) return;
-      stopPvpQueueTimers();
-      try {
-        const mSnap = await getDoc(doc(fbDb, 'matches', matchId));
-        if (!mSnap.exists()) {
-          toast('Trận đấu đã bị hủy, hãy ghép lại!', 'error');
-          await cancelPvpQueue();
-          return;
-        }
-        const m = mSnap.data();
-        const myAuthUid = fbAuth.currentUser.uid;
-        const mySlot = m.p1.authUid === myAuthUid ? 'p1' : 'p2';
-        const oppData = mySlot === 'p1' ? m.p2 : m.p1;
-        try { await deleteDoc(doc(fbDb, 'matchQueue', myAuthUid)); } catch {}
-        document.getElementById('radarStatus').textContent = `Đã ghép với ${oppData.displayName}!`;
-        setTimeout(() => {
-          document.getElementById('radarModal').classList.add('hidden');
-          document.getElementById('radarModal').classList.remove('flex');
-          startMatch('rank', 'normal', oppData, { matchId, mySlot });
-        }, 450);
-      } catch (err) {
-        toast('Lỗi vào trận PvP: ' + formatFirebaseError(err), 'error');
-        await cancelPvpQueue();
-      }
-    }
-
-    async function startPvpQueue() {
-      if (!currentUser) {
-        toast('Vui lòng đăng nhập để tham gia Đấu Rank PvP!', 'error');
-        openAuthModal('login');
-        return;
-      }
-      if (!useFirebase || !fbDb || !fbAuth?.currentUser) {
-        toast('Ghép trận người chơi thật yêu cầu kết nối Cloud Firebase!', 'error');
-        return;
-      }
-      const myAuthUid = fbAuth.currentUser.uid;
-      const myQueueRef = doc(fbDb, 'matchQueue', myAuthUid);
-
-      document.getElementById('radarRulesBox').classList.add('hidden');
-      document.getElementById('radarStatus').textContent = 'Đang tham gia hàng chờ người chơi...';
-      document.getElementById('radarQueueCount').textContent = 'Chờ: 1 người';
-      document.getElementById('radarElapsed').textContent = '00:00';
-      document.getElementById('radarModal').classList.remove('hidden');
-      document.getElementById('radarModal').classList.add('flex');
-
-      stopPvpQueueTimers();
-      state.pvpIsSearching = true;
-      state.pvpSearchStart = Date.now();
-
-      const mySnapshot = {
-        authUid: myAuthUid,
-        uid: currentUser.uid,
-        displayName: currentUser.displayName,
-        avatar: currentUser.avatar,
-        rankPoints: currentUser.rankPoints || 0,
-        equipped: { ...currentUser.equipped },
-        status: 'waiting',
-        matchId: null,
-        updatedAt: Date.now()
-      };
-
-      try {
-        await setDoc(myQueueRef, mySnapshot);
-      } catch (err) {
-        stopPvpQueueTimers();
-        if (err?.code === 'permission-denied') {
-          document.getElementById('radarRulesBox').classList.remove('hidden');
-        }
-        document.getElementById('radarStatus').textContent = formatFirebaseError(err);
-        return;
-      }
-
-      // Lắng nghe nếu người chơi khác đã ghép mình vào trận
-      state.pvpUnsubQueue = onSnapshot(myQueueRef, (snap) => {
-        if (!state.pvpIsSearching || !snap.exists()) return;
-        const d = snap.data();
-        if (d.status === 'matched' && d.matchId) {
-          enterMatchedPvpGame(d.matchId);
-        }
-      }, (err) => {
-        console.error(err);
-        if (err?.code === 'permission-denied') {
-          document.getElementById('radarRulesBox').classList.remove('hidden');
-        }
-      });
-
-      // Đồng hồ đếm thời gian tìm trận
-      state.pvpElapsedTimer = setInterval(() => {
-        const sec = Math.floor((Date.now() - state.pvpSearchStart) / 1000);
-        const mm = String(Math.floor(sec / 60)).padStart(2, '0');
-        const ss = String(sec % 60).padStart(2, '0');
-        document.getElementById('radarElapsed').textContent = `${mm}:${ss}`;
-      }, 1000);
-
-      // Heartbeat giữ trạng thái online trong hàng chờ
-      state.pvpHeartbeatTimer = setInterval(() => {
-        if (!state.pvpIsSearching) return;
-        updateDoc(myQueueRef, { updatedAt: Date.now() }).catch(() => {});
-      }, 4500);
-
-      // Quét người chơi đang chờ & khóa cặp bằng Transaction nguyên tử
-      const pollAndMatch = async () => {
-        if (!state.pvpIsSearching) return;
-        try {
-          const snap = await getDocs(collection(fbDb, 'matchQueue'));
-          const now = Date.now();
-          const waiting = [];
-          snap.forEach(docSnap => {
-            const d = docSnap.data();
-            if (d && d.status === 'waiting' && (now - (d.updatedAt || 0) < 25000)) {
-              waiting.push(d);
-            }
-          });
-          document.getElementById('radarQueueCount').textContent = `Chờ: ${Math.max(1, waiting.length)} người`;
-          const others = waiting.filter(x => x.authUid !== myAuthUid);
-          if (!others.length) {
-            document.getElementById('radarStatus').textContent = 'Đang chờ người chơi khác vào Rank...';
-            return;
-          }
-          // Ưu tiên đối thủ chênh lệch RP ít nhất
-          others.sort((a, b) => Math.abs((a.rankPoints || 0) - mySnapshot.rankPoints) - Math.abs((b.rankPoints || 0) - mySnapshot.rankPoints));
-          const candidate = others[0];
-          const oppQueueRef = doc(fbDb, 'matchQueue', candidate.authUid);
-
-          const claimedMatchId = await runTransaction(fbDb, async (tx) => {
-            const meS = await tx.get(myQueueRef);
-            const oppS = await tx.get(oppQueueRef);
-            if (!meS.exists() || !oppS.exists()) return null;
-            const meD = meS.data(), oppD = oppS.data();
-            if (meD.status !== 'waiting' || oppD.status !== 'waiting') return null;
-            if (Date.now() - (oppD.updatedAt || 0) > 25000) return null;
-            const newMatchId = `m_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
-            const matchRef = doc(fbDb, 'matches', newMatchId);
-            tx.set(matchRef, {
-              id: newMatchId,
-              p1: { authUid: meD.authUid, uid: meD.uid, displayName: meD.displayName, avatar: meD.avatar, rankPoints: meD.rankPoints || 0, equipped: meD.equipped },
-              p2: { authUid: oppD.authUid, uid: oppD.uid, displayName: oppD.displayName, avatar: oppD.avatar, rankPoints: oppD.rankPoints || 0, equipped: oppD.equipped },
-              roundMoves: {},
-              status: 'playing',
-              forfeitBy: null,
-              createdAt: Date.now(),
-              updatedAt: Date.now()
-            });
-            tx.update(myQueueRef, { status: 'matched', matchId: newMatchId, updatedAt: Date.now() });
-            tx.update(oppQueueRef, { status: 'matched', matchId: newMatchId, updatedAt: Date.now() });
-            return newMatchId;
-          });
-
-          if (claimedMatchId) {
-            enterMatchedPvpGame(claimedMatchId);
-          }
-        } catch (err) {
-          console.error('Lỗi quét hàng chờ:', err);
-          if (err?.code === 'permission-denied') {
-            document.getElementById('radarRulesBox').classList.remove('hidden');
-            document.getElementById('radarStatus').textContent = formatFirebaseError(err);
-          }
-        }
-      };
-
-      document.getElementById('radarStatus').textContent = 'Đang quét người chơi thật trong hàng chờ...';
-      pollAndMatch();
-      state.pvpQueuePollTimer = setInterval(pollAndMatch, 2200);
-    }
-
-    // ============================================================
-    // 7. SHOP (TỰ ẨN ĐỒ ĐÃ MUA) & KHO ĐỒ (INVENTORY)
-    // ============================================================
-    let shopTab = 'skin';
-    let invTab = 'skin';
-    let renameCardBuyQty = 1;
-
+    let shopTab = 'skin', invTab = 'skin';
     function getTabMeta(tab) {
       if (tab === 'skin') return { label: '🥷 Nhân vật', list: SKINS, ownedKey: 'ownedSkins' };
       if (tab === 'gun') return { label: '🔫 Súng', list: GUNS, ownedKey: 'ownedGuns' };
@@ -2557,564 +1185,83 @@ service cloud.firestore {
       if (tab === 'arena') return { label: '🏟️ Sàn đấu', list: ARENAS, ownedKey: 'ownedArenas' };
       return { label: '🎨 Giao diện', list: UIS, ownedKey: 'ownedUis' };
     }
-
     function isItemOwned(tab, item) {
       const { ownedKey } = getTabMeta(tab);
-      if (currentUser) return (currentUser[ownedKey] || []).includes(item.id);
-      return item.sad === 0 && item.xu === 0;
+      return currentUser ? (currentUser[ownedKey] || []).includes(item.id) : (item.sad === 0 && item.xu === 0);
     }
-
-    function renderMiniPreview(tab, item, badgeText = '') {
-      if (tab === 'skin') {
-        return `
-          <div class="h-20 rounded-xl border border-white/15 bg-gradient-to-br from-slate-900 to-slate-950 flex items-center justify-center relative overflow-hidden">
-            <svg viewBox="0 0 120 76" class="w-28 h-20">
-              <path d="M46 32 Q24 44 18 68 L44 60 Z" fill="${item.cape}" />
-              <rect x="44" y="28" width="28" height="32" rx="8" fill="${item.body}" />
-              <rect x="48" y="34" width="20" height="5" fill="${item.accent}" />
-              <circle cx="58" cy="18" r="12" fill="${item.body}" stroke="${item.accent}" stroke-width="2.5" />
-              <rect x="58" y="14" width="12" height="6" rx="3" fill="${item.visor}" />
-              <rect x="68" y="38" width="22" height="8" rx="2" fill="${item.gun}" />
-              <rect x="76" y="38" width="10" height="3" fill="${item.accent}" />
-            </svg>
-            ${badgeText ? `<span class="absolute top-1.5 right-1.5 text-[9px] font-black px-2 py-0.5 rounded-full bg-emerald-500/25 border border-emerald-400/50 text-emerald-200">${badgeText}</span>` : ''}
-          </div>
-        `;
-      }
-      if (tab === 'gun') {
-        const extra = item.style === 'silencer'
-          ? `<rect x="78" y="28" width="32" height="10" rx="3" fill="#0f172a" stroke="${item.accent}" stroke-width="1.5"/>`
-          : item.style === 'cannon'
-            ? `<rect x="34" y="20" width="60" height="28" rx="6" fill="${item.body}" stroke="${item.accent}" stroke-width="2.5"/><rect x="80" y="18" width="18" height="32" rx="4" fill="${item.accent}"/>`
-            : item.style === 'dual'
-              ? `<rect x="36" y="23" width="62" height="10" rx="3" fill="${item.body}" stroke="${item.accent}" stroke-width="2"/><rect x="36" y="36" width="66" height="10" rx="3" fill="${item.body}" stroke="${item.accent}" stroke-width="2"/>`
-              : item.style === 'royal'
-                ? `<rect x="36" y="24" width="56" height="18" rx="4" fill="${item.body}" stroke="${item.accent}" stroke-width="2.5"/><polygon points="92,22 108,33 92,44" fill="${item.accent}"/>`
-                : `<rect x="36" y="24" width="52" height="18" rx="5" fill="${item.body}" stroke="${item.accent}" stroke-width="2.2"/><rect x="52" y="24" width="26" height="6" fill="${item.accent}"/>`;
-        return `
-          <div class="h-20 rounded-xl border border-white/15 bg-gradient-to-br from-slate-900 to-slate-950 flex items-center justify-center relative overflow-hidden">
-            <svg viewBox="0 0 130 76" class="w-32 h-20">
-              <circle cx="106" cy="33" r="10" fill="${item.muzzle}" opacity="0.28" />
-              <path d="M36 38 L46 62 L30 62 L24 38 Z" fill="${item.body}" stroke="${item.accent}" stroke-width="1.8" />
-              ${extra}
-            </svg>
-            ${badgeText ? `<span class="absolute top-1.5 right-1.5 text-[9px] font-black px-2 py-0.5 rounded-full bg-emerald-500/25 border border-emerald-400/50 text-emerald-200">${badgeText}</span>` : ''}
-          </div>
-        `;
-      }
-      if (tab === 'bg') {
-        return `
-          <div class="h-20 rounded-xl border border-white/15 relative overflow-hidden flex items-end p-2" style="background: linear-gradient(180deg, ${item.c1}, ${item.c2}, ${item.c3})">
-            ${badgeText ? `<span class="text-[9px] font-black px-2 py-0.5 rounded-full bg-black/50 border border-white/25 text-white">${badgeText}</span>` : ''}
-          </div>
-        `;
-      }
-      if (tab === 'arena') {
-        return `
-          <div class="h-20 rounded-xl border border-white/15 bg-slate-950 flex items-center justify-center relative overflow-hidden">
-            <svg viewBox="0 0 180 64" class="w-40 h-14">
-              <polygon points="28,16 152,16 170,50 10,50" fill="${item.top}" stroke="${item.edge}" stroke-width="3" />
-              <line x1="90" y1="16" x2="90" y2="50" stroke="${item.line}" stroke-width="2" stroke-opacity="0.65" />
-              <line x1="22" y1="33" x2="158" y2="33" stroke="${item.line}" stroke-width="2" stroke-opacity="0.65" />
-            </svg>
-            ${badgeText ? `<span class="absolute top-1.5 right-1.5 text-[9px] font-black px-2 py-0.5 rounded-full bg-emerald-500/25 border border-emerald-400/50 text-emerald-200">${badgeText}</span>` : ''}
-          </div>
-        `;
-      }
-      return `
-        <div class="h-20 rounded-xl border border-white/15 flex items-center justify-center gap-2 p-2" style="background: linear-gradient(135deg, ${item.preview[0]}, ${item.preview[1]})">
-          <span class="text-xs font-black text-white drop-shadow">${badgeText || item.name}</span>
-        </div>
-      `;
-    }
-
     function renderShop() {
-      document.querySelectorAll('.shop-tab').forEach(b => {
-        const t = b.dataset.stab;
-        const act = t === shopTab;
-        if (t === 'item') {
-          b.textContent = '🎟️ Vật phẩm';
-        } else {
-          const meta = getTabMeta(t);
-          const left = meta.list.filter(item => !isItemOwned(t, item)).length;
-          b.textContent = `${meta.label} (${left > 0 ? left : 'Hết'})`;
-        }
-        b.className = `shop-tab shrink-0 px-3.5 py-2 rounded-xl text-xs font-extrabold transition ${act ? 'bg-amber-400 text-slate-950' : 'bg-white/10 text-slate-300 hover:bg-white/15'}`;
-      });
-      const grid = document.getElementById('shopGrid');
-      grid.innerHTML = '';
-
-      if (shopTab === 'item') {
-        const cards = currentUser ? Number(currentUser.renameCards || 0) : 0;
-        const totalCost = renameCardBuyQty * 50;
-        const el = document.createElement('div');
-        el.className = 'ui-card rounded-2xl p-4 flex flex-col gap-3 border-amber-400/40';
-        el.innerHTML = `
-          <div class="h-20 rounded-xl border border-amber-400/35 bg-gradient-to-br from-amber-500/25 via-pink-500/15 to-slate-900 flex flex-col items-center justify-center">
-            <span class="text-3xl leading-none">🎟️</span>
-            <span class="text-[10px] font-black text-amber-200 mt-1">CÓ THỂ MUA NHIỀU LẦN</span>
-          </div>
-          <div>
-            <div class="font-extrabold text-base">Thẻ Đổi Tên</div>
-            <p class="text-xs text-slate-300 mt-1">Dùng để đổi tên hiển thị trong Profile (lần đầu tiên luôn miễn phí). Đang có: <b class="text-pink-300">${cards} thẻ</b>.</p>
-          </div>
-          <div class="flex items-center justify-between gap-2 bg-black/35 border border-white/15 rounded-xl p-1.5">
-            <button id="qtyMinusBtn" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 font-black text-sm">−</button>
-            <div class="text-xs font-extrabold">Số lượng: <span class="text-amber-300 text-sm">${renameCardBuyQty}</span></div>
-            <button id="qtyPlusBtn" type="button" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 font-black text-sm">+</button>
-            <button id="qtyPlus5Btn" type="button" class="px-2 h-8 rounded-lg bg-amber-500/25 hover:bg-amber-500/40 text-amber-200 font-black text-[11px]">+5</button>
-          </div>
-          <button id="buyRenameCardBtn" class="btn-primary py-2.5 rounded-xl text-xs font-black text-white mt-auto">🪙 Mua ${renameCardBuyQty} thẻ — ${fmt(totalCost)} Xu</button>
-        `;
-        el.querySelector('#qtyMinusBtn').onclick = () => { renameCardBuyQty = Math.max(1, renameCardBuyQty - 1); playSfx('click'); renderShop(); };
-        el.querySelector('#qtyPlusBtn').onclick = () => { renameCardBuyQty = Math.min(99, renameCardBuyQty + 1); playSfx('click'); renderShop(); };
-        el.querySelector('#qtyPlus5Btn').onclick = () => { renameCardBuyQty = Math.min(99, renameCardBuyQty + 5); playSfx('click'); renderShop(); };
-        el.querySelector('#buyRenameCardBtn').onclick = async () => {
-          if (!currentUser) { toast('Vui lòng đăng nhập để mua vật phẩm!', 'error'); openAuthModal('login'); return; }
-          const qty = renameCardBuyQty;
-          const cost = qty * 50;
-          if (Number(currentUser.xu || 0) < cost) { toast(`Không đủ ${fmt(cost)} Xu! Vui lòng nạp thêm Xu.`, 'error'); openTopupModal(); return; }
-          currentUser.xu = Number(currentUser.xu || 0) - cost;
-          currentUser.renameCards = Number(currentUser.renameCards || 0) + qty;
-          await saveUserProfile();
-          syncHeaderAndTheme(); playSfx('win');
-          toast(`Đã mua thành công ${qty} Thẻ Đổi Tên!`, 'success');
-          renderShop();
-        };
-        grid.appendChild(el);
-        return;
-      }
-
+      const grid = document.getElementById('shopGrid'); grid.innerHTML = '';
+      if (shopTab === 'item') return;
       const { list, ownedKey } = getTabMeta(shopTab);
-      // Ẩn toàn bộ vật phẩm đã mua khỏi Shop
-      const available = list.filter(item => !isItemOwned(shopTab, item));
-      if (!available.length) {
-        const empty = document.createElement('div');
-        empty.className = 'col-span-full ui-card rounded-2xl p-8 text-center space-y-3';
-        const canOpenInv = shopTab === 'skin' || shopTab === 'gun' || shopTab === 'arena' || shopTab === 'bg';
-        empty.innerHTML = `
-          <div class="text-4xl">🎉</div>
-          <div class="font-display text-xl font-bold text-emerald-300">Bạn đã sở hữu toàn bộ mục này!</div>
-          <p class="text-xs text-slate-300">${canOpenInv ? 'Hãy mở Kho đồ để thay đổi trang bị bất cứ lúc nào.' : 'Tất cả giao diện trong danh mục này đã được mở khóa.'}</p>
-          ${canOpenInv ? `<button id="shopEmptyInvBtn" class="btn-primary px-4 py-2 rounded-xl text-xs font-black text-white">🎒 Mở Kho đồ</button>` : ''}
-        `;
-        const invBtn = empty.querySelector('#shopEmptyInvBtn');
-        if (invBtn) invBtn.onclick = () => { invTab = shopTab; showScreen('inventory'); };
-        grid.appendChild(empty);
-        return;
-      }
-
-      available.forEach(item => {
+      list.filter(item => !isItemOwned(shopTab, item)).forEach(item => {
         const card = document.createElement('div');
-        const isXuOnly = !!item.xuOnly;
-        card.className = `ui-card rounded-2xl p-4 flex flex-col gap-2.5 ${isXuOnly ? 'border-2 border-amber-400/80 bg-gradient-to-br from-amber-500/15 via-fuchsia-500/10 to-slate-900/80 shadow-[0_0_24px_rgba(251,191,36,0.25)]' : ''}`;
-        const priceHtml = isXuOnly
-          ? `<button data-buy="xu" data-id="${item.id}" class="col-span-2 py-2.5 rounded-xl text-xs font-black bg-gradient-to-r from-amber-400 via-orange-400 to-amber-500 text-slate-950 hover:brightness-110 shadow-lg">👑 CHỈ BÁN BẰNG XU — 🪙 ${fmt(item.xu)} Xu</button>`
-          : `
-            <button data-buy="sad" data-id="${item.id}" class="py-2 rounded-xl text-[11px] font-black bg-sky-500/25 border border-sky-400/50 text-sky-200 hover:bg-sky-500/40">💧 ${fmt(item.sad)}</button>
-            <button data-buy="xu" data-id="${item.id}" class="py-2 rounded-xl text-[11px] font-black bg-amber-500/25 border border-amber-400/50 text-amber-200 hover:bg-amber-500/40">🪙 ${fmt(item.xu)} Xu</button>
-          `;
-        card.innerHTML = `
-          ${renderMiniPreview(shopTab, item, isXuOnly ? '★ ĐỘC QUYỀN XU • CÓ FX' : '')}
-          <div>
-            <div class="font-extrabold text-sm ${isXuOnly ? 'text-amber-300' : ''}">${item.name}</div>
-            <div class="text-[11px] text-slate-300 mt-0.5">${item.desc}</div>
-          </div>
-          <div class="mt-auto pt-2 grid grid-cols-2 gap-1.5">
-            ${priceHtml}
-          </div>
-        `;
+        card.className = 'ui-card rounded-2xl p-4 flex flex-col gap-2';
+        card.innerHTML = `<div class="font-extrabold text-sm">${item.name}</div><div class="text-[11px] text-slate-300">${item.desc}</div>
+          <div class="mt-auto grid grid-cols-2 gap-1.5 pt-2">
+            ${item.xuOnly ? `<button data-buy="xu" class="col-span-2 py-2 rounded-xl text-xs font-black bg-amber-400 text-slate-950">🪙 ${fmt(item.xu)} Xu</button>` :
+            `<button data-buy="sad" class="py-2 rounded-xl text-xs font-black bg-sky-500/25 text-sky-200">💧 ${fmt(item.sad)}</button>
+             <button data-buy="xu" class="py-2 rounded-xl text-xs font-black bg-amber-500/25 text-amber-200">🪙 ${fmt(item.xu)} Xu</button>`}
+          </div>`;
         card.querySelectorAll('button[data-buy]').forEach(btn => {
           btn.onclick = async () => {
-            if (!currentUser) { toast('Vui lòng đăng nhập để mua trang bị!', 'error'); openAuthModal('login'); return; }
-            const cur = btn.dataset.buy;
-            const cost = cur === 'sad' ? item.sad : item.xu;
-            if (Number(currentUser[cur] || 0) < cost) {
-              toast(`Không đủ ${cur === 'sad' ? 'sad' : 'Xu'}!`, 'error');
-              if (cur === 'xu') openTopupModal();
-              return;
-            }
-            currentUser[cur] = Number(currentUser[cur] || 0) - cost;
+            if (!currentUser) { openAuthModal('login'); return; }
+            const cur = btn.dataset.buy, cost = cur === 'sad' ? item.sad : item.xu;
+            if (Number(currentUser[cur] || 0) < cost) { toast(`Không đủ ${cur}!`, 'error'); if (cur === 'xu') openTopupModal(); return; }
+            currentUser[cur] -= cost;
             currentUser[ownedKey] = [...new Set([...(currentUser[ownedKey] || []), item.id])];
             currentUser.equipped[shopTab] = item.id;
-            await saveUserProfile();
-            syncHeaderAndTheme(); playSfx('win'); renderShop();
-            toast(`Đã mua & trang bị ${item.name}!`, 'success');
+            await saveUserProfile(); syncHeaderAndTheme(); renderShop(); toast(`Đã mua ${item.name}!`, 'success');
           };
         });
         grid.appendChild(card);
       });
     }
-
     function renderInventory() {
-      const cardsCount = currentUser ? Number(currentUser.renameCards || 0) : 0;
-      document.getElementById('invRenameCardsBadge').textContent = `🎟️ Thẻ Đổi Tên: ${cardsCount}`;
-
-      // Kho đồ hỗ trợ trang bị Skin nhân vật, Skin súng, Sàn đấu, Background
-      const allowedTabs = ['skin', 'gun', 'arena', 'bg'];
-      if (!allowedTabs.includes(invTab)) invTab = 'skin';
-
-      document.querySelectorAll('.inv-tab').forEach(b => {
-        const t = b.dataset.itab;
-        const meta = getTabMeta(t);
-        const ownedCount = meta.list.filter(item => isItemOwned(t, item)).length;
-        const act = t === invTab;
-        b.textContent = `${meta.label} (${ownedCount})`;
-        b.className = `inv-tab shrink-0 px-3.5 py-2 rounded-xl text-xs font-extrabold transition ${act ? 'bg-amber-400 text-slate-950' : 'bg-white/10 text-slate-300 hover:bg-white/15'}`;
-      });
-
+      const grid = document.getElementById('invGrid'); grid.innerHTML = '';
       const eq = getEquipped();
-      document.getElementById('invEquippedSummary').innerHTML = `
-        <div class="bg-black/35 rounded-xl px-2.5 py-1.5 border border-white/10">🥷 Skin: <b>${findItem(SKINS, eq.skin).name}</b></div>
-        <div class="bg-black/35 rounded-xl px-2.5 py-1.5 border border-white/10">🔫 Súng: <b>${findItem(GUNS, eq.gun).name}</b></div>
-        <div class="bg-black/35 rounded-xl px-2.5 py-1.5 border border-white/10">🏟️ Sàn đấu: <b>${findItem(ARENAS, eq.arena).name}</b></div>
-        <div class="bg-black/35 rounded-xl px-2.5 py-1.5 border border-white/10">🌄 Background: <b>${findItem(BGS, eq.bg).name}</b></div>
-      `;
-
       const { list } = getTabMeta(invTab);
-      const ownedItems = list.filter(item => isItemOwned(invTab, item));
-      const grid = document.getElementById('invGrid');
-      grid.innerHTML = '';
-
-      ownedItems.forEach(item => {
+      list.filter(item => isItemOwned(invTab, item)).forEach(item => {
         const equipped = eq[invTab] === item.id;
         const card = document.createElement('div');
-        card.className = `ui-card rounded-2xl p-3.5 flex flex-col gap-2.5 ${equipped ? 'border-amber-400 bg-amber-500/10' : ''}`;
-        card.innerHTML = `
-          ${renderMiniPreview(invTab, item, equipped ? '✓ ĐANG DÙNG' : '')}
-          <div>
-            <div class="font-extrabold text-sm">${item.name}</div>
-            <div class="text-[11px] text-slate-300 mt-0.5">${item.desc}</div>
-          </div>
-          <button ${equipped ? 'disabled' : `data-inv-eq="${item.id}"`} class="mt-auto py-2 rounded-xl text-xs font-black ${equipped ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/40' : 'btn-primary text-white'}">
-            ${equipped ? '✓ Đang trang bị' : 'Trang bị ngay'}
-          </button>
-        `;
-        const eqBtn = card.querySelector('button[data-inv-eq]');
-        if (eqBtn) {
-          eqBtn.onclick = async () => {
-            eq[invTab] = item.id;
-            if (currentUser) await saveUserProfile();
-            syncHeaderAndTheme(); playSfx('click'); renderInventory();
-            toast(`Đã trang bị ${item.name}!`, 'success');
-          };
-        }
+        card.className = `ui-card rounded-2xl p-3.5 flex flex-col gap-2 ${equipped ? 'border-amber-400' : ''}`;
+        card.innerHTML = `<div class="font-extrabold text-sm">${item.name}</div><button ${equipped ? 'disabled' : ''} class="mt-auto py-2 rounded-xl text-xs font-black ${equipped ? 'bg-emerald-500/20 text-emerald-300' : 'btn-primary text-white'}">${equipped ? '✓ Đang dùng' : 'Trang bị'}</button>`;
+        if (!equipped) card.querySelector('button').onclick = async () => { eq[invTab] = item.id; if (currentUser) await saveUserProfile(); syncHeaderAndTheme(); renderInventory(); };
         grid.appendChild(card);
       });
     }
-
-    // ============================================================
-    // 8. MÀN HÌNH RANK, PROFILE & BẢNG XẾP HẠNG (CHỈ NGƯỜI CHƠI THẬT)
-    // ============================================================
     function renderRankScreen() {
       const rp = currentUser ? Number(currentUser.rankPoints || 0) : 0;
       const r = getRank(rp);
-      document.getElementById('rankHeroEmblem').innerHTML = renderRankEmblem(r.name, 'w-24 h-24 sm:w-28 sm:h-28');
+      document.getElementById('rankHeroEmblem').innerHTML = renderRankEmblem(r.name, 'w-24 h-24');
       document.getElementById('rankHeroName').textContent = r.name;
-      document.getElementById('rankHeroName').style.color = r.color;
       document.getElementById('rankHeroRp').textContent = `${fmt(rp)} RP`;
-      document.getElementById('rankHeroTierBadge').textContent = currentUser ? `HẠNG ${r.tierName.toUpperCase()}` : 'XEM TRƯỚC (CHƯA ĐĂNG NHẬP)';
       document.getElementById('rankHeroProgressBar').style.width = `${r.progress}%`;
-      document.getElementById('rankHeroProgressBar').style.background = `linear-gradient(90deg, ${r.color2}, ${r.color})`;
-      document.getElementById('rankHeroNextText').textContent = r.isMax
-        ? '👑 Bạn đã đạt đỉnh Rank tối đa Diamond V (≥ 1.900 RP)!'
-        : r.nextName
-          ? `Cần thêm ${fmt(r.needed)} điểm để lên ${r.nextName} (mốc ${fmt(r.nextMin)} RP)`
-          : `Cần thêm ${fmt(Math.max(0, 1900 - rp))} điểm để chạm đỉnh Diamond V (1.900 RP)`;
-      document.getElementById('rankLoginPrompt').classList.toggle('hidden', !!currentUser);
-
-      const grid = document.getElementById('rankTiersGrid');
-      grid.innerHTML = '';
-      RANK_TIERS.forEach(tier => {
-        const isCurrentTier = tier.id === r.tierId;
-        const card = document.createElement('div');
-        card.className = `ui-card rounded-2xl p-3 flex flex-col gap-2 ${isCurrentTier ? 'border-2 bg-white/5 shadow-lg' : 'opacity-95'}`;
-        if (isCurrentTier) card.style.borderColor = tier.color;
-        const firstMin = tier.divisions[0].min;
-        const lastMax = tier.divisions[tier.divisions.length - 1].max;
-        const tierStatus = rp > lastMax
-          ? `<span class="text-[10px] font-black text-emerald-300">✓ Đã vượt qua</span>`
-          : isCurrentTier
-            ? `<span class="text-[10px] font-black" style="color:${tier.color}">★ Đang ở bậc này</span>`
-            : `<span class="text-[10px] font-bold text-slate-300">Cần +${fmt(firstMin - rp)} điểm</span>`;
-
-        const divRows = tier.divisions.map(d => {
-          const isCurDiv = d.name === r.name;
-          const needText = rp > d.max ? '✓' : isCurDiv ? 'HIỆN TẠI' : `+${fmt(d.min - rp)}`;
-          return `
-            <div class="flex items-center gap-2 text-[11px] px-2 py-1.5 rounded-lg ${isCurDiv ? 'bg-amber-400/20 border border-amber-400/60 font-black text-white shadow' : 'bg-black/25 text-slate-300 border border-white/5'}">
-              ${renderRankEmblem(d.name, 'w-7 h-7')}
-              <div class="min-w-0 flex-1 leading-tight">
-                <div class="truncate">${d.name}</div>
-                <div class="font-mono text-[9px] opacity-80">${d.min} – ${d.max}</div>
-              </div>
-              <span class="font-mono text-[9px] shrink-0 ${isCurDiv ? 'text-amber-300' : rp > d.max ? 'text-emerald-400' : 'text-slate-400'}">${needText}</span>
-            </div>
-          `;
-        }).join('');
-
-        const mainDiv = isCurrentTier ? r.name : tier.divisions[0].name;
-        card.innerHTML = `
-          <div class="flex flex-col items-center text-center pb-1.5 border-b border-white/10">
-            ${renderRankEmblem(mainDiv, 'w-14 h-14')}
-            <div class="font-display font-bold text-lg leading-tight mt-1" style="color:${tier.color}">${tier.name}</div>
-            <div class="text-[10px] font-mono text-slate-400">${fmt(firstMin)} – ${fmt(lastMax)} RP</div>
-            <div class="mt-1">${tierStatus}</div>
-          </div>
-          <div class="space-y-1.5 flex-1">${divRows}</div>
-        `;
-        grid.appendChild(card);
-      });
+      document.getElementById('rankHeroNextText').textContent = r.isMax ? 'Đã đạt đỉnh Diamond V!' : `Cần thêm ${fmt(r.needed)} điểm để lên ${r.nextName}`;
     }
-
     function renderProfile() {
       if (!currentUser) return;
-      const r = getRank(currentUser.rankPoints || 0);
       document.getElementById('profAvatarBig').innerHTML = renderAvatarHTML(currentUser.avatar);
       document.getElementById('profDisplayName').textContent = currentUser.displayName;
       document.getElementById('profUid').textContent = currentUser.uid;
-      document.getElementById('profRankBadge').innerHTML = `${renderRankEmblem(r.name, 'w-6 h-6')}<span style="color:${r.color}">${r.name} • ${fmt(currentUser.rankPoints)} RP</span>`;
       document.getElementById('profSad').textContent = fmt(currentUser.sad);
       document.getElementById('profXu').textContent = fmt(currentUser.xu);
       document.getElementById('profCards').textContent = currentUser.renameCards || 0;
-      document.getElementById('profWins').textContent = currentUser.wins || 0;
-      document.getElementById('profDraws').textContent = currentUser.draws || 0;
-      document.getElementById('profLosses').textContent = currentUser.losses || 0;
-      const tag = document.getElementById('profRenameCostTag');
-      if (!currentUser.renameUsedFree) {
-        tag.textContent = 'Lần đầu miễn phí';
-        tag.className = 'text-[10px] font-black px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300';
-      } else {
-        tag.textContent = 'Tốn 1 Thẻ Đổi Tên';
-        tag.className = 'text-[10px] font-black px-2 py-0.5 rounded-full bg-pink-500/20 text-pink-300';
-      }
-      const pk = document.getElementById('profAvatarPicker');
-      pk.innerHTML = '';
-      AVATARS.forEach(a => {
-        const b = document.createElement('button');
-        b.className = `h-11 rounded-xl overflow-hidden border-2 transition ${currentUser.avatar === a.id ? 'border-amber-400 scale-105' : 'border-white/15 opacity-80 hover:opacity-100'}`;
-        b.innerHTML = renderAvatarHTML(a.id);
-        b.onclick = async () => { currentUser.avatar = a.id; await saveUserProfile(); syncHeaderAndTheme(); renderProfile(); toast('Đã đổi Avatar!', 'success'); };
-        pk.appendChild(b);
-      });
-      const eq = currentUser.equipped;
-      document.getElementById('profEquippedTags').innerHTML = `
-        <div class="bg-black/35 rounded-xl p-2 border border-white/10">🥷 <b>${findItem(SKINS, eq.skin).name}</b></div>
-        <div class="bg-black/35 rounded-xl p-2 border border-white/10">🔫 <b>${findItem(GUNS, eq.gun).name}</b></div>
-        <div class="bg-black/35 rounded-xl p-2 border border-white/10">🌄 <b>${findItem(BGS, eq.bg).name}</b></div>
-        <div class="bg-black/35 rounded-xl p-2 border border-white/10">🏟️ <b>${findItem(ARENAS, eq.arena).name}</b></div>
-        <div class="bg-black/35 rounded-xl p-2 border border-white/10 col-span-2">🎨 <b>${findItem(UIS, eq.ui).name}</b></div>
-      `;
     }
+    async function renderLeaderboard() { document.getElementById('lbList').innerHTML = '<div class="text-center text-xs text-slate-400 py-6">Đang đồng bộ Bảng xếp hạng...</div>'; }
 
-    let lbSort = 'rp';
-    let inspectTarget = null;
-    async function renderLeaderboard() {
-      document.getElementById('lbTabRp').className = `px-3.5 py-1.5 rounded-xl text-xs font-extrabold ${lbSort === 'rp' ? 'bg-amber-400 text-slate-950' : 'bg-white/10 text-slate-300'}`;
-      document.getElementById('lbTabSad').className = `px-3.5 py-1.5 rounded-xl text-xs font-extrabold ${lbSort === 'sad' ? 'bg-sky-400 text-slate-950' : 'bg-white/10 text-slate-300'}`;
-
-      const list = document.getElementById('lbList');
-      list.innerHTML = '';
-
-      const rows = [];
-      if (useFirebase && fbDb) {
-        if (!fbAuth?.currentUser) {
-          list.innerHTML = `
-            <div class="text-center text-xs text-slate-300 py-8 space-y-3">
-              <div>Vui lòng đăng nhập để xem Bảng xếp hạng người chơi trực tuyến.</div>
-              <button id="lbLoginBtn" class="btn-primary px-4 py-2 rounded-xl text-xs font-black text-white">Đăng nhập ngay</button>
-            </div>
-          `;
-          list.querySelector('#lbLoginBtn').onclick = () => openAuthModal('login');
-          return;
-        }
-        try {
-          const q = query(collection(fbDb, 'users'), limit(100));
-          const snap = await getDocs(q);
-          snap.forEach(d => {
-            const p = d.data();
-            if (p && !p.isBot) rows.push(normalizeProfile(p));
-          });
-        } catch (err) {
-          console.error(err);
-          list.innerHTML = '<div class="text-center text-xs text-rose-300 py-8">Không thể tải Bảng xếp hạng từ Firestore.</div>';
-          return;
-        }
-      } else {
-        Object.values(getLocalAccounts()).forEach(v => {
-          if (v?.profile && !v.profile.isBot) rows.push(normalizeProfile(v.profile));
-        });
-      }
-      rows.sort((a, b) => lbSort === 'rp' ? (b.rankPoints || 0) - (a.rankPoints || 0) : (b.sad || 0) - (a.sad || 0));
-
-      if (!rows.length) {
-        list.innerHTML = '<div class="text-center text-xs text-slate-400 py-8">Chưa có người chơi nào trên bảng xếp hạng.</div>';
-        return;
-      }
-      rows.slice(0, 30).forEach((p, idx) => {
-        const isMe = currentUser && p.uid === currentUser.uid;
-        const r = getRank(p.rankPoints || 0);
-        const row = document.createElement('button');
-        row.className = `w-full text-left ui-card rounded-xl p-2.5 flex items-center gap-3 ${isMe ? 'border-amber-400 bg-amber-500/10' : ''}`;
-        row.innerHTML = `
-          <div class="w-8 text-center font-display font-bold text-lg ${idx === 0 ? 'text-amber-300' : idx === 1 ? 'text-slate-200' : idx === 2 ? 'text-orange-400' : 'text-slate-400'}">#${idx + 1}</div>
-          <div class="w-10 h-10 rounded-xl overflow-hidden border border-white/20 shrink-0">${renderAvatarHTML(p.avatar)}</div>
-          <div class="min-w-0 flex-1">
-            <div class="font-extrabold text-sm truncate">${p.displayName} ${isMe ? '<span class="text-[10px] text-amber-300">(Bạn)</span>' : ''}</div>
-            <div class="text-[11px] text-slate-400 font-mono flex items-center gap-1.5">UID: ${p.uid} • ${renderRankEmblem(r.name, 'w-5 h-5')}<span style="color:${r.color}">${r.name}</span></div>
-          </div>
-          <div class="text-right shrink-0 font-display font-bold text-sm ${lbSort === 'rp' ? 'text-amber-300' : 'text-sky-300'}">
-            ${lbSort === 'rp' ? `${fmt(p.rankPoints)} RP` : `${fmt(p.sad)} sad`}
-          </div>
-        `;
-        row.onclick = () => {
-          inspectTarget = p;
-          document.getElementById('insAvatar').innerHTML = renderAvatarHTML(p.avatar);
-          document.getElementById('insName').textContent = p.displayName;
-          document.getElementById('insMeta').innerHTML = `UID: ${p.uid} • <span class="inline-flex items-center gap-1 align-middle">${renderRankEmblem(r.name, 'w-5 h-5')}<b style="color:${r.color}">${r.name}</b> (${fmt(p.rankPoints)} RP)</span>`;
-          const eq = p.equipped || guestEquipped;
-          document.getElementById('insTags').innerHTML = `
-            <div class="bg-black/35 rounded-xl p-2 border border-white/10">🥷 <b>${findItem(SKINS, eq.skin).name}</b></div>
-            <div class="bg-black/35 rounded-xl p-2 border border-white/10">🔫 <b>${findItem(GUNS, eq.gun).name}</b></div>
-            <div class="bg-black/35 rounded-xl p-2 border border-white/10">🌄 <b>${findItem(BGS, eq.bg).name}</b></div>
-            <div class="bg-black/35 rounded-xl p-2 border border-white/10">🏟️ <b>${findItem(ARENAS, eq.arena).name}</b></div>
-            <div class="bg-black/35 rounded-xl p-2 border border-white/10 col-span-2">🎨 <b>${findItem(UIS, eq.ui).name}</b></div>
-          `;
-          document.getElementById('inspectModal').classList.remove('hidden');
-          document.getElementById('inspectModal').classList.add('flex');
-        };
-        list.appendChild(row);
-      });
-    }
-
-    // ============================================================
-    // 9. XÁC THỰC (ĐĂNG NHẬP / ĐĂNG KÝ) & NẠP XU
-    // ============================================================
-    function updatePasswordHint() {
-      const val = document.getElementById('authPass').value || '';
-      const setItem = (id, ok, text) => {
-        const el = document.getElementById(id);
-        if (!el) return;
-        el.textContent = `${ok ? '✅' : '○'} ${text}`;
-        el.className = ok ? 'text-emerald-300 font-bold' : 'text-slate-400';
-      };
-      setItem('pwChkLen', val.length >= 6, '≥ 6 ký tự');
-      setItem('pwChkLower', /[a-z]/.test(val), 'Chữ thường (a-z)');
-      setItem('pwChkUpper', /[A-Z]/.test(val), 'Chữ hoa (A-Z)');
-      setItem('pwChkSpec', /[^a-zA-Z0-9]/.test(val), 'Ký tự đặc biệt (!@#)');
-    }
-
-    let authMode = 'login';
-    function openAuthModal(mode = 'login') {
-      authMode = mode;
-      document.getElementById('authTitle').textContent = mode === 'login' ? 'ĐĂNG NHẬP' : 'ĐĂNG KÝ TÀI KHOẢN';
-      document.getElementById('authSubmitBtn').textContent = mode === 'login' ? 'Đăng nhập' : 'Tạo tài khoản';
-      document.getElementById('authNameWrap').classList.toggle('hidden', mode === 'login');
-      document.getElementById('authPassHint').classList.toggle('hidden', mode === 'login');
-      document.getElementById('authTabLogin').className = `py-2 rounded-xl text-xs font-extrabold ${mode === 'login' ? 'bg-amber-400 text-slate-950' : 'bg-white/10 text-slate-300'}`;
-      document.getElementById('authTabReg').className = `py-2 rounded-xl text-xs font-extrabold ${mode === 'reg' ? 'bg-amber-400 text-slate-950' : 'bg-white/10 text-slate-300'}`;
-      document.getElementById('authErr').classList.add('hidden');
-      try {
-        const savedEmail = localStorage.getItem(LOCAL_REMEMBER_KEY) || '';
-        const pref = localStorage.getItem(REMEMBER_PREF_KEY);
-        document.getElementById('authRemember').checked = pref !== '0';
-        if (savedEmail && !document.getElementById('authEmail').value) {
-          document.getElementById('authEmail').value = savedEmail;
-        }
-        document.getElementById('authClearSavedBtn').classList.toggle('hidden', !savedEmail);
-      } catch {}
-      updatePasswordHint();
-      document.getElementById('authModal').classList.remove('hidden');
-      document.getElementById('authModal').classList.add('flex');
-    }
-
-    document.getElementById('authForm').onsubmit = async (e) => {
-      e.preventDefault();
-      const email = document.getElementById('authEmail').value.trim().toLowerCase();
-      const pass = document.getElementById('authPass').value;
-      const dName = document.getElementById('authName').value.trim();
-      const remember = document.getElementById('authRemember').checked;
-      const errEl = document.getElementById('authErr');
-      errEl.classList.add('hidden');
-
-      try {
-        const inputHash = await hashPassword(pass);
-        try {
-          localStorage.setItem(REMEMBER_PREF_KEY, remember ? '1' : '0');
-          if (remember) localStorage.setItem(LOCAL_REMEMBER_KEY, email);
-          else localStorage.removeItem(LOCAL_REMEMBER_KEY);
-        } catch {}
-
-        if (useFirebase && fbAuth) {
-          await setPersistence(fbAuth, remember ? browserLocalPersistence : browserSessionPersistence);
-          if (authMode === 'reg') {
-            if (dName.length < 2) throw new Error('Tên hiển thị phải từ 2–18 ký tự.');
-            const cred = await createUserWithEmailAndPassword(fbAuth, email, pass);
-            await loadOrInitFirebaseProfile(cred.user, dName);
-          } else {
-            const cred = await signInWithEmailAndPassword(fbAuth, email, pass);
-            await loadOrInitFirebaseProfile(cred.user, dName || email.split('@')[0]);
-          }
-        } else {
-          const all = getLocalAccounts();
-          if (authMode === 'reg') {
-            if (dName.length < 2) throw new Error('Tên hiển thị phải từ 2–18 ký tự.');
-            if (all[email]) throw new Error('Email / Tên đăng nhập này đã tồn tại.');
-            const cur = parseInt(localStorage.getItem(LOCAL_COUNTER_KEY) || '0', 10);
-            const nextUid = cur + 1;
-            localStorage.setItem(LOCAL_COUNTER_KEY, String(nextUid));
-            const prof = createDefaultProfile('local_' + nextUid, nextUid, dName, email);
-            all[email] = { passHash: inputHash, profile: prof };
-            saveLocalAccounts(all);
-            currentUser = prof;
-          } else {
-            const entry = all[email];
-            if (!entry || entry.passHash !== inputHash) throw new Error('Sai tài khoản hoặc mật khẩu.');
-            currentUser = entry.profile;
-          }
-          if (remember) {
-            localStorage.setItem(LOCAL_SESSION_KEY, email);
-            sessionStorage.removeItem(LOCAL_SESSION_KEY);
-          } else {
-            sessionStorage.setItem(LOCAL_SESSION_KEY, email);
-            localStorage.removeItem(LOCAL_SESSION_KEY);
-          }
-        }
-        document.getElementById('authModal').classList.add('hidden');
-        document.getElementById('authModal').classList.remove('flex');
-        syncHeaderAndTheme(); playSfx('win');
-        if (state.screen === 'shop') renderShop();
-        if (state.screen === 'inventory') renderInventory();
-        if (state.screen === 'rank') renderRankScreen();
-        if (state.screen === 'leaderboard') renderLeaderboard();
-        toast(`Chào mừng ${currentUser.displayName} (UID: ${currentUser.uid})!`, 'success');
-      } catch (err) {
-        errEl.textContent = formatFirebaseError(err);
-        errEl.classList.remove('hidden');
-      }
-    };
-
-    let selectedPack = TOPUP_PACKS[1];
-    let selectedPm = 'vietqr';
-    let activeOrder = null;
-    let topupTimerInterval = null;
-    let topupUnsubOrder = null;
-
+    let selectedPack = TOPUP_PACKS[0], activeOrder = null, topupTimerInterval = null, topupUnsubOrder = null;
     function stopTopupTimers() {
       if (topupTimerInterval) { clearInterval(topupTimerInterval); topupTimerInterval = null; }
       if (topupUnsubOrder) { try { topupUnsubOrder(); } catch {} topupUnsubOrder = null; }
     }
-
     function openTopupModal() {
-      stopTopupTimers();
-      activeOrder = null;
+      stopTopupTimers(); activeOrder = null;
       document.getElementById('topupStepSelect').classList.remove('hidden');
       document.getElementById('topupStepPay').classList.add('hidden');
-      const wrap = document.getElementById('topupPacks');
-      wrap.innerHTML = '';
+      const wrap = document.getElementById('topupPacks'); wrap.innerHTML = '';
       TOPUP_PACKS.forEach(pk => {
         const b = document.createElement('button');
-        b.className = `ui-card rounded-2xl p-3 text-center border-2 transition ${selectedPack.xu === pk.xu ? 'border-amber-400 bg-amber-500/15' : 'border-white/10'}`;
+        b.className = `ui-card rounded-2xl p-3 text-center border-2 ${selectedPack.xu === pk.xu ? 'border-amber-400 bg-amber-500/15' : 'border-white/10'}`;
         b.innerHTML = `<div class="font-display font-bold text-lg text-amber-300">🪙 ${pk.xu} Xu</div><div class="text-[11px] text-slate-300 font-bold">${pk.vnd}</div>`;
         b.onclick = () => { selectedPack = pk; openTopupModal(); };
         wrap.appendChild(b);
@@ -3125,324 +1272,150 @@ service cloud.firestore {
 
     async function completeTopupOrder(order) {
       if (!order || order.credited) return;
-      order.credited = true;
-      stopTopupTimers();
-
-      if (useFirebase && fbDb && currentUser?.authUid && !String(currentUser.authUid).startsWith('local_')) {
+      order.credited = true; stopTopupTimers();
+      if (useFirebase && fbDb && currentUser?.authUid) {
         try {
           const freshSnap = await getDoc(doc(fbDb, 'users', currentUser.authUid));
-          if (freshSnap.exists()) {
-            currentUser = normalizeProfile(freshSnap.data(), fbAuth?.currentUser || null);
-          } else {
-            currentUser.xu = Number(currentUser.xu || 0) + Number(order.xu || 0);
-          }
-        } catch {
-          currentUser.xu = Number(currentUser.xu || 0) + Number(order.xu || 0);
-        }
-      } else {
-        currentUser.xu = Number(currentUser.xu || 0) + Number(order.xu || 0);
-        await saveUserProfile();
+          if (freshSnap.exists()) currentUser = normalizeProfile(freshSnap.data(), fbAuth?.currentUser || null);
+        } catch {}
       }
-
-      syncHeaderAndTheme();
-      playSfx('win');
-      document.getElementById('topupStatusText').innerHTML = '✅ <span class="text-emerald-300">Thanh toán thành công! Đã cộng Xu tự động.</span>';
-      toast(`Thanh toán hoàn tất! Đã cộng +${fmt(order.xu)} Xu.`, 'success');
-      setTimeout(() => {
-        document.getElementById('topupModal').classList.add('hidden');
-        document.getElementById('topupModal').classList.remove('flex');
-      }, 900);
+      syncHeaderAndTheme(); playSfx('win');
+      toast(`🎉 Nạp thành công +${fmt(order.xu)} Xu!`, 'success');
+      document.getElementById('topupModal').classList.add('hidden');
+      document.getElementById('topupModal').classList.remove('flex');
     }
 
     async function createTopupOrder() {
-      if (!currentUser) { openAuthModal('login'); return; }
-      const rand = Math.floor(1000 + Math.random() * 9000);
-      const orderId = `NAP${currentUser.uid}${rand}`;
+      if (!currentUser) { toast('Vui lòng đăng nhập để nạp Xu!', 'error'); openAuthModal('login'); return; }
+      const orderId = 'NAP' + Date.now().toString(36).toUpperCase() + Math.floor(10 + Math.random() * 89);
       const order = {
-        id: orderId,
-        uid: currentUser.uid,
-        authUid: currentUser.authUid,
-        method: selectedPm,
-        xu: selectedPack.xu,
-        amount: selectedPack.amount,
-        status: 'pending',
-        credited: false,
-        createdAt: Date.now(),
-        expiresAt: Date.now() + 5 * 60 * 1000
+        id: orderId, uid: currentUser.uid, authUid: currentUser.authUid,
+        xu: selectedPack.xu, amount: selectedPack.amount,
+        status: 'pending', credited: false, createdAt: Date.now(), expiresAt: Date.now() + 5 * 60 * 1000
       };
       activeOrder = order;
-
-      // Hiển thị mã QR VietQR chuẩn theo số tiền & nội dung CK
-      const qrUrl = `https://img.vietqr.io/image/${PAYMENT_CONFIG.bankId}-${PAYMENT_CONFIG.accountNo}-compact2.png?amount=${order.amount}&addInfo=${encodeURIComponent(order.id)}&accountName=${encodeURIComponent(PAYMENT_CONFIG.accountName)}`;
-      document.getElementById('topupQrImg').src = qrUrl;
       document.getElementById('topupBankName').textContent = `${PAYMENT_CONFIG.bankName} — ${PAYMENT_CONFIG.accountNo}`;
       document.getElementById('topupAmountText').textContent = `${fmt(order.amount)}đ`;
       document.getElementById('topupXuText').textContent = `+${fmt(order.xu)} Xu`;
       document.getElementById('topupOrderCode').textContent = order.id;
-      document.getElementById('topupStatusText').textContent = '⏳ Đang chờ hệ thống xác nhận giao dịch...';
-
+      document.getElementById('topupStatusText').textContent = '⏳ Đang tạo mã QR qua PayOS...';
       document.getElementById('topupStepSelect').classList.add('hidden');
       document.getElementById('topupStepPay').classList.remove('hidden');
 
-      // Lưu hóa đơn chờ lên Firestore (để webhook ngân hàng tự động cập nhật status: 'paid')
+      try {
+        const payRes = await fetch(`${PAYMENT_CONFIG.renderBaseUrl}/create-payment`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ orderId: order.id, amount: order.amount, xu: order.xu, authUid: order.authUid, uid: order.uid, returnUrl: window.location.href })
+        });
+        const payData = await payRes.json();
+        if (payRes.ok && payData.ok && payData.qrCode) {
+          document.getElementById('topupQrImg').src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(payData.qrCode)}`;
+          document.getElementById('topupOrderCode').textContent = payData.description || order.id;
+          document.getElementById('topupStatusText').innerHTML = '⏳ Quét mã QR PayOS — <b>Xu tự cộng sau 3 giây!</b>';
+        }
+      } catch (err) {
+        console.warn('Chưa gọi được PayOS:', err);
+      }
+
       if (useFirebase && fbDb && fbAuth?.currentUser) {
         try {
           await setDoc(doc(fbDb, 'topupOrders', order.id), order);
           topupUnsubOrder = onSnapshot(doc(fbDb, 'topupOrders', order.id), (snap) => {
-            if (!snap.exists()) return;
-            const d = snap.data();
-            if (d.status === 'paid' && activeOrder && activeOrder.id === order.id) {
-              completeTopupOrder(activeOrder);
-            }
+            if (snap.exists() && snap.data().status === 'paid' && activeOrder?.id === order.id) completeTopupOrder(activeOrder);
           });
-        } catch (err) {
-          if (err?.code === 'permission-denied') {
-            document.getElementById('topupStatusText').innerHTML =
-              '⚠️ Chưa mở quyền <code>topupOrders</code> trên Firestore Rules (vẫn có thể quét QR và bấm Kiểm tra).';
-          } else {
-            console.error('Chưa lưu được topupOrders lên Firestore:', err);
-          }
-        }
+        } catch {}
       }
 
-      // Đếm ngược hết hạn đơn 5 phút
       topupTimerInterval = setInterval(() => {
         if (!activeOrder) { stopTopupTimers(); return; }
         const left = Math.max(0, Math.floor((activeOrder.expiresAt - Date.now()) / 1000));
-        const mm = String(Math.floor(left / 60)).padStart(2, '0');
-        const ss = String(left % 60).padStart(2, '0');
-        document.getElementById('topupTimerText').textContent = `⏱️ Hết hạn sau: ${mm}:${ss}`;
-        if (left <= 0) {
-          stopTopupTimers();
-          document.getElementById('topupStatusText').textContent = '⚠️ Đơn thanh toán đã hết hạn. Vui lòng tạo lại.';
-        }
+        document.getElementById('topupTimerText').textContent = `⏱️ Hết hạn sau: ${String(Math.floor(left / 60)).padStart(2, '0')}:${String(left % 60).padStart(2, '0')}`;
+        if (left <= 0) stopTopupTimers();
       }, 1000);
     }
 
-    // ============================================================
-    // 10. GẮN SỰ KIỆN NÚT BẤM & PHÍM TẮT (CHỈ 1, 2, 3 TRONG TRẬN)
-    // ============================================================
-    const bindClick = (id, fn) => {
-      const el = document.getElementById(id);
-      if (el) el.onclick = fn;
-    };
-
-    bindClick('hdrHomeBtn', () => { playSfx('click'); showScreen('home'); });
-    bindClick('hdrTopupBtn', () => { playSfx('click'); openTopupModal(); });
-    bindClick('hdrRankBtn', () => { playSfx('click'); showScreen('leaderboard'); });
-    bindClick('hdrUpdateBtn', () => { playSfx('click'); showScreen('update'); });
-    bindClick('hdrSoundBtn', () => { soundMuted = !soundMuted; localStorage.setItem('dausi007_muted', soundMuted ? '1' : '0'); syncHeaderAndTheme(); playSfx('click'); });
-    bindClick('hdrAuthBtn', () => {
-      playSfx('click');
-      if (currentUser) showScreen('profile');
-      else openAuthModal('login');
-    });
-
-    // Điều hướng Home
-    bindClick('homePlayBtn', () => {
-      playSfx('click');
-      const m = document.getElementById('modeModal');
-      if (m) { m.classList.remove('hidden'); m.classList.add('flex'); }
-    });
-    bindClick('homeRankBtn', () => { playSfx('click'); showScreen('rank'); });
-    bindClick('homeShopBtn', () => { playSfx('click'); showScreen('shop'); });
-    bindClick('homeGuideBtn', () => { playSfx('click'); showScreen('guide'); });
-    bindClick('navProfileBtn', () => {
-      playSfx('click');
-      if (currentUser) showScreen('profile');
-      else openAuthModal('login');
-    });
-    bindClick('navInventoryBtn', () => { playSfx('click'); showScreen('inventory'); });
-    bindClick('navRankBtn', () => { playSfx('click'); showScreen('leaderboard'); });
-    bindClick('navUpdateBtn', () => { playSfx('click'); showScreen('update'); });
-
-    // Điều hướng các màn hình phụ
-    bindClick('shopInventoryBtn', () => { playSfx('click'); showScreen('inventory'); });
-    bindClick('shopBackBtn', () => { playSfx('click'); showScreen('home'); });
-    bindClick('updateBackBtn', () => { playSfx('click'); showScreen('home'); });
-    bindClick('rankToLbBtn', () => { playSfx('click'); showScreen('leaderboard'); });
-    bindClick('rankBackBtn', () => { playSfx('click'); showScreen('home'); });
-    bindClick('rankFindMatchBtn', () => { playSfx('click'); startPvpQueue(); });
-    bindClick('guideBackBtn', () => { playSfx('click'); showScreen('home'); });
-    bindClick('profileInventoryBtn', () => { playSfx('click'); showScreen('inventory'); });
-    bindClick('profileBackBtn', () => { playSfx('click'); showScreen('home'); });
-    bindClick('lbBackBtn', () => { playSfx('click'); showScreen('home'); });
-    bindClick('invShopBtn', () => { playSfx('click'); showScreen('shop'); });
-    bindClick('inventoryBackBtn', () => { playSfx('click'); showScreen('home'); });
-    bindClick('playHomeBtn', () => { playSfx('click'); showScreen('home'); });
-
-    // Tab Shop & Kho đồ
-    document.querySelectorAll('.shop-tab').forEach(b => {
-      b.onclick = () => { shopTab = b.dataset.stab; playSfx('click'); renderShop(); };
-    });
-    document.querySelectorAll('.inv-tab').forEach(b => {
-      b.onclick = () => { invTab = b.dataset.itab; playSfx('click'); renderInventory(); };
-    });
-
-    // Modal chọn độ khó AI
-    bindClick('modeCloseBtn', () => {
-      const m = document.getElementById('modeModal');
-      if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
-    });
-
-    bindClick('topupCloseBtn', () => {
-      stopTopupTimers();
-      document.getElementById('topupModal').classList.add('hidden');
-      document.getElementById('topupModal').classList.remove('flex');
-    });
-    document.querySelectorAll('.topup-pm').forEach(b => b.onclick = () => {
-      selectedPm = b.dataset.pm;
-      document.querySelectorAll('.topup-pm').forEach(x => x.className = 'topup-pm py-2 rounded-xl text-xs font-extrabold bg-white/10 text-slate-300');
-      b.className = 'topup-pm py-2 rounded-xl text-xs font-extrabold bg-amber-400 text-slate-950';
-    });
-    bindClick('topupCreateOrderBtn', () => createTopupOrder());
-    bindClick('topupBackBtn', () => openTopupModal());
-    bindClick('topupCopyCodeBtn', () => {
-      const code = document.getElementById('topupOrderCode').textContent;
-      const ta = document.createElement('textarea'); ta.value = code; document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); toast(`Đã copy nội dung CK: ${code}`, 'success'); } catch {}
-      ta.remove();
-    });
-    bindClick('topupVerifyBtn', async () => {
-      if (!activeOrder) return;
-      if (useFirebase && fbDb && fbAuth?.currentUser) {
-        try {
-          const snap = await getDoc(doc(fbDb, 'topupOrders', activeOrder.id));
-          if (snap.exists() && snap.data().status === 'paid') {
-            await completeTopupOrder(activeOrder);
-            return;
-          }
-        } catch {}
-      }
-      toast('Chưa ghi nhận chuyển khoản. Vui lòng quét QR đúng nội dung!', 'info');
-    });
-    document.querySelectorAll('.mode-ai-btn').forEach(b => b.onclick = () => {
-      const m = document.getElementById('modeModal');
-      if (m) { m.classList.add('hidden'); m.classList.remove('flex'); }
-      startMatch('ai', b.dataset.diff);
-    });
-
-    bindClick('radarCancelBtn', () => { cancelPvpQueue(); });
-    bindClick('radarCopyRulesBtn', () => {
-      const ta = document.createElement('textarea');
-      ta.value = FIRESTORE_PVP_RULES;
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); toast('Đã copy Firestore Rules cho PvP!', 'success'); } catch {}
-      ta.remove();
-    });
-
-    bindClick('btnReload', () => playTurn('reload'));
-    bindClick('btnShoot', () => playTurn('shoot'));
-    bindClick('btnShield', () => playTurn('shield'));
-    const diffSel = document.getElementById('difficultySelect');
-    if (diffSel) diffSel.onchange = (e) => { state.difficulty = e.target.value; };
-
-    bindClick('resAgainBtn', () => {
-      document.getElementById('resultModal').classList.add('hidden');
-      document.getElementById('resultModal').classList.remove('flex');
-      if (state.mode === 'rank') {
-        showScreen('rank');
-        startPvpQueue();
-      } else {
-        startMatch('ai', state.difficulty);
-      }
-    });
-    bindClick('resHomeBtn', () => {
-      document.getElementById('resultModal').classList.add('hidden');
-      document.getElementById('resultModal').classList.remove('flex');
-      showScreen('home');
-    });
-
-    bindClick('authCloseBtn', () => { document.getElementById('authModal').classList.add('hidden'); document.getElementById('authModal').classList.remove('flex'); });
-    bindClick('authTabLogin', () => openAuthModal('login'));
-    bindClick('authTabReg', () => openAuthModal('reg'));
-    bindClick('authClearSavedBtn', () => {
-      try { localStorage.removeItem(LOCAL_REMEMBER_KEY); } catch {}
-      document.getElementById('authEmail').value = '';
-      document.getElementById('authClearSavedBtn').classList.add('hidden');
-      toast('Đã xóa email đã lưu.', 'info');
-    });
-    const authPassEl = document.getElementById('authPass');
-    if (authPassEl) authPassEl.addEventListener('input', updatePasswordHint);
-    bindClick('authTogglePass', () => {
-      const inp = document.getElementById('authPass');
-      const isPw = inp.type === 'password';
-      inp.type = isPw ? 'text' : 'password';
-      document.getElementById('authTogglePass').textContent = isPw ? '🙈' : '👁️';
-    });
-    bindClick('profCopyUidBtn', () => {
-      const uid = document.getElementById('profUid').textContent;
-      const ta = document.createElement('textarea'); ta.value = uid; document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); toast(`Đã copy UID: ${uid}`, 'success'); } catch {}
-      ta.remove();
-    });
-    bindClick('profileLogoutBtn', async () => {
-      if (useFirebase && fbAuth) {
-        try { await signOut(fbAuth); } catch {}
-      }
+    let authMode = 'login';
+    function openAuthModal(mode = 'login') {
+      authMode = mode;
+      document.getElementById('authTitle').textContent = mode === 'login' ? 'ĐĂNG NHẬP' : 'ĐĂNG KÝ';
+      document.getElementById('authSubmitBtn').textContent = mode === 'login' ? 'Đăng nhập' : 'Tạo tài khoản';
+      document.getElementById('authNameWrap').classList.toggle('hidden', mode === 'login');
+      document.getElementById('authModal').classList.remove('hidden');
+      document.getElementById('authModal').classList.add('flex');
+    }
+    document.getElementById('authForm').onsubmit = async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('authEmail').value.trim().toLowerCase();
+      const pass = document.getElementById('authPass').value;
+      const dName = document.getElementById('authName').value.trim();
+      const errEl = document.getElementById('authErr'); errEl.classList.add('hidden');
       try {
-        localStorage.removeItem(LOCAL_SESSION_KEY);
-        sessionStorage.removeItem(LOCAL_SESSION_KEY);
-      } catch {}
-      currentUser = null;
-      syncHeaderAndTheme();
-      showScreen('home');
-      toast('Đã đăng xuất tài khoản.', 'info');
-    });
-    bindClick('profRenameBtn', async () => {
-      if (!currentUser) return;
-      const nw = document.getElementById('profNewNameInput').value.trim();
-      if (nw.length < 2 || nw.length > 18) { toast('Tên phải từ 2–18 ký tự.', 'error'); return; }
-      if (!currentUser.renameUsedFree) {
-        currentUser.renameUsedFree = true;
-      } else {
-        if ((currentUser.renameCards || 0) < 1) { toast('Bạn hết Thẻ Đổi Tên! Mua trong Shop với 50 Xu.', 'error'); return; }
-        currentUser.renameCards--;
-      }
-      currentUser.displayName = nw;
-      document.getElementById('profNewNameInput').value = '';
-      await saveUserProfile();
-      syncHeaderAndTheme(); renderProfile();
-      toast('Đổi tên thành công!', 'success');
-    });
-    const profAvatarUploadEl = document.getElementById('profAvatarUpload');
-    if (profAvatarUploadEl) profAvatarUploadEl.onchange = (e) => {
-      const file = e.target.files?.[0];
-      if (!file || !currentUser) return;
-      const reader = new FileReader();
-      reader.onload = () => {
-        const img = new Image();
-        img.onload = async () => {
-          const c = document.createElement('canvas'); c.width = 160; c.height = 160;
-          const cx = c.getContext('2d');
-          const s = Math.min(img.width, img.height);
-          cx.drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, 160, 160);
-          currentUser.avatar = c.toDataURL('image/jpeg', 0.82);
-          await saveUserProfile();
-          syncHeaderAndTheme(); renderProfile();
-          toast('Đã cập nhật Avatar mới!', 'success');
-        };
-        img.src = reader.result;
-      };
-      reader.readAsDataURL(file);
+        if (useFirebase && fbAuth) {
+          await setPersistence(fbAuth, browserLocalPersistence);
+          const cred = authMode === 'reg' ? await createUserWithEmailAndPassword(fbAuth, email, pass) : await signInWithEmailAndPassword(fbAuth, email, pass);
+          await loadOrInitFirebaseProfile(cred.user, dName || email.split('@')[0]);
+        }
+        document.getElementById('authModal').classList.add('hidden');
+        document.getElementById('authModal').classList.remove('flex');
+        syncHeaderAndTheme(); toast(`Chào mừng ${currentUser.displayName}!`, 'success');
+      } catch (err) { errEl.textContent = formatFirebaseError(err); errEl.classList.remove('hidden'); }
     };
 
-    bindClick('lbTabRp', () => { lbSort = 'rp'; renderLeaderboard(); });
-    bindClick('lbTabSad', () => { lbSort = 'sad'; renderLeaderboard(); });
-    bindClick('insCloseBtn', () => { document.getElementById('inspectModal').classList.add('hidden'); document.getElementById('inspectModal').classList.remove('flex'); });
+    const bind = (id, fn) => { const el = document.getElementById(id); if (el) el.onclick = fn; };
+    bind('hdrHomeBtn', () => showScreen('home'));
+    bind('hdrTopupBtn', () => openTopupModal());
+    bind('hdrRankBtn', () => showScreen('leaderboard'));
+    bind('hdrUpdateBtn', () => showScreen('update'));
+    bind('hdrSoundBtn', () => { soundMuted = !soundMuted; syncHeaderAndTheme(); });
+    bind('hdrAuthBtn', () => currentUser ? showScreen('profile') : openAuthModal('login'));
+    bind('homePlayBtn', () => { document.getElementById('modeModal').classList.remove('hidden'); document.getElementById('modeModal').classList.add('flex'); });
+    bind('homeRankBtn', () => showScreen('rank'));
+    bind('homeShopBtn', () => showScreen('shop'));
+    bind('homeGuideBtn', () => showScreen('guide'));
+    bind('navProfileBtn', () => currentUser ? showScreen('profile') : openAuthModal('login'));
+    bind('navInventoryBtn', () => showScreen('inventory'));
+    bind('navRankBtn', () => showScreen('leaderboard'));
+    bind('navUpdateBtn', () => showScreen('update'));
+    bind('shopBackBtn', () => showScreen('home'));
+    bind('shopInventoryBtn', () => showScreen('inventory'));
+    bind('updateBackBtn', () => showScreen('home'));
+    bind('rankBackBtn', () => showScreen('home'));
+    bind('guideBackBtn', () => showScreen('home'));
+    bind('profileBackBtn', () => showScreen('home'));
+    bind('profileLogoutBtn', async () => { if (fbAuth) await signOut(fbAuth); currentUser = null; syncHeaderAndTheme(); showScreen('home'); });
+    bind('lbBackBtn', () => showScreen('home'));
+    bind('inventoryBackBtn', () => showScreen('home'));
+    bind('invShopBtn', () => showScreen('shop'));
+    bind('playHomeBtn', () => showScreen('home'));
+    bind('modeCloseBtn', () => { document.getElementById('modeModal').classList.add('hidden'); document.getElementById('modeModal').classList.remove('flex'); });
+    document.querySelectorAll('.mode-ai-btn').forEach(b => b.onclick = () => { document.getElementById('modeModal').classList.add('hidden'); startMatch('ai', b.dataset.diff); });
+    document.querySelectorAll('.shop-tab').forEach(b => b.onclick = () => { shopTab = b.dataset.stab; renderShop(); });
+    document.querySelectorAll('.inv-tab').forEach(b => b.onclick = () => { invTab = b.dataset.itab; renderInventory(); });
+    bind('topupCloseBtn', () => { stopTopupTimers(); document.getElementById('topupModal').classList.add('hidden'); });
+    bind('topupCreateOrderBtn', () => createTopupOrder());
+    bind('topupBackBtn', () => openTopupModal());
+    bind('topupVerifyBtn', async () => {
+      if (!activeOrder) return;
+      if (useFirebase && fbDb) {
+        const snap = await getDoc(doc(fbDb, 'topupOrders', activeOrder.id));
+        if (snap.exists() && snap.data().status === 'paid') { await completeTopupOrder(activeOrder); return; }
+      }
+      toast('Chưa ghi nhận chuyển khoản PayOS!', 'info');
+    });
+    bind('authCloseBtn', () => document.getElementById('authModal').classList.add('hidden'));
+    bind('authTabLogin', () => openAuthModal('login'));
+    bind('authTabReg', () => openAuthModal('reg'));
+    bind('btnReload', () => playTurn('reload'));
+    bind('btnShoot', () => playTurn('shoot'));
+    bind('btnShield', () => playTurn('shield'));
+    bind('resAgainBtn', () => startMatch('ai', state.difficulty));
+    bind('resHomeBtn', () => { document.getElementById('resultModal').classList.add('hidden'); showScreen('home'); });
 
-    // Chỉ lắng nghe phím 1, 2, 3 khi đang trong trận đấu
     window.addEventListener('keydown', (e) => {
       if (state.screen !== 'play') return;
       if (e.key === '1') playTurn('reload');
       if (e.key === '2') playTurn('shoot');
       if (e.key === '3') playTurn('shield');
-    });
-
-    window.addEventListener('beforeunload', () => {
-      if (state.pvpIsSearching && useFirebase && fbDb && fbAuth?.currentUser) {
-        deleteDoc(doc(fbDb, 'matchQueue', fbAuth.currentUser.uid)).catch(() => {});
-      }
     });
 
     syncHeaderAndTheme();
